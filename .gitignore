@@ -1,5 +1,0 @@
-build/
-**/build/
-*.user
-*.autosave
-.qtc_clangd/
