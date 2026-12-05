@@ -1,0 +1,14 @@
+-rootPath
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1
+-cmake-output
+-output-file
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appQuiz_Task_1_build.cmake
+-importPath
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug
+-importPath
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug/Quiz_Task_1
+-importPath
+/opt/Qt/6.12.1/gcc_64/qml
+-qrcFiles
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_Quiz_Task_1.qrc
+/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appQuiz_Task_1_raw_qml_0.qrc

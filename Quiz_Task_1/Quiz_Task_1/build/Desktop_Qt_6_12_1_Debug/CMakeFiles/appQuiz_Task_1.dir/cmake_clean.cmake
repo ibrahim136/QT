@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appQuiz_Task_1_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_Quiz_Task_1.cpp"
+  ".rcc/qmlcache/appQuiz_Task_1_Main_qml.cpp"
+  ".rcc/qmlcache/appQuiz_Task_1_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appQuiz_Task_1_qmlcache_loader.cpp"
+  "CMakeFiles/appQuiz_Task_1_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appQuiz_Task_1_autogen.dir/ParseCache.txt"
+  "appQuiz_Task_1_autogen"
+  "CMakeFiles/appQuiz_Task_1.dir/appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/appQuiz_Task_1_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/appQuiz_Task_1_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/appquiz_task_1_qmltyperegistrations.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/appquiz_task_1_qmltyperegistrations.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appQuiz_Task_1_raw_qml_0.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appQuiz_Task_1_raw_qml_0.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Quiz_Task_1.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Quiz_Task_1.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appQuiz_Task_1_Main_qml.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appQuiz_Task_1_Main_qml.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appQuiz_Task_1_qmlcache_loader.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appQuiz_Task_1_qmlcache_loader.cpp.o.d"
+  "CMakeFiles/appQuiz_Task_1.dir/main.cpp.o"
+  "CMakeFiles/appQuiz_Task_1.dir/main.cpp.o.d"
+  "Quiz_Task_1/appQuiz_Task_1.qmltypes"
+  "appQuiz_Task_1"
+  "appQuiz_Task_1.pdb"
+  "appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp"
+  "appQuiz_Task_1_autogen/mocs_compilation.cpp"
+  "appQuiz_Task_1_autogen/timestamp"
+  "appquiz_task_1_qmltyperegistrations.cpp"
+  "meta_types/appQuiz_Task_1_json_file_list.txt"
+  "meta_types/appQuiz_Task_1_json_file_list.txt.timestamp"
+  "meta_types/qt6appquiz_task_1_metatypes.json"
+  "meta_types/qt6appquiz_task_1_metatypes.json.gen"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appQuiz_Task_1.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

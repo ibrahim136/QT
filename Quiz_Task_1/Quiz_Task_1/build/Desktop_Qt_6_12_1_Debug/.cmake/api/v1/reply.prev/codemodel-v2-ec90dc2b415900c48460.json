@@ -1,0 +1,241 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a023cf0f53ea9f84833b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Quiz_Task_1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-898728882cf7aa2bf484.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-a53d7b77f37a4838014a.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-f9a34537986aeccbf839.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-bc7909ab7213fae410b6.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-8c4cb38d98ba98efc679.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1-Debug-1a5b369836831c730705.json",
+					"name" : "appQuiz_Task_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_autogen-Debug-8e121e0a8db5d174c97e.json",
+					"name" : "appQuiz_Task_1_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_autogen_timestamp_deps-Debug-e112f401f2796055e48c.json",
+					"name" : "appQuiz_Task_1_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_copy_qml-Debug-1e5de1683700fdbe6133.json",
+					"name" : "appQuiz_Task_1_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_copy_res-Debug-b19301963bdc0344b9f8.json",
+					"name" : "appQuiz_Task_1_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmlimportscan-Debug-3d065a6fd65351f38d2c.json",
+					"name" : "appQuiz_Task_1_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmllint-Debug-96f481c907bd24ca388f.json",
+					"name" : "appQuiz_Task_1_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmllint_json-Debug-1dd1e9f77aaec9f2acc3.json",
+					"name" : "appQuiz_Task_1_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmllint_module-Debug-bbb94d03960f6af91d9e.json",
+					"name" : "appQuiz_Task_1_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmlpreview::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmlpreview-Debug-d9202ba6ed5e6892fa41.json",
+					"name" : "appQuiz_Task_1_qmlpreview",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appQuiz_Task_1_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appQuiz_Task_1_qmltyperegistration-Debug-8b67c0836067096839c1.json",
+					"name" : "appQuiz_Task_1_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-87163ae25f3817e87c94.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-f0ce3ca3cd0b60fad40d.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_finalqtconf_appQuiz_Task_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_finalqtconf_appQuiz_Task_1-Debug-26446f10b08644a010c6.json",
+					"name" : "generate_finalqtconf_appQuiz_Task_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-e004f6a999c3ca63e016.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appQuiz_Task_1_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appQuiz_Task_1_aotstats_target-Debug-8ddc7ca56756da20bc0d.json",
+					"name" : "module_appQuiz_Task_1_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/build/Desktop_Qt_6_12_1_Debug",
+		"source" : "/home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
