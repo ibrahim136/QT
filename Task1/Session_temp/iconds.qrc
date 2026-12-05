@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>1.jpg</file>
+        <file>2.jpg</file>
+        <file>3.jpg</file>
+        <file>4.jpg</file>
+        <file>5.jpg</file>
+        <file>6.jpg</file>
+        <file>7.jpg</file>
+        <file>8.jpeg</file>
+        <file>iconds.qrc</file>
+        <file>11.jpeg</file>
+        <file>01_BMW_320i_M_Sport_G20_800x400.jpg</file>
+        <file>02_BMW_M340i_xDrive_G20_800x400.jpg</file>
+        <file>03_BMW_530i_M_Sport_G60_800x400.jpg</file>
+        <file>04_BMW_M3_Competition_G80_800x400.jpg</file>
+        <file>05_BMW_M5_Sedan_G90_800x400.jpg</file>
+        <file>06_BMW_760i_xDrive_G70_800x400.jpg</file>
+        <file>bmw-sound-effect-zow-3-em.mp3</file>
+        <file>2026_12_05_02s_Kleki.png</file>
+        <file>BMW Test Drive 2 - Jack Daniel Voiceover.mp3</file>
+    </qresource>
+</RCC>
