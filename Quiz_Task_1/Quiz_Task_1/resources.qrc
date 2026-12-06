@@ -18,4 +18,11 @@
         <file>phone.png</file>
         <file>settings.png</file>
     </qresource>
+    <qresource prefix="/new/prefix3">
+        <file>ac_unit.svg</file>
+        <file>ac_unit_on.png</file>
+        <file>chevron_right.png</file>
+        <file>music_note.png</file>
+        <file>music_note_on.png</file>
+    </qresource>
 </RCC>

@@ -137,6 +137,11 @@ appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Docume
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/settings.png
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/phone.png
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/home.png
+appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/music_note.png
+appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/music_note_on.png
+appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/chevron_right.png
+appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/ac_unit.svg
+appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/ac_unit_on.png
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/volume_muted.png
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/profile_circle.png
 appQuiz_Task_1_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/Quiz_Task_1/Quiz_Task_1/signal.png
