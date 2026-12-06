@@ -8,6 +8,8 @@
         <file>volume_on.png</file>
         <file>wifi.png</file>
         <file>down_chevron.png</file>
+        <file>bluetooth_on.png</file>
+        <file>wifi_on.png</file>
     </qresource>
     <qresource prefix="/new/prefix2">
         <file>home.png</file>
