@@ -1,0 +1,241 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-b4d24ff572dac4286bd0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "IVI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-eb3348a55084f1d7e0df.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-569180e51ce4b7d12959.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-b539e573415c4d38abd4.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-7fd46f7adbe18a9bb036.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-8607b46ad92e7358d74b.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI-Debug-3606b8682cdaf09527c3.json",
+					"name" : "appIVI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_autogen-Debug-ba3d111779e706837803.json",
+					"name" : "appIVI_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_autogen_timestamp_deps-Debug-534d0d1ad2ddff2c3af3.json",
+					"name" : "appIVI_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_copy_qml-Debug-65abbb87c9ed73a95542.json",
+					"name" : "appIVI_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_copy_res-Debug-d1a09aeb50b4f2388dc5.json",
+					"name" : "appIVI_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmlimportscan-Debug-e4d6e323083728a9dae8.json",
+					"name" : "appIVI_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmllint-Debug-cf088de0eae7a2c5aaa0.json",
+					"name" : "appIVI_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmllint_json-Debug-80269781f8baa8591182.json",
+					"name" : "appIVI_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmllint_module-Debug-699099bdec7fc57e974f.json",
+					"name" : "appIVI_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmlpreview::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmlpreview-Debug-2c60b4da6ae3597e5859.json",
+					"name" : "appIVI_qmlpreview",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appIVI_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appIVI_qmltyperegistration-Debug-3395689b7fdcc4bb0aba.json",
+					"name" : "appIVI_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-87163ae25f3817e87c94.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-f0ce3ca3cd0b60fad40d.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_finalqtconf_appIVI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_finalqtconf_appIVI-Debug-fa66296bd5f8e4f9d3c1.json",
+					"name" : "generate_finalqtconf_appIVI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-e004f6a999c3ca63e016.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appIVI_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appIVI_aotstats_target-Debug-15c4cf3cd9fb8159b844.json",
+					"name" : "module_appIVI_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug",
+		"source" : "/home/ibrahim-haggag/Documents/Qt/IVI/IVI"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

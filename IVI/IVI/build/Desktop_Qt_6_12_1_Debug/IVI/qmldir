@@ -1,0 +1,7 @@
+module IVI
+export 254.254
+typeinfo appIVI.qmltypes
+prefer :/qt/qml/IVI/
+Main 254.0 Main.qml
+depends QtQuick
+

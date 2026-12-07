@@ -1,0 +1,14 @@
+-rootPath
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI
+-cmake-output
+-output-file
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appIVI_build.cmake
+-importPath
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug
+-importPath
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI
+-importPath
+/opt/Qt/6.12.1/gcc_64/qml
+-qrcFiles
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc

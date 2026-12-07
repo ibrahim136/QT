@@ -1,0 +1,42 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appIVI_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_IVI.cpp"
+  ".rcc/qmlcache/appIVI_Main_qml.cpp"
+  ".rcc/qmlcache/appIVI_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appIVI_qmlcache_loader.cpp"
+  "CMakeFiles/appIVI_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appIVI_autogen.dir/ParseCache.txt"
+  "appIVI_autogen"
+  "CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o"
+  "CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o.d"
+  "CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o"
+  "CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o.d"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o.d"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o.d"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o.d"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o"
+  "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o.d"
+  "CMakeFiles/appIVI.dir/main.cpp.o"
+  "CMakeFiles/appIVI.dir/main.cpp.o.d"
+  "IVI/appIVI.qmltypes"
+  "appIVI"
+  "appIVI.pdb"
+  "appIVI_autogen/EWIEGA46WW/qrc_resources.cpp"
+  "appIVI_autogen/mocs_compilation.cpp"
+  "appIVI_autogen/timestamp"
+  "appivi_qmltyperegistrations.cpp"
+  "meta_types/appIVI_json_file_list.txt"
+  "meta_types/appIVI_json_file_list.txt.timestamp"
+  "meta_types/qt6appivi_metatypes.json"
+  "meta_types/qt6appivi_metatypes.json.gen"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appIVI.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

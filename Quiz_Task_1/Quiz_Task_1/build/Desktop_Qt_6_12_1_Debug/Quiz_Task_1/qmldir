@@ -1,7 +1,0 @@
-module Quiz_Task_1
-export 254.254
-typeinfo appQuiz_Task_1.qmltypes
-prefer :/qt/qml/Quiz_Task_1/
-Main 254.0 Main.qml
-depends QtQuick
-
