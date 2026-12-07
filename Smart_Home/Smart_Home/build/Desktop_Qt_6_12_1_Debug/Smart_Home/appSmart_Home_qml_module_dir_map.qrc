@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Smart_Home">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home</file>
+
+  </qresource>
+</RCC>

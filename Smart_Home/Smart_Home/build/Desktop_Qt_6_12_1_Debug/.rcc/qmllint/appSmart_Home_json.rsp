@@ -1,0 +1,16 @@
+--bare
+-I
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug
+-I
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home
+-I
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug
+-I
+/opt/Qt/6.12.1/gcc_64/qml
+--resource
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_Smart_Home.qrc
+--resource
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmart_Home_raw_qml_0.qrc
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml
+--json
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_qmllint.json

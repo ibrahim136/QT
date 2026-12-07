@@ -1,0 +1,7 @@
+module Smart_Home
+export 254.254
+typeinfo appSmart_Home.qmltypes
+prefer :/qt/qml/Smart_Home/
+Main 254.0 Main.qml
+depends QtQuick
+

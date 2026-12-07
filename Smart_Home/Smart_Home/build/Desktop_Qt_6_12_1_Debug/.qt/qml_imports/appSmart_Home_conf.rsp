@@ -1,0 +1,14 @@
+-rootPath
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home
+-cmake-output
+-output-file
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmart_Home_conf.cmake
+-importPath
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug
+-importPath
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home
+-importPath
+/opt/Qt/6.12.1/gcc_64/qml
+-qrcFiles
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_Smart_Home.qrc
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmart_Home_raw_qml_0.qrc
