@@ -174,6 +174,9 @@ Window {
                         cursorShape: Qt.PointingHandCursor
                         onClicked: {
                             status_row.updateSelection(0);
+                            bulb_switch.checked=true;
+                            light_slider.value=10;
+                            _TV_switch.checked=false;
                         }
                     }
                 }
@@ -218,6 +221,8 @@ Window {
                         cursorShape: Qt.PointingHandCursor
                         onClicked: {
                             status_row.updateSelection(1);
+                            light_slider.value=0;
+                            _TV_switch.checked=false;
                         }
                     }
                 }
@@ -262,6 +267,9 @@ Window {
                         cursorShape: Qt.PointingHandCursor
                         onClicked: {
                             status_row.updateSelection(2);
+                            bulb_switch.checked=true;
+                            light_slider.value=20;
+                            _TV_switch.checked=true;
                         }
                     }
                 }
@@ -299,6 +307,7 @@ Window {
                             fontSizeMode: Text.Fit
                             font.pixelSize: status_row.status_text_size
                             color: main.right_area_text_color
+
                         }
                     }
                     MouseArea {
@@ -306,6 +315,9 @@ Window {
                         cursorShape: Qt.PointingHandCursor
                         onClicked: {
                             status_row.updateSelection(3);
+                            bulb_switch.checked=true;
+                            light_slider.value=40;
+                            _TV_switch.checked=false;
                         }
                     }
                 }
@@ -397,45 +409,99 @@ Window {
                                                 RowLayout{
                                                     Layout.margins: main.margin_no*0.25
                                                     Layout.fillHeight: true
+                                                    Layout.preferredHeight:1
                                                     Layout.fillWidth: true
                                                     Image{
                                                         id:bulb
-                                                        Layout.preferredWidth: 20
-                                                        Layout.preferredHeight: 20
+
+                                                        Layout.preferredWidth: 25
+                                                        Layout.preferredHeight: 25
                                                         source: "qrc:/new/prefix2/lightbulb_white.svg"
                                                         fillMode: Image.PreserveAspectFit
                                                     }
                                                     Item{Layout.fillWidth: true}
                                                     Switch{
-                                                        Layout.margins: main.margin_no*0.25
-                                                        Material.accent: "#38BDF8"
-                                                        checked:false
-                                                        padding: 0
-                                                        implicitWidth: 42
-                                                        implicitHeight: 22
-                                                        Layout.preferredWidth: 42
-                                                        Layout.preferredHeight: 22
-                                                        onToggled:{
+                                                        id:bulb_switch
+
+                                                        indicator: Rectangle {
+                                                            implicitWidth: 40
+                                                            implicitHeight: implicitWidth/2
+                                                            x: bulb_switch.leftPadding
+                                                            y: parent.height / 2 - height / 2
+                                                            radius: 13
+                                                            color: bulb_switch.checked ? "#38BDF8" : "#ffffff"
+                                                            border.color: bulb_switch.checked ? "#38BDF8" : "#cccccc"
+
+                                                            Rectangle {
+                                                                x: bulb_switch.checked ? parent.width - width : 0
+                                                                width: parent.implicitHeight
+                                                                height: parent.implicitHeight
+                                                                radius: 13
+                                                                color: bulb_switch.down ? "#cccccc" : "#ffffff"
+                                                                border.color: bulb_switch.checked ? (bulb_switch.down ? "#17a81a" : "#21be2b") : "#999999"
+                                                            }
+                                                        }
+
+
+
+
+                                                        onCheckedChanged:{
                                                             if(checked){
                                                                 bulb.source="qrc:/new/prefix2/lightbulb.svg"
+                                                                light_slider.value=20
+                                                                light_slider.enabled=true
                                                             }
                                                             else{
                                                                 bulb.source="qrc:/new/prefix2/lightbulb_white.svg"
+                                                                light_slider.value=0
+                                                                light_slider.enabled=false
                                                             }
                                                         }
                                                     }
                                                 }
-                                                RowLayout{
+                                                ColumnLayout{
                                                     Layout.fillHeight: true
                                                     Layout.fillWidth: true
+                                                    Layout.preferredHeight:1
                                                     Layout.margins: main.margin_no*0.25
+                                                    spacing:0
                                                     Text{
                                                         text: "Main Light"
                                                         color: main.right_area_text_color
                                                         font.pixelSize: Math.max(16, Math.round(16 * main.scaleFactor))
-                                                        verticalAlignment: Text.AlignBottom
+                                                        verticalAlignment: Text.AlignTop
                                                         fontSizeMode: Text.Fit
                                                     }
+                                                    Text{
+                                                        id:light_percentage
+                                                        Layout.margins:0
+                                                        text: "0%"
+                                                        color: main.right_area_small_text_color
+                                                        font.pixelSize: Math.max(12, Math.round(12 * main.scaleFactor))
+                                                        verticalAlignment: Text.AlignTop
+                                                        fontSizeMode: Text.Fit
+                                                    }
+                                                }
+                                                Slider{
+                                                    id:light_slider
+                                                    Material.accent:"#38BDF8"
+                                                    from:0
+                                                    to:100
+                                                    value:0
+                                                    enabled:false
+                                                    onValueChanged:{
+                                                        if (value===0){
+                                                            bulb_switch.checked = false
+                                                        }
+                                                        light_percentage.text=Math.round(value)+"%"
+
+
+                                                    }
+                                                }
+
+                                                Item {
+                                                    Layout.fillHeight: true
+                                                    Layout.fillWidth: true
                                                 }
                                             }
                                         }
@@ -457,7 +523,95 @@ Window {
                                                 }
                                             border.width: right_area.rec_border_width
                                             border.color: parent.rec_border_color
+                                            ColumnLayout{
+                                                Layout.fillHeight: true
+                                                Layout.fillWidth: true
+                                                anchors.fill: parent
+                                                RowLayout{
+                                                    Layout.margins: main.margin_no*0.25
+                                                    Layout.fillHeight: true
+                                                    Layout.preferredHeight:1
+                                                    Layout.fillWidth: true
+                                                    Image{
+                                                        id:_TV
+
+                                                        Layout.preferredWidth: 25
+                                                        Layout.preferredHeight: 25
+                                                        source: "qrc:/new/prefix2/smart_tv_white.svg"
+                                                        fillMode: Image.PreserveAspectFit
+                                                    }
+                                                    Item{Layout.fillWidth: true}
+                                                    Switch{
+                                                        id:_TV_switch
+
+                                                        indicator: Rectangle {
+                                                            implicitWidth: 40
+                                                            implicitHeight: implicitWidth/2
+                                                            x: _TV_switch.leftPadding
+                                                            y: parent.height / 2 - height / 2
+                                                            radius: 13
+                                                            color: _TV_switch.checked ? "#38BDF8" : "#ffffff"
+                                                            border.color: _TV_switch.checked ? "#38BDF8" : "#cccccc"
+
+                                                            Rectangle {
+                                                                x: _TV_switch.checked ? parent.width - width : 0
+                                                                width: parent.implicitHeight
+                                                                height: parent.implicitHeight
+                                                                radius: 13
+                                                                color: _TV_switch.down ? "#cccccc" : "#ffffff"
+                                                                border.color: _TV_switch.checked ? (_TV_switch.down ? "#17a81a" : "#21be2b") : "#999999"
+                                                            }
+                                                        }
+
+
+
+
+                                                        onCheckedChanged:{
+                                                            if(checked){
+                                                                _TV.source="qrc:/new/prefix2/smart_tv.svg"
+                                                                _TV_state.text="On"
+
+                                                            }
+                                                            else{
+                                                                _TV.source="qrc:/new/prefix2/smart_tv_white.svg"
+                                                                _TV_state.text="Off"
+
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                                ColumnLayout{
+                                                    Layout.fillHeight: true
+                                                    Layout.fillWidth: true
+                                                    Layout.preferredHeight:1
+                                                    Layout.margins: main.margin_no*0.25
+                                                    spacing:0
+                                                    Text{
+                                                        text: "Smart TV"
+                                                        color: main.right_area_text_color
+                                                        font.pixelSize: Math.max(16, Math.round(16 * main.scaleFactor))
+                                                        verticalAlignment: Text.AlignTop
+                                                        fontSizeMode: Text.Fit
+                                                    }
+                                                    Text{
+                                                        id:_TV_state
+                                                        Layout.margins:0
+                                                        text: "Off"
+                                                        color: main.right_area_small_text_color
+                                                        font.pixelSize: Math.max(12, Math.round(12 * main.scaleFactor))
+                                                        verticalAlignment: Text.AlignTop
+                                                        fontSizeMode: Text.Fit
+                                                    }
+                                                }
+
+
+                                                Item {
+                                                    Layout.fillHeight: true
+                                                    Layout.fillWidth: true
+                                                }
+                                            }
                                         }
+
                                         Rectangle {
                                             Layout.fillHeight: true
                                             Layout.fillWidth: true

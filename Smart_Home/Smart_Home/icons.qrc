@@ -9,5 +9,7 @@
     <qresource prefix="/new/prefix2">
         <file>lightbulb.svg</file>
         <file>lightbulb_white.svg</file>
+        <file>smart_tv.svg</file>
+        <file>smart_tv_white.svg</file>
     </qresource>
 </RCC>
