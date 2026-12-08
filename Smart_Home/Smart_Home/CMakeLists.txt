@@ -12,6 +12,13 @@ qt_add_executable(appSmart_Home
     main.cpp
 )
 
+set_target_properties(appSmart_Home PROPERTIES AUTORCC ON)
+
+target_sources(appSmart_Home
+    PRIVATE
+        icons.qrc
+)
+
 qt_add_qml_module(appSmart_Home
     URI Smart_Home
     QML_FILES

@@ -130,19 +130,31 @@ appSmart_Home_autogen/timestamp: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
 	/opt/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutogenInfo.json Debug
 	/opt/Qt/Tools/CMake/bin/cmake -E touch /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/timestamp
 
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/icons.qrc
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Info.json
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/weather.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/morning.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/night.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/movie.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/away.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Automatic RCC for icons.qrc"
+	/opt/Qt/Tools/CMake/bin/cmake -E cmake_autorcc /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Info.json Debug
+
 meta_types/appSmart_Home_json_file_list.txt: /opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser
 meta_types/appSmart_Home_json_file_list.txt: appSmart_Home_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Running AUTOMOC file extraction for target appSmart_Home"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Running AUTOMOC file extraction for target appSmart_Home"
 	/opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser --cmake-autogen-cache-file /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/ParseCache.txt --cmake-autogen-info-file /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutogenInfo.json --output-file-path /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/meta_types/appSmart_Home_json_file_list.txt --timestamp-file-path /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/meta_types/appSmart_Home_json_file_list.txt.timestamp --cmake-autogen-include-dir-path /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/include
 
 meta_types/qt6appsmart_home_metatypes.json: meta_types/qt6appsmart_home_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating meta_types/qt6appsmart_home_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating meta_types/qt6appsmart_home_metatypes.json"
 	/opt/Qt/Tools/CMake/bin/cmake -E true
 
 CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: appSmart_Home_autogen/mocs_compilation.cpp
 CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o -MF CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/mocs_compilation.cpp
 
 CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.i: cmake_force
@@ -156,7 +168,7 @@ CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.s: cmake
 CMakeFiles/appSmart_Home.dir/main.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/main.cpp.o: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main.cpp
 CMakeFiles/appSmart_Home.dir/main.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/appSmart_Home.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/appSmart_Home.dir/main.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/main.cpp.o -MF CMakeFiles/appSmart_Home.dir/main.cpp.o.d -o CMakeFiles/appSmart_Home.dir/main.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main.cpp
 
 CMakeFiles/appSmart_Home.dir/main.cpp.i: cmake_force
@@ -170,7 +182,7 @@ CMakeFiles/appSmart_Home.dir/main.cpp.s: cmake_force
 CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o: appsmart_home_qmltyperegistrations.cpp
 CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o -MF CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o.d -o CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appsmart_home_qmltyperegistrations.cpp
 
 CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.i: cmake_force
@@ -184,7 +196,7 @@ CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.s: cmake_for
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o: .qt/rcc/qrc_qmake_Smart_Home.cpp
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o -MF CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o.d -o CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp
 
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.i: cmake_force
@@ -198,7 +210,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Sma
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o: .rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o -MF CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o.d -o CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp
 
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.i: cmake_force
@@ -212,7 +224,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o: .rcc/qmlcache/appSmart_Home_Main_qml.cpp
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o -MF CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o.d -o CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp
 
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.i: cmake_force
@@ -226,7 +238,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o: .qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o -MF CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o.d -o CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp
 
 CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.i: cmake_force
@@ -237,6 +249,20 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.s"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp -o CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.s
 
+CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o: CMakeFiles/appSmart_Home.dir/flags.make
+CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o: appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp
+CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o -MF CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o.d -o CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o -c /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp
+
+CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp > CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i
+
+CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp -o CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s
+
 # Object files for target appSmart_Home
 appSmart_Home_OBJECTS = \
 "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o" \
@@ -245,7 +271,8 @@ appSmart_Home_OBJECTS = \
 "CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.o" \
 "CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o" \
 "CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o" \
-"CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o"
+"CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o" \
+"CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o"
 
 # External object files for target appSmart_Home
 appSmart_Home_EXTERNAL_OBJECTS =
@@ -257,6 +284,7 @@ appSmart_Home: CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rc
 appSmart_Home: CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o
 appSmart_Home: CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o
 appSmart_Home: CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp.o
+appSmart_Home: CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o
 appSmart_Home: CMakeFiles/appSmart_Home.dir/build.make
 appSmart_Home: /opt/Qt/6.12.1/gcc_64/lib/libQt6Quick.so.6.12.1
 appSmart_Home: /opt/Qt/6.12.1/gcc_64/lib/libQt6OpenGL.so.6.12.1
@@ -267,7 +295,7 @@ appSmart_Home: /opt/Qt/6.12.1/gcc_64/lib/libQt6Qml.so.6.12.1
 appSmart_Home: /opt/Qt/6.12.1/gcc_64/lib/libQt6Network.so.6.12.1
 appSmart_Home: /opt/Qt/6.12.1/gcc_64/lib/libQt6Core.so.6.12.1
 appSmart_Home: CMakeFiles/appSmart_Home.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable appSmart_Home"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking CXX executable appSmart_Home"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/appSmart_Home.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -284,6 +312,7 @@ CMakeFiles/appSmart_Home.dir/depend: .rcc/qmlcache/appSmart_Home_Main_qml.cpp
 CMakeFiles/appSmart_Home.dir/depend: .rcc/qmlcache/appSmart_Home_Main_qml.cpp.aotstats
 CMakeFiles/appSmart_Home.dir/depend: .rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp
 CMakeFiles/appSmart_Home.dir/depend: Smart_Home/appSmart_Home.qmltypes
+CMakeFiles/appSmart_Home.dir/depend: appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp
 CMakeFiles/appSmart_Home.dir/depend: appSmart_Home_autogen/timestamp
 CMakeFiles/appSmart_Home.dir/depend: appsmart_home_qmltyperegistrations.cpp
 CMakeFiles/appSmart_Home.dir/depend: meta_types/appSmart_Home_json_file_list.txt

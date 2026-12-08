@@ -1,0 +1,29 @@
+{
+	"BUILD_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen",
+	"CMAKE_BINARY_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home",
+	"CMAKE_SOURCE_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/weather.svg",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/morning.svg",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/night.svg",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/movie.svg",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/away.svg"
+	],
+	"LOCK_FILE" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "icons" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_icons.cpp",
+	"RCC_EXECUTABLE" : "/opt/Qt/6.12.1/gcc_64/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/icons.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

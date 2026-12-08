@@ -434,6 +434,30 @@ appSmart_Home_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home_autogen.dir/build.make CMakeFiles/appSmart_Home_autogen.dir/build
 .PHONY : appSmart_Home_autogen/fast
 
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.o: appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.o
+
+# target to build an object file
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o
+
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.i: appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.i
+
+# target to preprocess a source file
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.i
+
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.s: appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.s
+
+# target to generate assembly for a file
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s
+.PHONY : appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.s
+
 appSmart_Home_autogen/mocs_compilation.o: appSmart_Home_autogen/mocs_compilation.cpp.o
 .PHONY : appSmart_Home_autogen/mocs_compilation.o
 
@@ -635,6 +659,9 @@ help:
 	@echo "... generate_qmlls_build_ini_file"
 	@echo "... module_appSmart_Home_aotstats_target"
 	@echo "... appSmart_Home"
+	@echo "... appSmart_Home_autogen/EWIEGA46WW/qrc_icons.o"
+	@echo "... appSmart_Home_autogen/EWIEGA46WW/qrc_icons.i"
+	@echo "... appSmart_Home_autogen/EWIEGA46WW/qrc_icons.s"
 	@echo "... appSmart_Home_autogen/mocs_compilation.o"
 	@echo "... appSmart_Home_autogen/mocs_compilation.i"
 	@echo "... appSmart_Home_autogen/mocs_compilation.s"
