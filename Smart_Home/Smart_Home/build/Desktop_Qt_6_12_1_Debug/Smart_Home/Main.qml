@@ -5,11 +5,15 @@ Window {
     id: main
     width: 1080
     height: 720
+    minimumWidth: 820
+    minimumHeight: 540
     visible: true
     color: "#0B131E"
-    property int radius: 15
-    property int margin_no: 20
-    property int spacing_no: 15
+    property real scaleFactor: Math.min(width / 1080, height / 720)
+
+    property int radius: Math.round(15 * scaleFactor)
+    property int margin_no: Math.round(20 * scaleFactor)
+    property int spacing_no: Math.round(15 * scaleFactor)
     property color right_area_text_color: "#E2E8F0"
     property color right_area_small_text_color: "#7B8898"
     RowLayout {
@@ -50,14 +54,14 @@ Window {
 
                             text: "Good evening, Ibrahim"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 26
+                            font.pixelSize: Math.max(12, Math.round(26 * main.scaleFactor))
                             color: main.right_area_text_color
                         }
                         Text {
                             id: date_text
                             text: Qt.formatDateTime(new Date(), "dddd, d MMMM · h:mm ap")
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 14
+                            font.pixelSize: Math.max(9, Math.round(14 * main.scaleFactor))
                             color: main.right_area_small_text_color
                         }
                         Timer {
@@ -78,8 +82,8 @@ Window {
                     Layout.preferredWidth: 10
                     spacing:main.spacing_no
                     Image {
-                        Layout.preferredWidth: 50
-                        Layout.preferredHeight: 50
+                        Layout.preferredWidth: Math.max(24, Math.round(50 * main.scaleFactor))
+                        Layout.preferredHeight: Math.max(24, Math.round(50 * main.scaleFactor))
                         source: "qrc:/new/prefix1/weather.svg"
                         fillMode: Image.PreserveAspectFit
                     }
@@ -88,14 +92,14 @@ Window {
                             id: weather_text
                             text: "21 ℃"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 14
+                            font.pixelSize: Math.max(10, Math.round(14 * main.scaleFactor))
                             color: main.right_area_small_text_color
                         }
                         Text {
 
                             text: "Alexandria"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 20
+                            font.pixelSize: Math.max(11, Math.round(20 * main.scaleFactor))
                             color: main.right_area_text_color
                         }
                     }
@@ -112,6 +116,8 @@ Window {
                 property color rec_selected_end_pos: "#2F1F63"
                 property int selected_index: 0
                 property var status_nos: [status_1, status_2, status_3, status_4]
+                property double status_text_size: Math.max(11, Math.round(20 * main.scaleFactor))
+                property double status_image_size: Math.max(24, Math.round(24 * main.scaleFactor))
                 function updateSelection(newIndex) {
                     selected_index = newIndex;
                     var i = 0;
@@ -149,15 +155,15 @@ Window {
                         anchors.margins: main.margin_no * 0.5
                         anchors.centerIn: parent
                         Image {
-                            Layout.preferredWidth: 24
-                            Layout.preferredHeight: 24
+                            Layout.preferredWidth: status_row.status_image_size
+                            Layout.preferredHeight: status_row.status_image_size
                             source: "qrc:/new/prefix1/morning.svg"
                             fillMode: Image.PreserveAspectFit
                         }
                         Text {
                             text: "Morning"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 20
+                            font.pixelSize: status_row.status_text_size
                             color: main.right_area_text_color
                         }
                     }
@@ -193,15 +199,15 @@ Window {
                         anchors.margins: main.margin_no * 0.5
                         anchors.centerIn: parent
                         Image {
-                            Layout.preferredWidth: 24
-                            Layout.preferredHeight: 24
+                            Layout.preferredWidth: status_row.status_image_size
+                            Layout.preferredHeight: status_row.status_image_size
                             source: "qrc:/new/prefix1/away.svg"
                             fillMode: Image.PreserveAspectFit
                         }
                         Text {
                             text: "Away"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 20
+                            font.pixelSize: status_row.status_text_size
                             color: main.right_area_text_color
                         }
                     }
@@ -237,15 +243,15 @@ Window {
                         anchors.margins: main.margin_no * 0.5
                         anchors.centerIn: parent
                         Image {
-                            Layout.preferredWidth: 24
-                            Layout.preferredHeight: 24
+                            Layout.preferredWidth: status_row.status_image_size
+                            Layout.preferredHeight: status_row.status_image_size
                             source: "qrc:/new/prefix1/movie.svg"
                             fillMode: Image.PreserveAspectFit
                         }
                         Text {
                             text: "Movie"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 20
+                            font.pixelSize: status_row.status_text_size
                             color: main.right_area_text_color
                         }
                     }
@@ -281,15 +287,15 @@ Window {
                         anchors.margins: main.margin_no * 0.5
                         anchors.centerIn: parent
                         Image {
-                            Layout.preferredWidth: 24
-                            Layout.preferredHeight: 24
+                            Layout.preferredWidth: status_row.status_image_size
+                            Layout.preferredHeight: status_row.status_image_size
                             source: "qrc:/new/prefix1/night.svg"
                             fillMode: Image.PreserveAspectFit
                         }
                         Text {
                             text: "Night"
                             fontSizeMode: Text.Fit
-                            font.pixelSize: 20
+                            font.pixelSize: status_row.status_text_size
                             color: main.right_area_text_color
                         }
                     }
