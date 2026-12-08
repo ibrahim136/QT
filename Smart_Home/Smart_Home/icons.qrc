@@ -6,4 +6,8 @@
         <file>away.svg</file>
         <file>weather.svg</file>
     </qresource>
+    <qresource prefix="/new/prefix2">
+        <file>lightbulb.svg</file>
+        <file>lightbulb_white.svg</file>
+    </qresource>
 </RCC>

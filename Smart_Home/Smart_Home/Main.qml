@@ -1,7 +1,8 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
-import QtQuick.Shapes
+import QtQuick.Controls.Material
+
 Window {
     id: main
     width: 1080
@@ -322,7 +323,7 @@ Window {
                     RowLayout {
                         Layout.fillHeight: true
                         Layout.fillWidth: true
-                        Layout.preferredHeight: 4
+                        Layout.preferredHeight: 6
                         ColumnLayout {
                             Rectangle {
                                 Layout.fillHeight: true
@@ -367,8 +368,8 @@ Window {
                                         Layout.fillWidth: true
                                         Layout.fillHeight: true
                                         Layout.preferredHeight: 10
-                                        columnSpacing: main.spacing_no
-                                        rowSpacing: main.spacing_no
+                                        columnSpacing: main.spacing_no*0.75
+                                        rowSpacing: main.spacing_no*0.75
                                         property color rec_color: "#1B2C44"
                                         property color rec_border_color: "#263B59"
                                         Rectangle {
@@ -376,7 +377,84 @@ Window {
                                             Layout.fillWidth: true
                                             Layout.preferredWidth: 1
                                             radius: main.radius
-                                            color: parent.rec_color
+                                            gradient: Gradient {
+                                                    orientation: Gradient.Vertical
+                                                    GradientStop {
+                                                        position: 0.0
+                                                        color: "#1E324B"
+                                                    }
+                                                    GradientStop {
+                                                        position: 1.0
+                                                        color: "#17263B"
+                                                    }
+                                                }
+                                            border.width: right_area.rec_border_width
+                                            border.color: parent.rec_border_color
+                                            ColumnLayout{
+                                                Layout.fillHeight: true
+                                                Layout.fillWidth: true
+                                                anchors.fill: parent
+                                                RowLayout{
+                                                    Layout.margins: main.margin_no*0.25
+                                                    Layout.fillHeight: true
+                                                    Layout.fillWidth: true
+                                                    Image{
+                                                        id:bulb
+                                                        Layout.preferredWidth: 20
+                                                        Layout.preferredHeight: 20
+                                                        source: "qrc:/new/prefix2/lightbulb_white.svg"
+                                                        fillMode: Image.PreserveAspectFit
+                                                    }
+                                                    Item{Layout.fillWidth: true}
+                                                    Switch{
+                                                        Layout.margins: main.margin_no*0.25
+                                                        Material.accent: "#38BDF8"
+                                                        checked:false
+                                                        padding: 0
+                                                        implicitWidth: 42
+                                                        implicitHeight: 22
+                                                        Layout.preferredWidth: 42
+                                                        Layout.preferredHeight: 22
+                                                        onToggled:{
+                                                            if(checked){
+                                                                bulb.source="qrc:/new/prefix2/lightbulb.svg"
+                                                            }
+                                                            else{
+                                                                bulb.source="qrc:/new/prefix2/lightbulb_white.svg"
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                                RowLayout{
+                                                    Layout.fillHeight: true
+                                                    Layout.fillWidth: true
+                                                    Layout.margins: main.margin_no*0.25
+                                                    Text{
+                                                        text: "Main Light"
+                                                        color: main.right_area_text_color
+                                                        font.pixelSize: Math.max(16, Math.round(16 * main.scaleFactor))
+                                                        verticalAlignment: Text.AlignBottom
+                                                        fontSizeMode: Text.Fit
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        Rectangle {
+                                            Layout.fillHeight: true
+                                            Layout.fillWidth: true
+                                            Layout.preferredWidth: 1
+                                            radius: main.radius
+                                            gradient: Gradient {
+                                                    orientation: Gradient.Vertical
+                                                    GradientStop {
+                                                        position: 0.0
+                                                        color: "#1E324B"
+                                                    }
+                                                    GradientStop {
+                                                        position: 1.0
+                                                        color: "#17263B"
+                                                    }
+                                                }
                                             border.width: right_area.rec_border_width
                                             border.color: parent.rec_border_color
                                         }
@@ -385,7 +463,17 @@ Window {
                                             Layout.fillWidth: true
                                             Layout.preferredWidth: 1
                                             radius: main.radius
-                                            color: parent.rec_color
+                                            gradient: Gradient {
+                                                    orientation: Gradient.Vertical
+                                                    GradientStop {
+                                                        position: 0.0
+                                                        color: "#1E324B"
+                                                    }
+                                                    GradientStop {
+                                                        position: 1.0
+                                                        color: "#17263B"
+                                                    }
+                                                }
                                             border.width: right_area.rec_border_width
                                             border.color: parent.rec_border_color
                                         }
@@ -394,16 +482,17 @@ Window {
                                             Layout.fillWidth: true
                                             Layout.preferredWidth: 1
                                             radius: main.radius
-                                            color: parent.rec_color
-                                            border.width: right_area.rec_border_width
-                                            border.color: parent.rec_border_color
-                                        }
-                                        Rectangle {
-                                            Layout.fillHeight: true
-                                            Layout.fillWidth: true
-                                            Layout.preferredWidth: 1
-                                            radius: main.radius
-                                            color: parent.rec_color
+                                            gradient: Gradient {
+                                                    orientation: Gradient.Vertical
+                                                    GradientStop {
+                                                        position: 0.0
+                                                        color: "#1E324B"
+                                                    }
+                                                    GradientStop {
+                                                        position: 1.0
+                                                        color: "#17263B"
+                                                    }
+                                                }
                                             border.width: right_area.rec_border_width
                                             border.color: parent.rec_border_color
                                         }
@@ -415,7 +504,7 @@ Window {
                     RowLayout {
                         Layout.fillHeight: true
                         Layout.fillWidth: true
-                        Layout.preferredHeight: 6
+                        Layout.preferredHeight: 4
                         spacing: main.spacing_no
                         Rectangle {
                             Layout.fillHeight: true

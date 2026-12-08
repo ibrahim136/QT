@@ -132,6 +132,8 @@ appSmart_Home_autogen/timestamp: CMakeFiles/appSmart_Home.dir/compiler_depend.ts
 
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/icons.qrc
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Info.json
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lightbulb_white.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lightbulb.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/weather.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/morning.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/night.svg
