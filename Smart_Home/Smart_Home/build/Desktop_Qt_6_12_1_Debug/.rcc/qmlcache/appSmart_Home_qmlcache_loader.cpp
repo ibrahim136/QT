@@ -13,6 +13,62 @@ namespace _qt_qml_Smart_Home_Main_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
+namespace _qt_qml_Smart_Home_Left_Bar_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Header_Area_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Status_Row_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Living_Room_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Climate_Card_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Energy_Card_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_Security_Card_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
 
 }
 namespace {
@@ -28,6 +84,13 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 
 Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Main_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Left_Bar.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Left_Bar_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Header_Area.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Header_Area_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Status_Row.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Status_Row_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Living_Room.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Living_Room_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Climate_Card.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Climate_Card_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Energy_Card.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Energy_Card_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/Security_Card.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_Security_Card_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

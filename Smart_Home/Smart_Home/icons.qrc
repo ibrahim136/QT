@@ -12,4 +12,19 @@
         <file>smart_tv.svg</file>
         <file>smart_tv_white.svg</file>
     </qresource>
+    <qresource prefix="/new/prefix3">
+        <file>climate.svg</file>
+        <file>climate_active.svg</file>
+        <file>energy.svg</file>
+        <file>energy_active.svg</file>
+        <file>home.svg</file>
+        <file>home_active.svg</file>
+        <file>lighting.svg</file>
+        <file>lighting_active.svg</file>
+        <file>security.svg</file>
+        <file>security_active.svg</file>
+        <file>settings.svg</file>
+        <file>settings_active.svg</file>
+        <file>smart_home_logo.svg</file>
+    </qresource>
 </RCC>

@@ -3,3 +3,10 @@
 --resource
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmart_Home_raw_qml_0.qrc
 /qt/qml/Smart_Home/Main.qml
+/qt/qml/Smart_Home/Left_Bar.qml
+/qt/qml/Smart_Home/Header_Area.qml
+/qt/qml/Smart_Home/Status_Row.qml
+/qt/qml/Smart_Home/Living_Room.qml
+/qt/qml/Smart_Home/Climate_Card.qml
+/qt/qml/Smart_Home/Energy_Card.qml
+/qt/qml/Smart_Home/Security_Card.qml

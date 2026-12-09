@@ -23,6 +23,13 @@ qt_add_qml_module(appSmart_Home
     URI Smart_Home
     QML_FILES
     Main.qml
+    Left_Bar.qml
+        Header_Area.qml
+        Status_Row.qml
+        Living_Room.qml
+        Climate_Card.qml
+        Energy_Card.qml
+        Security_Card.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

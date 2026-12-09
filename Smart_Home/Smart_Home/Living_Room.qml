@@ -1,0 +1,322 @@
+import QtQuick
+import QtQuick.Layouts
+import QtQuick.Controls.Material
+Rectangle {
+    Layout.fillHeight: true
+    Layout.fillWidth: true
+    Layout.preferredWidth: 1
+    radius: 15
+    color: "#122031"
+    border.width: 1
+    border.color: "#263449"
+    ColumnLayout {
+        Layout.fillHeight: true
+        Layout.fillWidth: true
+        anchors.fill: parent
+        anchors.margins: 20
+        spacing: 15
+        RowLayout {
+            Layout.fillHeight: true
+            Layout.preferredHeight: 1
+            Layout.fillWidth: true
+            Text {
+                verticalAlignment: Text.AlignVCenter
+                fontSizeMode: Text.Fit
+                font.pixelSize: 16
+                text: "Living Room"
+                color: "#E2E8F0"
+            }
+            Item {
+                Layout.fillHeight: true
+                Layout.fillWidth: true
+            }
+            Text {
+                verticalAlignment: Text.AlignBottom
+                fontSizeMode: Text.Fit
+                font.pixelSize: 15
+                text: "4 devices"
+                color: "#7B8898"
+            }
+        }
+        GridLayout {
+            id: devices
+            columns: 2
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.preferredHeight: 10
+            columnSpacing: 15*0.75
+            rowSpacing: 15*0.75
+            property color rec_color: "#1B2C44"
+            property color rec_border_color: "#263B59"
+            Rectangle {
+                Layout.fillHeight: true
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                radius: 15
+                gradient: Gradient {
+                        orientation: Gradient.Vertical
+                        GradientStop {
+                            position: 0.0
+                            color: "#1E324B"
+                        }
+                        GradientStop {
+                            position: 1.0
+                            color: "#17263B"
+                        }
+                    }
+                border.width: 1
+                border.color: parent.rec_border_color
+                ColumnLayout{
+                    Layout.fillHeight: true
+                    Layout.fillWidth: true
+                    anchors.fill: parent
+                    RowLayout{
+                        Layout.margins: 20*0.25
+                        Layout.fillHeight: true
+                        Layout.preferredHeight:1
+                        Layout.fillWidth: true
+                        Image{
+                            id:bulb
+
+                            Layout.preferredWidth: 25
+                            Layout.preferredHeight: 25
+                            source: "qrc:/new/prefix2/lightbulb_white.svg"
+                            fillMode: Image.PreserveAspectFit
+                        }
+                        Item{Layout.fillWidth: true}
+                        Switch{
+                            id:bulb_switch
+
+                            indicator: Rectangle {
+                                implicitWidth: 40
+                                implicitHeight: implicitWidth/2
+                                x: bulb_switch.leftPadding
+                                y: parent.height / 2 - height / 2
+                                radius: 13
+                                color: bulb_switch.checked ? "#38BDF8" : "#ffffff"
+                                border.color: bulb_switch.checked ? "#38BDF8" : "#cccccc"
+
+                                Rectangle {
+                                    x: bulb_switch.checked ? parent.width - width : 0
+                                    width: parent.implicitHeight
+                                    height: parent.implicitHeight
+                                    radius: 13
+                                    color: bulb_switch.down ? "#cccccc" : "#ffffff"
+                                    border.color: bulb_switch.checked ? (bulb_switch.down ? "#17a81a" : "#21be2b") : "#999999"
+                                }
+                            }
+
+
+
+
+                            onCheckedChanged:{
+                                if(checked){
+                                    bulb.source="qrc:/new/prefix2/lightbulb.svg"
+                                    light_slider.value=20
+                                    light_slider.enabled=true
+                                }
+                                else{
+                                    bulb.source="qrc:/new/prefix2/lightbulb_white.svg"
+                                    light_slider.value=0
+                                    light_slider.enabled=false
+                                }
+                            }
+                        }
+                    }
+                    ColumnLayout{
+                        Layout.fillHeight: true
+                        Layout.fillWidth: true
+                        Layout.preferredHeight:1
+                        Layout.margins: 20*0.25
+                        spacing:0
+                        Text{
+                            text: "Main Light"
+                            color: "#E2E8F0"
+                            font.pixelSize: 16
+                            verticalAlignment: Text.AlignTop
+                            fontSizeMode: Text.Fit
+                        }
+                        Text{
+                            id:light_percentage
+                            Layout.margins:0
+                            text: "0%"
+                            color: "#7B8898"
+                            font.pixelSize: 12
+                            verticalAlignment: Text.AlignTop
+                            fontSizeMode: Text.Fit
+                        }
+                    }
+                    Slider{
+                        id:light_slider
+                        Layout.fillWidth:true
+                        Layout.margins:20
+                        Material.accent:"#38BDF8"
+                        from:0
+                        to:100
+                        value:0
+                        enabled:false
+                        onValueChanged:{
+                            if (value===0){
+                                bulb_switch.checked = false
+                            }
+                            light_percentage.text=Math.round(value)+"%"
+
+
+                        }
+                    }
+
+                    Item {
+                        Layout.fillHeight: true
+                        Layout.fillWidth: true
+                    }
+                }
+            }
+            Rectangle {
+                Layout.fillHeight: true
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                radius: 15
+                gradient: Gradient {
+                        orientation: Gradient.Vertical
+                        GradientStop {
+                            position: 0.0
+                            color: "#1E324B"
+                        }
+                        GradientStop {
+                            position: 1.0
+                            color: "#17263B"
+                        }
+                    }
+                border.width: 1
+                border.color: parent.rec_border_color
+                ColumnLayout{
+                    Layout.fillHeight: true
+                    Layout.fillWidth: true
+                    anchors.fill: parent
+                    RowLayout{
+                        Layout.margins: 20*0.25
+                        Layout.fillHeight: true
+                        Layout.preferredHeight:1
+                        Layout.fillWidth: true
+                        Image{
+                            id:_TV
+
+                            Layout.preferredWidth: 25
+                            Layout.preferredHeight: 25
+                            source: "qrc:/new/prefix2/smart_tv_white.svg"
+                            fillMode: Image.PreserveAspectFit
+                        }
+                        Item{Layout.fillWidth: true}
+                        Switch{
+                            id:_TV_switch
+
+                            indicator: Rectangle {
+                                implicitWidth: 40
+                                implicitHeight: implicitWidth/2
+                                x: _TV_switch.leftPadding
+                                y: parent.height / 2 - height / 2
+                                radius: 13
+                                color: _TV_switch.checked ? "#38BDF8" : "#ffffff"
+                                border.color: _TV_switch.checked ? "#38BDF8" : "#cccccc"
+
+                                Rectangle {
+                                    x: _TV_switch.checked ? parent.width - width : 0
+                                    width: parent.implicitHeight
+                                    height: parent.implicitHeight
+                                    radius: 13
+                                    color: _TV_switch.down ? "#cccccc" : "#ffffff"
+                                    border.color: _TV_switch.checked ? (_TV_switch.down ? "#17a81a" : "#21be2b") : "#999999"
+                                }
+                            }
+
+
+
+
+                            onCheckedChanged:{
+                                if(checked){
+                                    _TV.source="qrc:/new/prefix2/smart_tv.svg"
+                                    _TV_state.text="On"
+
+                                }
+                                else{
+                                    _TV.source="qrc:/new/prefix2/smart_tv_white.svg"
+                                    _TV_state.text="Off"
+
+                                }
+                            }
+                        }
+                    }
+                    ColumnLayout{
+                        Layout.fillHeight: true
+                        Layout.fillWidth: true
+                        Layout.preferredHeight:1
+                        Layout.margins: 20*0.25
+                        spacing:0
+                        Text{
+                            text: "Smart TV"
+                            color: "#E2E8F0"
+                            font.pixelSize: 16
+                            verticalAlignment: Text.AlignTop
+                            fontSizeMode: Text.Fit
+                        }
+                        Text{
+                            id:_TV_state
+                            Layout.margins:0
+                            text: "Off"
+                            color: "#7B8898"
+                            font.pixelSize: 12
+                            verticalAlignment: Text.AlignTop
+                            fontSizeMode: Text.Fit
+                        }
+                    }
+
+
+                    Item {
+                        Layout.fillHeight: true
+                        Layout.fillWidth: true
+                    }
+                }
+            }
+
+            Rectangle {
+                Layout.fillHeight: true
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                radius: 15
+                gradient: Gradient {
+                        orientation: Gradient.Vertical
+                        GradientStop {
+                            position: 0.0
+                            color: "#1E324B"
+                        }
+                        GradientStop {
+                            position: 1.0
+                            color: "#17263B"
+                        }
+                    }
+                border.width: 1
+                border.color: parent.rec_border_color
+            }
+            Rectangle {
+                Layout.fillHeight: true
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                radius: 15
+                gradient: Gradient {
+                        orientation: Gradient.Vertical
+                        GradientStop {
+                            position: 0.0
+                            color: "#1E324B"
+                        }
+                        GradientStop {
+                            position: 1.0
+                            color: "#17263B"
+                        }
+                    }
+                border.width: 1
+                border.color: parent.rec_border_color
+            }
+        }
+    }
+}
+

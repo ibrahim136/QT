@@ -554,6 +554,126 @@ build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.o
 
@@ -577,6 +697,54 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.s: build/Desk
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.cpp.s
 
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.o
@@ -674,9 +842,30 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Smart_Home.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Climate_Card_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Energy_Card_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Header_Area_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Left_Bar_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Living_Room_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Main_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Security_Card_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_Status_Row_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.s"

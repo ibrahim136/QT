@@ -3,5 +3,12 @@ export 254.254
 typeinfo appSmart_Home.qmltypes
 prefer :/qt/qml/Smart_Home/
 Main 254.0 Main.qml
+Left_Bar 254.0 Left_Bar.qml
+Header_Area 254.0 Header_Area.qml
+Status_Row 254.0 Status_Row.qml
+Living_Room 254.0 Living_Room.qml
+Climate_Card 254.0 Climate_Card.qml
+Energy_Card 254.0 Energy_Card.qml
+Security_Card 254.0 Security_Card.qml
 depends QtQuick
 
