@@ -78,6 +78,7 @@ CMakeFiles/module_appSmart_Home_aotstats_target: .rcc/qmlcache/module_appSmart_H
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_home_page_page_content_Living_Room_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_home_page_page_content_Security_Card_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_home_page_page_content_Status_Row_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/module_appSmart_Home.aotstatslist
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appSmart_Home.aotstats"
 	/opt/Qt/6.12.1/gcc_64/libexec/qmlaotstats aggregate /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appSmart_Home.aotstatslist /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appSmart_Home.aotstats

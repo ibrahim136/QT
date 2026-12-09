@@ -79,6 +79,7 @@ CMakeFiles/appSmart_Home_copy_qml: .qt/appSmart_Home_qml.txt
 .qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
 .qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
 .qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appSmart_Home qml sources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/appSmart_Home_qml.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

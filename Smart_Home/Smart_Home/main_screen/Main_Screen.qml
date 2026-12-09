@@ -1,20 +1,69 @@
 import QtQuick
 import QtQuick.Layouts
-import "../left_bar"
-import "../home_page"
+import QtQuick.Controls
 
 RowLayout {
-    anchors.fill: parent
-    anchors.rightMargin: 20
-    spacing: 20
+    id:root
+    spacing: Theme.gap
     Left_Bar {
+        id:left_bar
         Layout.fillHeight: true
+        Layout.fillWidth:true
+        Layout.preferredWidth: 100
+        onCurrentIndexChanged: { swipe_view.currentIndex = currentIndex }
+    }
+    SwipeView{
+        id: swipe_view
         Layout.fillWidth: true
-        Layout.preferredWidth: 1
-    }
-    Home_Page{
+        Layout.fillHeight: true
+        Layout.preferredWidth:450
+        orientation: Qt.Vertical
+        clip: true
+        Home_Page{
+
+        }
+        Rectangle{
+            color:"white"
+        }
+        Rectangle{
+            color:"white"
+        }
+        Rectangle{
+            color:"white"
+        }
+        Rectangle{
+            color:"white"
+        }
+        Rectangle{
+            color:"white"
+        }
+        currentIndex: left_bar.currentIndex
+        onCurrentIndexChanged: {left_bar.currentIndex = currentIndex}
 
     }
 
+    Column{
+        Layout.alignment: Qt.AlignVCenter
+        Layout.rightMargin: Theme.gap * 0.5
+        spacing: Theme.gap * 0.4
+        Repeater{
+            model: swipe_view.count
+            delegate: Rectangle{
+                required property int index
+
+                width: Theme.gap * 0.45
+                height: width
+                radius: width / 2
+                color : index === Theme.indicatorInactive
+                TapHandler{
+                    gesturePolicy: TapHandler.ReleaseWithinBounds
+                    onTapped: {
+                        swipe_view.currentIndex = index
+
+                    }
+                }
+            }
+        }
+
+    }
 }
-

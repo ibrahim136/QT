@@ -1,0 +1,41 @@
+pragma Singleton
+import QtQuick
+
+QtObject {
+    property real windowWidth: 1080
+    readonly property real gap: windowWidth * 0.018
+
+    readonly property color windowBackground: "#0B131E"
+    readonly property color sidebarBackground: "#0D1623"
+    readonly property color sidebarBorder: "#1B2738"
+    readonly property color sidebarButtonActiveStart: "#1E3A5F"
+    readonly property color sidebarButtonActiveEnd: "#132338"
+    readonly property color sidebarButtonActiveBorder: "#38BDF8"
+
+    readonly property color textPrimary: "#E2E8F0"
+    readonly property color textSecondary: "#7B8898"
+    readonly property color cardBackground: "#122031"
+    readonly property color cardBorder: "#263449"
+
+    readonly property color accentPrimary: "#38BDF8"
+    readonly property color indicatorInactive: "#263449"
+
+
+    readonly property color modeActiveStart: "#56389E"
+    readonly property color modeActiveEnd: "#2F1F63"
+    readonly property color modeActiveBorder: "#6D4CC2"
+
+    readonly property color modeInactiveBackground: "#122031"
+    readonly property color modeInactiveBorder: "#263449"
+    readonly property color modeText: "#E2E8F0"
+
+    readonly property color deviceCardStart: "#1E324B"
+    readonly property color deviceCardEnd: "#17263B"
+    readonly property color deviceCardBorder: "#263B59"
+
+    readonly property color switchTrackOff: "#FFFFFF"
+    readonly property color switchTrackOffBorder: "#CCCCCC"
+    readonly property color switchThumb: "#FFFFFF"
+    readonly property color switchThumbPressed: "#CCCCCC"
+    readonly property color switchThumbBorderOff: "#999999"
+}

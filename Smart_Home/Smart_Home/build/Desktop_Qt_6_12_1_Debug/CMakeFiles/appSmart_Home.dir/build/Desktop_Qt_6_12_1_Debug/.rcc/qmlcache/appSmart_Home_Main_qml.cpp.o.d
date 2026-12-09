@@ -384,10 +384,6 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qversionnumber.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qspan.h /usr/include/c++/15/cassert \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/q20iterator.h \
- /opt/Qt/6.12.1/gcc_64/include/QtCore/qrandom.h \
- /usr/include/c++/15/random /usr/include/c++/15/bits/random.h \
- /usr/include/x86_64-linux-gnu/c++/15/bits/opt_random.h \
- /usr/include/c++/15/bits/random.tcc \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtimezone.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qjsengine.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qjsmanagedvalue.h \

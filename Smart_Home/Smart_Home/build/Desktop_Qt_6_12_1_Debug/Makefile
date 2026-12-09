@@ -842,6 +842,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -950,6 +974,9 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

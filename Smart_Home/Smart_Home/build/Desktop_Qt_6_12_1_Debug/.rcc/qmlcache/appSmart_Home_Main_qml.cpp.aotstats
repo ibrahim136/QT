@@ -6,35 +6,35 @@
                 {
                     "entries": [
                         {
-                            "codegenResult": 0,
-                            "column": 32,
+                            "codegenResult": 2,
+                            "column": 12,
                             "durationMicroseconds": 0,
-                            "functionName": "scaleFactor",
-                            "line": 12,
-                            "message": ""
+                            "functionName": "color",
+                            "line": 8,
+                            "message": "Could not find property \"color\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "onWidthChanged",
+                            "line": 11,
+                            "message": "Could not find signal \"widthChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 2000,
+                            "functionName": "onCompleted",
+                            "line": 10,
+                            "message": "Cannot access value for name width"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 26,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "radius",
+                            "functionName": "fill",
                             "line": 14,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "margin_no",
-                            "line": 15,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "spacing_no",
-                            "line": 16,
                             "message": ""
                         }
                     ],

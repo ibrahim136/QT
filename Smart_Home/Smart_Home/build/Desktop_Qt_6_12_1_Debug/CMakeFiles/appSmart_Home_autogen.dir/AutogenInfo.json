@@ -1448,6 +1448,7 @@
 		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
 		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
 		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
+		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
 		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmart_Home_conf.cmake",
@@ -1536,6 +1537,7 @@
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appsmart_home_qmltyperegistrations.cpp"
 	],
 	"MULTI_CONFIG" : false,
@@ -1572,6 +1574,7 @@
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_qmlcache_loader.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_theme_Theme_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appsmart_home_qmltyperegistrations.cpp"
 	],
 	"UIC_UI_FILES" : [],

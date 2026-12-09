@@ -82,6 +82,7 @@ CMakeFiles/appSmart_Home_qmlimportscan: .qt/qml_imports/appSmart_Home_build.cmak
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appSmart_Home"
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmart_Home_build.rsp
 

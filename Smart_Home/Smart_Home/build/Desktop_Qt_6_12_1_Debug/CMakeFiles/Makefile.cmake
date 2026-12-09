@@ -987,6 +987,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "Smart_Home/home_page/qmldir"
   "Smart_Home/left_bar/qmldir"
   "Smart_Home/home_page/page_content/qmldir"
+  "Smart_Home/theme/qmldir"
   ".qt/rcc/appSmart_Home_raw_qml_0_extra_qmldirs.qrc"
   "Smart_Home/qmldir"
   ".qt/.qmlls.build.ini.part"

@@ -5,7 +5,8 @@ Rectangle {
     Layout.fillHeight: true
     Layout.fillWidth: true
     Layout.preferredWidth: 1
-    radius: 15
+    radius: Theme.gap * 0.75
+    //Layout.margins:Theme.gap * 0.75
     color: "#122031"
     border.width: 1
     border.color: "#263449"
@@ -13,8 +14,8 @@ Rectangle {
         Layout.fillHeight: true
         Layout.fillWidth: true
         anchors.fill: parent
-        anchors.margins: 20
-        spacing: 15
+        anchors.margins: Theme.gap * 0.75
+        spacing: Theme.gap * 0.75
         RowLayout {
             Layout.fillHeight: true
             Layout.preferredHeight: 1

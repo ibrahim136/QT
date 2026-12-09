@@ -2,9 +2,7 @@ import QtQuick
 import QtQuick.Layouts
 ColumnLayout {
     id: right_area
-    Layout.fillHeight: true
-    Layout.fillWidth: true
-    Layout.preferredWidth: 5
+    Layout.preferredWidth: 4.5
     spacing: 20
     Layout.bottomMargin: 20
     Layout.topMargin: 20

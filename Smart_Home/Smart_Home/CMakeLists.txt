@@ -19,6 +19,10 @@ target_sources(appSmart_Home
         icons.qrc
 )
 
+set_source_files_properties(theme/Theme.qml
+    PROPERTIES QT_QML_SINGLETON_TYPE TRUE
+)
+
 qt_add_qml_module(appSmart_Home
     URI Smart_Home
     QML_FILES
@@ -35,6 +39,7 @@ qt_add_qml_module(appSmart_Home
         home_page/page_content/Living_Room.qml
         home_page/page_content/Security_Card.qml
         home_page/page_content/Status_Row.qml
+        theme/Theme.qml
 
 )
 
@@ -58,3 +63,4 @@ install(TARGETS appSmart_Home
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
+

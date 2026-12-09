@@ -77,6 +77,7 @@ CMakeFiles/appSmart_Home_qmllint: /home/ibrahim-haggag/Documents/Qt/Smart_Home/S
 CMakeFiles/appSmart_Home_qmllint: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
 CMakeFiles/appSmart_Home_qmllint: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
 CMakeFiles/appSmart_Home_qmllint: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
+CMakeFiles/appSmart_Home_qmllint: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml
 CMakeFiles/appSmart_Home_qmllint: .rcc/qmllint/appSmart_Home.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appSmart_Home.rsp
 

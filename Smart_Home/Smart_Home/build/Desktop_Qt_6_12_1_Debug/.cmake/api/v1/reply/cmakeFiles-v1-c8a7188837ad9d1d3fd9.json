@@ -6054,6 +6054,10 @@
 		},
 		{
 			"isExternal" : true,
+			"path" : "/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in"
+		},
+		{
+			"isExternal" : true,
 			"path" : "/opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in"
 		},
 		{
