@@ -15,10 +15,26 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 12,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 9,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 18,
+                            "line": 17,
                             "message": ""
                         },
                         {
@@ -26,7 +42,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 16,
+                            "line": 15,
                             "message": ""
                         },
                         {
@@ -34,7 +50,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 17,
+                            "line": 16,
                             "message": ""
                         },
                         {
@@ -42,7 +58,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 24,
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -50,15 +66,31 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
                             "line": 25,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 23,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 35,
+                            "line": 31,
                             "message": ""
                         },
                         {
@@ -66,7 +98,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 36,
+                            "line": 32,
                             "message": ""
                         },
                         {
@@ -74,7 +106,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "columnSpacing",
-                            "line": 48,
+                            "line": 44,
                             "message": ""
                         },
                         {
@@ -82,15 +114,15 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "rowSpacing",
-                            "line": 49,
+                            "line": 45,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 38,
+                            "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "orientation",
-                            "line": 58,
+                            "line": 61,
                             "message": ""
                         },
                         {
@@ -98,7 +130,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 69,
+                            "line": 72,
                             "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
                         },
                         {
@@ -106,7 +138,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 73,
+                            "line": 76,
                             "message": ""
                         },
                         {
@@ -114,7 +146,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 75,
+                            "line": 78,
                             "message": ""
                         },
                         {
@@ -122,7 +154,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 85,
+                            "line": 88,
                             "message": ""
                         },
                         {
@@ -130,7 +162,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "onCheckedChanged",
-                            "line": 113,
+                            "line": 116,
                             "message": ""
                         },
                         {
@@ -138,7 +170,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 93,
+                            "line": 96,
                             "message": ""
                         },
                         {
@@ -146,7 +178,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 94,
+                            "line": 97,
                             "message": ""
                         },
                         {
@@ -154,22 +186,6 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "y",
-                            "line": 95,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 97,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 47,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
                             "line": 98,
                             "message": ""
                         },
@@ -177,168 +193,8 @@
                             "codegenResult": 0,
                             "column": 40,
                             "durationMicroseconds": 0,
-                            "functionName": "x",
-                            "line": 101,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 102,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 45,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 103,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 105,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 51,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 106,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 41,
-                            "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 131,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 48,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 137,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "fontSizeMode",
-                            "line": 138,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 48,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
-                            "line": 146,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "fontSizeMode",
-                            "line": 147,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 40,
-                            "durationMicroseconds": 1000,
-                            "functionName": "onValueChanged",
-                            "line": 159,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 38,
-                            "durationMicroseconds": 0,
-                            "functionName": "orientation",
-                            "line": 181,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 192,
-                            "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 196,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 41,
-                            "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 198,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 39,
-                            "durationMicroseconds": 0,
-                            "functionName": "fillMode",
-                            "line": 208,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 46,
-                            "durationMicroseconds": 0,
-                            "functionName": "onCheckedChanged",
-                            "line": 236,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "implicitHeight",
-                            "line": 216,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "x",
-                            "line": 217,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "y",
-                            "line": 218,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 220,
+                            "line": 100,
                             "message": ""
                         },
                         {
@@ -346,7 +202,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 221,
+                            "line": 101,
                             "message": ""
                         },
                         {
@@ -354,7 +210,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 224,
+                            "line": 104,
                             "message": ""
                         },
                         {
@@ -362,7 +218,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 225,
+                            "line": 105,
                             "message": ""
                         },
                         {
@@ -370,7 +226,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 226,
+                            "line": 106,
                             "message": ""
                         },
                         {
@@ -378,7 +234,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 228,
+                            "line": 108,
                             "message": ""
                         },
                         {
@@ -386,7 +242,7 @@
                             "column": 51,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 229,
+                            "line": 109,
                             "message": ""
                         },
                         {
@@ -394,7 +250,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 254,
+                            "line": 134,
                             "message": ""
                         },
                         {
@@ -402,7 +258,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 260,
+                            "line": 140,
                             "message": ""
                         },
                         {
@@ -410,7 +266,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 261,
+                            "line": 141,
                             "message": ""
                         },
                         {
@@ -418,7 +274,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 269,
+                            "line": 149,
                             "message": ""
                         },
                         {
@@ -426,40 +282,312 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 270,
+                            "line": 150,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "orientation",
+                            "line": 168,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 179,
+                            "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "orientation",
+                            "line": 187,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 198,
+                            "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "radius",
+                            "line": 207,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "orientation",
+                            "line": 212,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 215,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 219,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 223,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "margins",
+                            "line": 229,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 230,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredWidth",
+                            "line": 236,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
+                            "line": 237,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 241,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
+                            "line": 242,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 240,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 247,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fillMode",
+                            "line": 248,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "opacity",
+                            "line": 249,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 246,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 38,
                             "durationMicroseconds": 0,
-                            "functionName": "orientation",
+                            "functionName": "onCheckedChanged",
                             "line": 288,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 299,
-                            "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
-                        },
-                        {
                             "codegenResult": 0,
-                            "column": 38,
+                            "column": 41,
                             "durationMicroseconds": 0,
-                            "functionName": "orientation",
-                            "line": 307,
+                            "functionName": "implicitHeight",
+                            "line": 262,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 31,
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 263,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "y",
+                            "line": 264,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 318,
-                            "message": "Cannot load property rec_border_color from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml)::parent with type QQuickItem."
+                            "line": 266,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 267,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 273,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 274,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 275,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 277,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 278,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "margins",
+                            "line": 306,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 309,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 312,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fontSizeMode",
+                            "line": 313,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 321,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fontSizeMode",
+                            "line": 322,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 1000,
+                            "functionName": "onValueChanged",
+                            "line": 334,
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml"

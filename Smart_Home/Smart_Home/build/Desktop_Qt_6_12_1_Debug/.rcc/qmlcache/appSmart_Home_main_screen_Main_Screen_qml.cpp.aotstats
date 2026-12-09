@@ -55,17 +55,17 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 27,
+                            "column": 28,
                             "durationMicroseconds": 0,
-                            "functionName": "alignment",
+                            "functionName": "rightMargin",
                             "line": 46,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 29,
+                            "column": 27,
                             "durationMicroseconds": 0,
-                            "functionName": "rightMargin",
+                            "functionName": "alignment",
                             "line": 47,
                             "message": ""
                         },
@@ -103,11 +103,11 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 25,
+                            "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 57,
-                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: QJSValue -> Theme::indicatorInactive with type QColor (stored as QVariant)"
+                            "message": "Cannot access value for name swipe_view"
                         },
                         {
                             "codegenResult": 0,

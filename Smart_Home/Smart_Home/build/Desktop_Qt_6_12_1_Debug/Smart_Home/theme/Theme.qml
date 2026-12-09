@@ -38,4 +38,7 @@ QtObject {
     readonly property color switchThumb: "#FFFFFF"
     readonly property color switchThumbPressed: "#CCCCCC"
     readonly property color switchThumbBorderOff: "#999999"
+
+    readonly property color switchThumbBorderOn: "#38BDF8"
+    readonly property color switchThumbBorderOnPressed: "#0284C7"
 }

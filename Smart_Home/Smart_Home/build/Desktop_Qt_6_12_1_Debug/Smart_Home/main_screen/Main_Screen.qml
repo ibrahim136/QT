@@ -43,8 +43,8 @@ RowLayout {
     }
 
     Column{
+        Layout.rightMargin:Theme.gap*0.4
         Layout.alignment: Qt.AlignVCenter
-        Layout.rightMargin: Theme.gap * 0.5
         spacing: Theme.gap * 0.4
         Repeater{
             model: swipe_view.count
@@ -54,7 +54,7 @@ RowLayout {
                 width: Theme.gap * 0.45
                 height: width
                 radius: width / 2
-                color : index === Theme.indicatorInactive
+                color: index === swipe_view.currentIndex ? Theme.accentPrimary : Theme.indicatorInactive
                 TapHandler{
                     gesturePolicy: TapHandler.ReleaseWithinBounds
                     onTapped: {
