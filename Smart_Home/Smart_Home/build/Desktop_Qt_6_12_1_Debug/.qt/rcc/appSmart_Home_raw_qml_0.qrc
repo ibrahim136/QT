@@ -1,13 +1,15 @@
 <RCC>
   <qresource prefix="/qt/qml/Smart_Home/">
     <file alias="Main.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml</file>
-    <file alias="Left_Bar.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Left_Bar.qml</file>
-    <file alias="Header_Area.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Header_Area.qml</file>
-    <file alias="Status_Row.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Status_Row.qml</file>
-    <file alias="Living_Room.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Living_Room.qml</file>
-    <file alias="Climate_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Climate_Card.qml</file>
-    <file alias="Energy_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Energy_Card.qml</file>
-    <file alias="Security_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Security_Card.qml</file>
+    <file alias="main_screen/Main_Screen.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml</file>
+    <file alias="home_page/Home_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml</file>
+    <file alias="left_bar/Left_Bar.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml</file>
+    <file alias="home_page/page_content/Climate_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml</file>
+    <file alias="home_page/page_content/Energy_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml</file>
+    <file alias="home_page/page_content/Header_Area.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml</file>
+    <file alias="home_page/page_content/Living_Room.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml</file>
+    <file alias="home_page/page_content/Security_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml</file>
+    <file alias="home_page/page_content/Status_Row.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml</file>
   </qresource>
 </RCC>
 

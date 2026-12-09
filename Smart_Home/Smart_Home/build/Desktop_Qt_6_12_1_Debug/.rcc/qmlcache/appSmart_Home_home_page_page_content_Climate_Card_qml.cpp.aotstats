@@ -1,0 +1,39 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 12,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 19,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "fontSizeMode",
+                            "line": 20,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml"
+                }
+            ],
+            "moduleId": "Smart_Home(appSmart_Home)"
+        }
+    ]
+}

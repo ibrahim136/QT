@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/Smart_Home/">
+    <file alias="main_screen/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/main_screen/qmldir</file>
+    <file alias="home_page/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/home_page/qmldir</file>
+    <file alias="left_bar/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/left_bar/qmldir</file>
+    <file alias="home_page/page_content/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/home_page/page_content/qmldir</file>
+  </qresource>
+</RCC>
+

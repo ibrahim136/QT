@@ -27,4 +27,5 @@
         <file>settings_active.svg</file>
         <file>smart_home_logo.svg</file>
     </qresource>
+    <qresource prefix="/"/>
 </RCC>

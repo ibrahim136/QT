@@ -71,14 +71,17 @@ CMakeFiles/appSmart_Home_qmlimportscan: .qt/qml_imports/appSmart_Home_build.cmak
 .qt/qml_imports/appSmart_Home_build.cmake: /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner
 .qt/qml_imports/appSmart_Home_build.cmake: .qt/rcc/qmake_Smart_Home.qrc
 .qt/qml_imports/appSmart_Home_build.cmake: .qt/rcc/appSmart_Home_raw_qml_0.qrc
+.qt/qml_imports/appSmart_Home_build.cmake: .qt/rcc/appSmart_Home_raw_qml_0_extra_qmldirs.qrc
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Left_Bar.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Header_Area.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Status_Row.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Living_Room.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Climate_Card.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Energy_Card.qml
-.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Security_Card.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appSmart_Home"
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmart_Home_build.rsp
 

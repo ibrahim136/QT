@@ -68,13 +68,15 @@ include CMakeFiles/appSmart_Home_qmllint_json.dir/progress.make
 
 CMakeFiles/appSmart_Home_qmllint_json: /opt/Qt/6.12.1/gcc_64/bin/qmllint
 CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Left_Bar.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Header_Area.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Status_Row.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Living_Room.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Climate_Card.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Energy_Card.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Security_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
 CMakeFiles/appSmart_Home_qmllint_json: .rcc/qmllint/appSmart_Home_json.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appSmart_Home_json.rsp
 

@@ -104,7 +104,7 @@
                         {
                             "codegenResult": 0,
                             "column": 46,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onCheckedChanged",
                             "line": 112,
                             "message": ""

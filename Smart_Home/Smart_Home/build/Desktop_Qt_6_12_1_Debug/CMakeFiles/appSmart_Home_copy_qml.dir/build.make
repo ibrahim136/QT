@@ -70,13 +70,15 @@ CMakeFiles/appSmart_Home_copy_qml: .qt/appSmart_Home_qml.txt
 
 .qt/appSmart_Home_qml.txt: /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 .qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Left_Bar.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Header_Area.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Status_Row.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Living_Room.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Climate_Card.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Energy_Card.qml
-.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Security_Card.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
+.qt/appSmart_Home_qml.txt: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appSmart_Home qml sources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/appSmart_Home_qml.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 
