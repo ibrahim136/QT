@@ -25,12 +25,12 @@ QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
     using namespace QQmlPrivate::AOTLookupValidation;
     return {
         { Lookup{ Type{ u""_s, u"QQuickRowLayout"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"parent"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QQuickItem"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 0 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"gap"_s, u""_s }, PropertySignature{ Type{ u""_s, u"double"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 1 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveBorder"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 16 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveEnd"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 15 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveStart"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 14 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeInactiveBackground"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 17 } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeInactiveBorder"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 18 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"gap"_s, u""_s }, PropertySignature{ Type{ u""_s, u"double"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 2 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveBorder"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 17 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveEnd"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 16 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeActiveStart"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 15 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeInactiveBackground"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 18 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"modeInactiveBorder"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QColor"_s, u"QQuickColorValueType"_s, QTypeRevision(), IsComposite::No, IsIC::No }, 19 } },
     };
 }
 

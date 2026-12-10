@@ -5,7 +5,7 @@
 		"commands" : 
 		[
 			"add_custom_target",
-			"_qt_internal_target_enable_qmllint",
+			"_qt_internal_target_enable_qmlpreview",
 			"qt6_target_qml_sources",
 			"qt6_add_qml_module",
 			"qt_add_qml_module"
@@ -23,7 +23,7 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 22,
+				"line" : 26,
 				"parent" : 0
 			},
 			{
@@ -41,13 +41,13 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 3872,
+				"line" : 3876,
 				"parent" : 3
 			},
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 1743,
+				"line" : 1957,
 				"parent" : 4
 			}
 		]
@@ -55,15 +55,15 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df"
+			"id" : "appSmart_Home::@6890427a1f51a3e7e1df"
 		}
 	],
 	"folder" : 
 	{
-		"name" : "QtInternalTargets/QmlLinter"
+		"name" : "QtInternalTargets/QmlPreview"
 	},
-	"id" : "appSmart_Home_qmllint_json::@6890427a1f51a3e7e1df",
-	"name" : "appSmart_Home_qmllint_json",
+	"id" : "appSmart_Home_qmlpreview::@6890427a1f51a3e7e1df",
+	"name" : "appSmart_Home_qmlpreview",
 	"paths" : 
 	{
 		"build" : ".",
@@ -91,13 +91,13 @@
 		{
 			"backtrace" : 5,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_qmllint_json",
+			"path" : "build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_qmlpreview",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_qmllint_json.rule",
+			"path" : "build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_qmlpreview.rule",
 			"sourceGroupIndex" : 1
 		}
 	],

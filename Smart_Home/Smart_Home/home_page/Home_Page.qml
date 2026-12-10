@@ -3,9 +3,7 @@ import QtQuick.Layouts
 ColumnLayout {
     id: right_area
     Layout.preferredWidth: 4.5
-    spacing: 20
-    Layout.bottomMargin: 20
-    Layout.topMargin: 20
+    spacing: Theme.gap
     Header_Area {}
     Status_Row {}
 
@@ -23,9 +21,7 @@ ColumnLayout {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
                 Layout.preferredHeight: 6
-                ColumnLayout {
-                    Living_Room {}
-                }
+                Living_Room {}
             }
             RowLayout {
                 Layout.fillHeight: true

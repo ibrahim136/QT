@@ -296,7 +296,9 @@ appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Q
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: CMakeFiles/appSmart_Home_autogen.dir/AutoRcc_icons_EWIEGA46WW_Info.json
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lightbulb_white.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/smart_tv_white.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/speaker_white.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lightbulb.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/speaker_yellow.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/smart_tv.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/energy_active.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/energy.svg
@@ -312,7 +314,9 @@ appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Q
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/smart_home_logo.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/security_active.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/weather.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/fan_yellow.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/morning.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/fan_white.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/night.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/movie.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/away.svg

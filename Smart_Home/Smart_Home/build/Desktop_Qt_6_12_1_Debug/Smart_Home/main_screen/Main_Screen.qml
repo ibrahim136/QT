@@ -19,8 +19,9 @@ RowLayout {
         Layout.preferredWidth:450
         orientation: Qt.Vertical
         clip: true
+        Layout.topMargin: Theme.gap
+        Layout.bottomMargin: Theme.gap
         Home_Page{
-
         }
         Rectangle{
             color:"white"

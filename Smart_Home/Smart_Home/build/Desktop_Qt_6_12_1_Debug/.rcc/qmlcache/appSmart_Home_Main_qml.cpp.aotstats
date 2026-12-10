@@ -23,6 +23,14 @@
                         },
                         {
                             "codegenResult": 2,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onHeightChanged",
+                            "line": 12,
+                            "message": "Could not find signal \"heightChanged\"."
+                        },
+                        {
+                            "codegenResult": 2,
                             "column": 28,
                             "durationMicroseconds": 2000,
                             "functionName": "onCompleted",
@@ -34,7 +42,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 14,
+                            "line": 15,
                             "message": ""
                         }
                     ],

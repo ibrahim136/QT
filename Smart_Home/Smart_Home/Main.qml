@@ -7,8 +7,9 @@ ApplicationWindow {
     visible: true
     color: Theme.windowBackground
     title: "Smart Home"
-    Component.onCompleted: Theme.windowWidth = width
+    Component.onCompleted: {Theme.windowWidth = width; Theme.windowHeight = height}
     onWidthChanged: Theme.windowWidth = width
+    onHeightChanged: Theme.windowHeight = height
 
     Main_Screen {
         anchors.fill: parent

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FACC15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="2.2" />
+  <path d="M 13.6 10.2 C 15.6 5.2, 19.6 4.4, 20.3 6.5 C 21.0 8.6, 18.8 12.2, 13.8 13.6" />
+  <path d="M 13.6 10.2 C 15.6 5.2, 19.6 4.4, 20.3 6.5 C 21.0 8.6, 18.8 12.2, 13.8 13.6" transform="rotate(90 12 12)" />
+  <path d="M 13.6 10.2 C 15.6 5.2, 19.6 4.4, 20.3 6.5 C 21.0 8.6, 18.8 12.2, 13.8 13.6" transform="rotate(180 12 12)" />
+  <path d="M 13.6 10.2 C 15.6 5.2, 19.6 4.4, 20.3 6.5 C 21.0 8.6, 18.8 12.2, 13.8 13.6" transform="rotate(270 12 12)" />
+</svg>

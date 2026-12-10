@@ -5,6 +5,14 @@
             "moduleFiles": [
                 {
                     "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 14,
+                            "durationMicroseconds": 2000,
+                            "functionName": "spacing",
+                            "line": 6,
+                            "message": ""
+                        }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml"
                 }

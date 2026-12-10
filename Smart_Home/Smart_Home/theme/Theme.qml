@@ -3,7 +3,8 @@ import QtQuick
 
 QtObject {
     property real windowWidth: 1080
-    readonly property real gap: windowWidth * 0.018
+    property real windowHeight: 720
+    readonly property real gap: Math.min(windowWidth, windowHeight) * 0.025
 
     readonly property color windowBackground: "#0B131E"
     readonly property color sidebarBackground: "#0D1623"

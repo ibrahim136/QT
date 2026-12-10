@@ -5,10 +5,14 @@
         <file>night.svg</file>
         <file>away.svg</file>
         <file>weather.svg</file>
+        <file>fan_white.svg</file>
+        <file>fan_yellow.svg</file>
     </qresource>
     <qresource prefix="/new/prefix2">
         <file>lightbulb.svg</file>
         <file>lightbulb_white.svg</file>
+        <file>speaker_white.svg</file>
+        <file>speaker_yellow.svg</file>
         <file>smart_tv.svg</file>
         <file>smart_tv_white.svg</file>
     </qresource>
