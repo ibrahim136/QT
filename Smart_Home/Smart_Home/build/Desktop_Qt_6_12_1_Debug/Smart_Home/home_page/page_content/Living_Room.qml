@@ -121,7 +121,6 @@ Rectangle {
         property bool is_rotate_on
         function setDeviceState(on, val) {
             _switch.checked = on
-            light_slider.enabled = on
             light_slider.value = val
         }
         gradient : Gradient {
@@ -241,7 +240,7 @@ Rectangle {
                 Text{
                     id:light_percentage
                     Layout.margins:0
-                    property string stateText:"Off"
+                    property string stateText: device_card.is_slider ? "0%" : (_switch.checked ? "On" : "Off")
                     text: device_card.is_slider ? "0%" :"Off"
                     color: Theme.textSecondary
                     font.pixelSize: Theme.gap *0.7
@@ -280,12 +279,13 @@ Rectangle {
                 enabled:true
                 Material.accent: _switch.checked ? Theme.accentPrimary : Theme.sliderOffColor
                 onValueChanged:{
-                    if (value === 0) {
-                        if (device_card.is_slider) _switch.checked = false
-                        light_percentage.stateText = !device_card.is_slider ? "Off" : Math.round(value) + "%"
-                    } else {
-                        if (device_card.is_slider && !_switch.checked) _switch.checked = true
-                        light_percentage.stateText = !device_card.is_slider ? "On" : Math.round(value) + "%"
+                    if (device_card.is_slider) {
+                        if (value === 0) {
+                            _switch.checked = false
+                        } else if (!_switch.checked) {
+                            _switch.checked = true
+                        }
+                        light_percentage.stateText = Math.round(value) + "%"
                     }
 
 
