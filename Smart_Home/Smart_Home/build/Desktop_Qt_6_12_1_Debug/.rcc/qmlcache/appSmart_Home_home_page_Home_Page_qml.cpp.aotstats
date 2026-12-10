@@ -12,6 +12,30 @@
                             "functionName": "spacing",
                             "line": 6,
                             "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "onModeSelected",
+                            "line": 10,
+                            "message": "Could not find signal \"modeSelected\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "onModeSelected",
+                            "line": 10,
+                            "message": "Could not find signal \"modeSelected\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCompleted",
+                            "line": 31,
+                            "message": "Cannot retrieve a non-object type by ID: statusRow"
                         }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml"

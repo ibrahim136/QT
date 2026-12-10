@@ -5,7 +5,12 @@ ColumnLayout {
     Layout.preferredWidth: 4.5
     spacing: Theme.gap
     Header_Area {}
-    Status_Row {}
+    Status_Row {
+        id: statusRow
+        onModeSelected: function(index) {
+            livingRoom.applyMode(index)
+        }
+    }
 
     RowLayout {
         Layout.fillHeight: true
@@ -21,7 +26,10 @@ ColumnLayout {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
                 Layout.preferredHeight: 6
-                Living_Room {}
+                Living_Room {
+                    id: livingRoom
+                    Component.onCompleted: applyMode(statusRow.selected_index)
+                }
             }
             RowLayout {
                 Layout.fillHeight: true

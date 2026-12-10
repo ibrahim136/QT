@@ -26,6 +26,27 @@ QtObject {
     readonly property color modeActiveEnd: "#2F1F63"
     readonly property color modeActiveBorder: "#6D4CC2"
 
+    // Morning Mode
+    readonly property color morningActiveStart: "#452712"
+    readonly property color morningActiveEnd: "#29181A"
+    readonly property color morningActiveBorder: "#F59E0B"
+
+    // Away Mode
+    readonly property color awayActiveStart: "#12344D"
+    readonly property color awayActiveEnd: "#152238"
+    readonly property color awayActiveBorder: "#38BDF8"
+
+    // Movie Mode
+    readonly property color movieActiveStart: "#3B1E54"
+    readonly property color movieActiveEnd: "#221738"
+    readonly property color movieActiveBorder: "#A855F7"
+
+    // Night Mode
+    readonly property color nightActiveStart: "#1E2252"
+    readonly property color nightActiveEnd: "#161B36"
+    readonly property color nightActiveBorder: "#818CF8"
+
+
     readonly property color modeInactiveBackground: "#122031"
     readonly property color modeInactiveBorder: "#263449"
     readonly property color modeText: "#E2E8F0"
@@ -42,4 +63,7 @@ QtObject {
 
     readonly property color switchThumbBorderOn: "#38BDF8"
     readonly property color switchThumbBorderOnPressed: "#0284C7"
+
+
+    readonly property color sliderOffColor: "#475569"
 }

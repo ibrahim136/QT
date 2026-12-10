@@ -10,6 +10,24 @@ Rectangle {
     color: Theme.cardBackground
     border.width: 1
     border.color: Theme.cardBorder
+
+    function applyMode(modeIndex) {
+        var devicesList = [mainLight, tv, fan, speaker]
+        var modesConfig = [
+                    [ [true, 40],  [false, 0], [true, 30],  [false, 0]  ],
+                    [ [false, 0],  [false, 0], [false, 0],  [false, 0]  ],
+                    [ [true, 15],  [true, 0],  [true, 20],  [true, 75]  ],
+                    [ [true, 90],  [false, 0], [true, 50],  [false, 0]  ]
+                ]
+
+        var currentConfig = modesConfig[modeIndex]
+        if (!currentConfig) return
+        var i=0
+        for (; i < devicesList.length; i++) {
+            devicesList[i].setDeviceState(currentConfig[i][0], currentConfig[i][1])
+        }
+    }
+
     ColumnLayout {
         Layout.fillHeight: true
         Layout.fillWidth: true
@@ -101,6 +119,11 @@ Rectangle {
         property string text
         property bool is_slider
         property bool is_rotate_on
+        function setDeviceState(on, val) {
+            _switch.checked = on
+            light_slider.enabled = on
+            light_slider.value = val
+        }
         gradient : Gradient {
             orientation: Gradient.Vertical
             GradientStop {
@@ -194,13 +217,10 @@ Rectangle {
 
 
                     onCheckedChanged:{
-                        if(checked){
-                            light_slider.value=20
-                            light_slider.enabled=true
-                        }
-                        else{
-                            light_slider.value=0
-                            light_slider.enabled=false
+                        if (checked) {
+                            if (light_slider.value === 0) light_slider.value = 20
+                        } else {
+                            light_slider.value = 0
                         }
                     }
                 }
@@ -254,29 +274,18 @@ Rectangle {
                 Layout.preferredHeight: Theme.gap * 1.2
                 Layout.minimumHeight: 0
                 padding: 0
-                Material.accent:Theme.accentPrimary
                 from:0
                 to:100
                 value:0
-                enabled:false
+                enabled:true
+                Material.accent: _switch.checked ? Theme.accentPrimary : Theme.sliderOffColor
                 onValueChanged:{
-                    if (value===0){
-                        _switch.checked = false
-                        if (!device_card.is_slider){
-                            light_percentage.stateText= "Off";
-                        }
-                        else{
-                            light_percentage.stateText=Math.round(value)+"%";
-                        }
-
-                    }
-                    else{
-                        if (!device_card.is_slider){
-                            light_percentage.stateText= "On";
-                        }
-                        else{
-                            light_percentage.stateText=Math.round(value)+"%";
-                        }
+                    if (value === 0) {
+                        if (device_card.is_slider) _switch.checked = false
+                        light_percentage.stateText = !device_card.is_slider ? "Off" : Math.round(value) + "%"
+                    } else {
+                        if (device_card.is_slider && !_switch.checked) _switch.checked = true
+                        light_percentage.stateText = !device_card.is_slider ? "On" : Math.round(value) + "%"
                     }
 
 
