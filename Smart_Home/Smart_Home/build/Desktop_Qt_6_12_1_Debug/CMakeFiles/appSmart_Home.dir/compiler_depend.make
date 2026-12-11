@@ -3392,6 +3392,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qpair.h \
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qpointer.h \
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qprocessordetection.h \
+  /opt/Qt/6.12.1/gcc_64/include/QtCore/qrandom.h \
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qrefcount.h \
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qscopedpointer.h \
   /opt/Qt/6.12.1/gcc_64/include/QtCore/qscopeguard.h \
@@ -3529,6 +3530,8 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
   /usr/include/c++/15/bits/postypes.h \
   /usr/include/c++/15/bits/predefined_ops.h \
   /usr/include/c++/15/bits/ptr_traits.h \
+  /usr/include/c++/15/bits/random.h \
+  /usr/include/c++/15/bits/random.tcc \
   /usr/include/c++/15/bits/range_access.h \
   /usr/include/c++/15/bits/refwrap.h \
   /usr/include/c++/15/bits/requires_hosted.h \
@@ -3616,6 +3619,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
   /usr/include/c++/15/pstl/glue_memory_defs.h \
   /usr/include/c++/15/pstl/glue_numeric_defs.h \
   /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/random \
   /usr/include/c++/15/ratio \
   /usr/include/c++/15/set \
   /usr/include/c++/15/stdexcept \
@@ -3757,6 +3761,7 @@ CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmar
   /usr/include/x86_64-linux-gnu/c++/15/bits/error_constants.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/gthr-default.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/opt_random.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
   /usr/include/x86_64-linux-gnu/gnu/stubs.h \
@@ -11368,10 +11373,6 @@ appsmart_home_qmltyperegistrations.cpp:
 
 .rcc/qmlcache/appSmart_Home_home_page_Home_Page_qml.cpp:
 
-.rcc/qmlcache/appSmart_Home_home_page_page_content_Energy_Card_qml.cpp:
-
-.rcc/qmlcache/appSmart_Home_home_page_page_content_Header_Area_qml.cpp:
-
 /opt/Qt/6.12.1/gcc_64/include/QtCore/qrandom.h:
 
 /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtvkblayoutspluginTargets-relwithdebinfo.cmake:
@@ -11383,6 +11384,10 @@ appsmart_home_qmltyperegistrations.cpp:
 /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Network/Qt6NetworkVersionlessAliasTargets.cmake:
 
 /usr/include/c++/15/random:
+
+.rcc/qmlcache/appSmart_Home_home_page_page_content_Energy_Card_qml.cpp:
+
+.rcc/qmlcache/appSmart_Home_home_page_page_content_Header_Area_qml.cpp:
 
 .rcc/qmlcache/appSmart_Home_home_page_page_content_Status_Row_qml.cpp:
 

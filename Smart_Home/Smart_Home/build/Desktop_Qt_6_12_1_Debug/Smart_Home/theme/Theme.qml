@@ -66,4 +66,7 @@ QtObject {
 
 
     readonly property color sliderOffColor: "#475569"
+
+    readonly property color gaugeclimateindicatorcolorInActive: "#1E2C42"
+    readonly property color gaugeclimateindicatorcolorActive: "#38BDF8"
 }
