@@ -69,4 +69,54 @@ QtObject {
 
     readonly property color gaugeclimateindicatorcolorInActive: "#1E2C42"
     readonly property color gaugeclimateindicatorcolorActive: "#38BDF8"
+
+    readonly property color plus_minus_backgound_color: "#1C2A40"
+    readonly property color plus_minus_icon_color: "#CBD5E1"
+
+
+    readonly property color hvacBarBackground: "#1D2C42"
+    readonly property color hvacBarBorder: "#1E2E45"
+    readonly property color hvacStateSelectedBackground: "#38BDF8"
+    readonly property color hvacStateSelectedText: "#0B1523"
+    readonly property color hvacStateUnselectedText: "#8B9BB4"
+
+    readonly property color hvacCoolColor: "#38BDF8"
+    readonly property color hvacHeatColor: "#FB923C"
+    readonly property color hvacAutoColor: "#A78BFA"
+    readonly property color hvacOffColor:  "#64748B"
+
+    readonly property color hvacCoolBorderColor: "#0284C7"
+    readonly property color hvacHeatBorderColor: "#EA580C"
+    readonly property color hvacAutoBorderColor: "#7C3AED"
+    readonly property color hvacOffBorderColor:  "#475569"
+
+
+    readonly property color hvacCoolStrong: "#0284C7"
+    readonly property color hvacCoolSoft:   "#BAE6FD"
+
+    readonly property color hvacHeatStrong: "#EA580C"
+    readonly property color hvacHeatSoft:   "#FED7AA"
+
+    readonly property color hvacAutoStrong: "#7C3AED"
+    readonly property color hvacAutoSoft:   "#DDD6FE"
+
+    readonly property color hvacOffStrong:  "#475569"
+    readonly property color hvacOffSoft:    "#CBD5E1"
+
+
+    readonly property color airQualityGood:      "#4ADE80"
+    readonly property color airQualityModerate:  "#FACC15"
+    readonly property color airQualitySensitive: "#FB923C"
+    readonly property color airQualityUnhealthy: "#F87171"
+    readonly property color airQualityVeryBad:   "#C084FC"
+    readonly property color airQualityHazardous: "#F43F5E"
+
+
+    readonly property color securityArmedText: "#22C55E"
+    readonly property color securityArmedBg: "#15382E"
+    readonly property color securityDisarmedText: "#EF4444"
+    readonly property color securityDisarmedBg: "#381B22"
+    readonly property color securityLiveBadge: "#EF4444"
+    readonly property color securityCamTop: "#151D2B"
+    readonly property color securityCamBottom: "#263042"
 }

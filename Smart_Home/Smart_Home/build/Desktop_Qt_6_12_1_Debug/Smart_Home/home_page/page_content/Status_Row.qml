@@ -5,9 +5,6 @@ RowLayout {
     id: status_row
     signal modeSelected(int index)
     property int selected_index: 0
-    Layout.fillHeight: true
-    Layout.preferredHeight: 5
-    Layout.fillWidth: true
     spacing: Theme.gap * 0.75
     property double status_text_size: Theme.gap * 1
     property double status_image_size: Theme.gap * 1.8

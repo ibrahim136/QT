@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 13,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 2000,
                             "functionName": "radius",
                             "line": 9,
                             "message": ""
@@ -115,6 +115,14 @@
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
                             "line": 52,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 55,
                             "message": ""
                         },
                         {
@@ -440,7 +448,7 @@
                         {
                             "codegenResult": 0,
                             "column": 43,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 208,
                             "message": ""
@@ -562,7 +570,7 @@
                             "column": 32,
                             "durationMicroseconds": 1000,
                             "functionName": "onValueChanged",
-                            "line": 281,
+                            "line": 283,
                             "message": ""
                         },
                         {
@@ -575,10 +583,26 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 274,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 275,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "accent",
-                            "line": 280,
+                            "line": 282,
                             "message": ""
                         }
                     ],

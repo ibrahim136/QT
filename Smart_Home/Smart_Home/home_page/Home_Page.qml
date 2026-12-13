@@ -2,26 +2,29 @@ import QtQuick
 import QtQuick.Layouts
 ColumnLayout {
     id: right_area
-    Layout.preferredWidth: 4.5
+    Layout.fillHeight: true
+    Layout.fillWidth: true
     spacing: Theme.gap
     Header_Area {}
     Status_Row {
         id: statusRow
+        Layout.fillHeight: false
+        Layout.preferredHeight: Theme.gap * 3
         onModeSelected: function(index) {
             livingRoom.applyMode(index)
+            climate_card.mode_selected(index)
         }
     }
 
     RowLayout {
         Layout.fillHeight: true
-        Layout.preferredHeight: 50
         Layout.fillWidth: true
-        spacing: 20
+        spacing: Theme.gap
         ColumnLayout {
             Layout.fillHeight: true
             Layout.fillWidth: true
             Layout.preferredWidth: 6
-            spacing: 20
+            spacing: Theme.gap
             RowLayout {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
@@ -35,14 +38,14 @@ ColumnLayout {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
                 Layout.preferredHeight: 4
-                spacing: 20
+                spacing: Theme.gap
+                Security_Card{
+
+                }
                 Energy_Card{
 
                 }
 
-                Security_Card{
-
-                }
             }
         }
         ColumnLayout {
@@ -55,7 +58,7 @@ ColumnLayout {
                 Layout.fillWidth: true
 
                 Climate_Card{
-
+                    id:climate_card
                 }
             }
         }

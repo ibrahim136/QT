@@ -52,7 +52,7 @@ Rectangle {
                 fontSizeMode: Text.Fit
                 font.pixelSize: Theme.gap * 0.85
                 text: "4 devices"
-                color: "#7B8898"
+                color: Theme.textSecondary
             }
         }
         GridLayout {
@@ -271,6 +271,8 @@ Rectangle {
                 visible:device_card.is_slider
                 Layout.fillWidth:true
                 Layout.preferredHeight: Theme.gap * 1.2
+                handle.width: Theme.gap * 0.75
+                handle.height: Theme.gap * 0.75
                 Layout.minimumHeight: 0
                 padding: 0
                 from:0

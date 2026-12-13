@@ -10,7 +10,7 @@
                             "column": 14,
                             "durationMicroseconds": 2000,
                             "functionName": "spacing",
-                            "line": 6,
+                            "line": 7,
                             "message": ""
                         },
                         {
@@ -18,24 +18,56 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onModeSelected",
-                            "line": 10,
-                            "message": "Could not find signal \"modeSelected\"."
+                            "line": 13,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onModeSelected",
-                            "line": 10,
-                            "message": "Could not find signal \"modeSelected\"."
+                            "line": 13,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
+                            "line": 12,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "spacing",
+                            "line": 22,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "spacing",
+                            "line": 27,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 31,
-                            "message": "Cannot retrieve a non-object type by ID: statusRow"
+                            "line": 34,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "spacing",
+                            "line": 41,
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml"
