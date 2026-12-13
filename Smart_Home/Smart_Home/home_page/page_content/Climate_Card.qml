@@ -309,7 +309,7 @@ Rectangle {
                 Layout.fillWidth:true
                 color:Theme.textSecondary
                 text:hvac_specs.first_text
-                font.pixelSize: Math.min(hvac_specs.height,hvac_specs.width)*0.22
+                font.pixelSize: Math.min(hvac_specs.height,hvac_specs.width)*0.18
             }
             Text{
                 horizontalAlignment:Text.AlignHCenter
@@ -318,7 +318,7 @@ Rectangle {
                 Layout.preferredHeight:4
                 color:hvac_specs.second_color
                 text:hvac_specs.second_text
-                font.pixelSize: Math.min(hvac_specs.height,hvac_specs.width)*0.32
+                font.pixelSize: Math.min(hvac_specs.height,hvac_specs.width)*0.25
                 font.weight:Font.DemiBold
             }
         }

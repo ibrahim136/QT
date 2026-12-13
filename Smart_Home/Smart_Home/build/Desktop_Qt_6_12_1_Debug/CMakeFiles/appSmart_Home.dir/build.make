@@ -304,9 +304,11 @@ appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Q
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/energy.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_active.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_active.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lock_locked_yellow.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/settings.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/security.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/settings_active.svg
+appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lock_unlocked_yellow.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/climate.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting.svg
 appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home.svg

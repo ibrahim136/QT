@@ -25,7 +25,7 @@ Rectangle {
         spacing:0
         Text{
             color:Theme.textPrimary
-            font.pixelSize:Theme.gap*1.5
+            font.pixelSize:Theme.gap*1.2
             text:"Energy"
         }
         RowLayout{
@@ -41,6 +41,7 @@ Rectangle {
             Text{
                 color:Theme.textSecondary
                 font.pixelSize:Theme.gap*0.75
+
                 text: energy_card.selected_index === 6
                       ? "kWh today"
                       : "kWh (" + energy_card.days_list[energy_card.selected_index] + ")"
@@ -86,6 +87,9 @@ Rectangle {
                     Layout.preferredWidth: 1
                     horizontalAlignment: Text.AlignHCenter
                     font.pixelSize: Theme.gap * 0.65
+                    Layout.minimumWidth: 0
+                    fontSizeMode: Text.Fit
+                    minimumPixelSize: 1
                     text: energy_card.days_list[index]
                     color: energy_card.selected_index === index ? Theme.hvacCoolColor : Theme.textSecondary
                 }

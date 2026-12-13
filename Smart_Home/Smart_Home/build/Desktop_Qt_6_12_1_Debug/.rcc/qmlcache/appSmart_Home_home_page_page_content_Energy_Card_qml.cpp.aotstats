@@ -16,7 +16,7 @@
                         {
                             "codegenResult": 0,
                             "column": 13,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 2000,
                             "functionName": "radius",
                             "line": 9,
                             "message": ""
@@ -130,7 +130,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 44,
+                            "line": 45,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Energy_Card::days_list with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 47,
+                            "line": 48,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 54,
+                            "line": 55,
                             "message": "Cannot load property length from Energy_Card::energy_list with type QVariant."
                         },
                         {
@@ -162,7 +162,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 62,
+                            "line": 63,
                             "message": ""
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 63,
+                            "line": 64,
                             "message": ""
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 60,
+                            "line": 61,
                             "message": "Instruction \"generate_CallWithSpread\" not implemented"
                         },
                         {
@@ -186,7 +186,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 61,
+                            "line": 62,
                             "message": ""
                         },
                         {
@@ -194,7 +194,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 66,
+                            "line": 67,
                             "message": ""
                         },
                         {
@@ -202,7 +202,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 65,
+                            "line": 66,
                             "message": ""
                         },
                         {
@@ -210,7 +210,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 79,
+                            "line": 80,
                             "message": ""
                         },
                         {
@@ -218,7 +218,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 82,
+                            "line": 83,
                             "message": "Cannot load property length from Energy_Card::days_list with type QVariant."
                         },
                         {
@@ -226,7 +226,15 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 87,
+                            "line": 88,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fontSizeMode",
+                            "line": 91,
                             "message": ""
                         },
                         {
@@ -234,7 +242,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 89,
+                            "line": 93,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Energy_Card::days_list with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -242,7 +250,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 90,
+                            "line": 94,
                             "message": ""
                         },
                         {
@@ -250,7 +258,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 88,
+                            "line": 89,
                             "message": ""
                         }
                     ],
