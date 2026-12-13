@@ -26,7 +26,7 @@ QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
     return {
         { Lookup{ Type{ u""_s, u"QQuickText"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"text"_s, u""_s }, PropertySignature{ Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 0 } },
         { Lookup{ Type{ u""_s, u"QtObject"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"formatDateTime"_s, u""_s }, MethodSignature{ { u"date"_s, u"format"_s, }, { Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, Type{ u""_s, u"QDateTime"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, Type{ u""_s, u"QString"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 40, IsSignal::No } },
-        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"gap"_s, u""_s }, PropertySignature{ Type{ u""_s, u"double"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 1 } },
+        { Lookup{ Type{ u"Smart_Home"_s, u"Theme"_s, u""_s, QTypeRevision(), IsComposite::Yes, IsIC::No }, u"gap"_s, u""_s }, PropertySignature{ Type{ u""_s, u"double"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, 2 } },
     };
 }
 
