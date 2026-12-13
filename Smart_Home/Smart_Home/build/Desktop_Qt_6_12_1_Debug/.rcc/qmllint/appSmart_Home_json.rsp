@@ -24,5 +24,7 @@
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Mode.qml
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/Lighting_Page.qml
 --json
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_qmllint.json

@@ -1,7 +1,7 @@
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Shapes
-pragma ComponentBehavior: Bound
 Rectangle {
     id:climate_card
     property real target_temperature: 18
@@ -9,11 +9,11 @@ Rectangle {
     readonly property real max_temp:28
     readonly property real min_temp:16
     property bool is_celsius: true
-    property real prev_x
+    property real prev_mode
     property bool turned_off:false
     property int humidity:45
     property int air_quality_aqi: 35
-
+    property int selected_mode: 0
     readonly property string air_quality_text:
         air_quality_aqi <= 50  ? "Good" :
         air_quality_aqi <= 100 ? "Moderate" :
@@ -30,13 +30,13 @@ Rectangle {
     function mode_selected(index)
     {
         if (index == 1){
-            prev_x = select_rec.x
-            select_rec.x=off.x
+            prev_mode = selected_mode
+            selected_mode=3
             turned_off=true
         }
         else if(turned_off && index!=1){
             turned_off=false
-            select_rec.x=prev_x
+            selected_mode=prev_mode
         }
     }
 
@@ -96,15 +96,15 @@ Rectangle {
                     angle: -90
                     GradientStop {
                         position: 0.75
-                        color: select_rec.x == cool.x ? Theme.hvacCoolStrong: select_rec.x == heat.x ? Theme.hvacHeatSoft
-                                                                                                     : select_rec.x == auto.x ? Theme.hvacAutoStrong : Theme.hvacOffStrong
+                        color: climate_card.selected_mode === 0 ? Theme.hvacCoolStrong: climate_card.selected_mode === 1 ? Theme.hvacHeatSoft
+                                                                                                     : climate_card.selected_mode === 2 ? Theme.hvacAutoStrong : Theme.hvacOffStrong
                         Behavior on color { ColorAnimation { duration: 200 } }
                     }
 
                     GradientStop {
                         position: 0
-                        color: select_rec.x == cool.x ? Theme.hvacCoolSoft: select_rec.x == heat.x ? Theme.hvacHeatStrong
-                                                                                                   : select_rec.x == auto.x ? Theme.hvacAutoSoft
+                        color: climate_card.selected_mode === 0 ? Theme.hvacCoolSoft: climate_card.selected_mode === 1 ? Theme.hvacHeatStrong
+                                                                                                   : climate_card.selected_mode === 2 ? Theme.hvacAutoSoft
                                                                                                                             : Theme.hvacOffSoft
                         Behavior on color { ColorAnimation { duration: 200 } }
                     }
@@ -213,13 +213,16 @@ Rectangle {
                 height:_HVAC_BAR.height
                 width:_HVAC_BAR.width/4
                 anchors.verticalCenter:parent.verticalCenter
-                color:(x==cool.x ? Theme.hvacCoolColor : x==heat.x ? Theme.hvacHeatColor
-                                                                   : x==auto.x? Theme.hvacAutoColor : Theme.hvacOffColor)
+
+                color: climate_card.selected_mode === 0 ? Theme.hvacCoolColor :
+                                       climate_card.selected_mode === 1 ? Theme.hvacHeatColor :
+                                       climate_card.selected_mode === 2 ? Theme.hvacAutoColor : Theme.hvacOffColor
                 border.width:1
-                border.color:(x==cool.x ? Theme.hvacCoolBorderColor : x==heat.x ? Theme.hvacHeatBorderColor
-                                                                                : x==auto.x? Theme.hvacAutoBorderColor : Theme.hvacOffBorderColor)
+                border.color: climate_card.selected_mode === 0 ? Theme.hvacCoolBorderColor :
+                            climate_card.selected_mode === 1 ? Theme.hvacHeatBorderColor :
+                          climate_card.selected_mode === 2 ? Theme.hvacAutoBorderColor : Theme.hvacOffBorderColor
                 radius:Theme.gap*0.4
-                x:_HVAC_BAR.x
+                x: climate_card.selected_mode * width
                 Behavior on x{
                     NumberAnimation{duration:200}
                 }
@@ -237,19 +240,22 @@ Rectangle {
                 HVAC_state_text{
                     id:cool
                     text:"Cool"
+                    mode_index: 0
                 }
                 HVAC_state_text{
                     id:heat
                     text:"Heat"
-
+                    mode_index: 1
                 }
                 HVAC_state_text{
                     id:auto
                     text:"Auto"
+                    mode_index: 2
                 }
                 HVAC_state_text{
                     id:off
                     text:"Off"
+                    mode_index: 3
                 }
             }
         }
@@ -270,7 +276,8 @@ Rectangle {
         }
     }
     component HVAC_state_text: Text {
-        property bool is_selected: select_rec.x == x
+        required property int mode_index
+        property bool is_selected: climate_card.selected_mode === mode_index
         color: is_selected ? Theme.hvacStateSelectedText : Theme.hvacStateUnselectedText
         font.pixelSize: parent.parent.height * 0.5
         Layout.fillWidth: true
@@ -283,7 +290,7 @@ Rectangle {
         MouseArea{
             anchors.fill:parent
             onClicked:{
-                select_rec.x=parent.x
+                climate_card.selected_mode = parent.mode_index
             }
         }
     }

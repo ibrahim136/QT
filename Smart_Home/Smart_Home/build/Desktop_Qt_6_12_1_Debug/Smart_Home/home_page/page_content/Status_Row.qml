@@ -1,6 +1,6 @@
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
-pragma ComponentBehavior: Bound
 RowLayout {
     id: status_row
     signal modeSelected(int index)
@@ -96,7 +96,7 @@ RowLayout {
                 text: status_card.label
                 font.pixelSize: status_row.status_text_size
                 Layout.alignment: Qt.AlignVCenter
-                color:"#E2E8F0"
+                color:Theme.textPrimary
             }
         }
         TapHandler {

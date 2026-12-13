@@ -794,6 +794,54 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.o
 
@@ -968,6 +1016,12 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_left_bar_Left_Bar_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Mode_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_main_screen_Main_Screen_qml.s"

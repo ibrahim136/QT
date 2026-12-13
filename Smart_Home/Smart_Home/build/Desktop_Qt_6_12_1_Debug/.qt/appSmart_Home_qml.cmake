@@ -24,6 +24,10 @@ set(src_and_dest_list
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/home_page/page_content/Status_Row.qml"
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml"
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/theme/Theme.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Mode.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/lighting_page/page_content/Light_Mode.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/Lighting_Page.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/lighting_page/Lighting_Page.qml"
 
 )
 set(timestamp_file "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/appSmart_Home_qml.txt")

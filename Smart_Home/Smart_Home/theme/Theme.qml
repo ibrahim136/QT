@@ -119,4 +119,46 @@ QtObject {
     readonly property color securityLiveBadge: "#EF4444"
     readonly property color securityCamTop: "#151D2B"
     readonly property color securityCamBottom: "#263042"
+
+
+    readonly property color sceneUnselectedBg:     "#111D2E"
+    readonly property color sceneUnselectedBorder: "#233349"
+    readonly property color sceneUnselectedAccent: "#B8C7D9"
+
+    readonly property color morningAccent: "#F2B866"
+    readonly property color morningBorder: "#B8843E"
+    readonly property color morningStart:  "#382B1E"
+    readonly property color morningEnd:    "#191E29"
+
+    readonly property color focusAccent:   "#63B3ED"
+    readonly property color focusBorder:   "#3B82B6"
+    readonly property color focusStart:    "#16324A"
+    readonly property color focusEnd:      "#111F30"
+
+    readonly property color eveningAccent: "#EAB676"
+    readonly property color eveningBorder: "#B0824B"
+    readonly property color eveningStart:  "#362A22"
+    readonly property color eveningEnd:    "#181D28"
+
+    readonly property color hostingAccent: "#A594F9"
+    readonly property color hostingBorder: "#7464C4"
+    readonly property color hostingStart:  "#25294A"
+    readonly property color hostingEnd:    "#141C2E"
+
+    readonly property color bedtimeAccent: "#9FA8DA"
+    readonly property color bedtimeBorder: "#6C76A8"
+    readonly property color bedtimeStart:  "#202744"
+    readonly property color bedtimeEnd:    "#131B2D"
+
+
+    readonly property color allOnAccent:   "#EAB676"
+    readonly property color allOnBorder:   "#B0824B"
+    readonly property color allOnStart:    "#282936"
+    readonly property color allOnEnd:      "#142236"
+
+    readonly property color allOffAccent:  "#63B3ED"
+    readonly property color allOffBorder:  "#2B6CB0"
+    readonly property color allOffStart:   "#1B3B63"
+    readonly property color allOffEnd:     "#13253D"
+
 }

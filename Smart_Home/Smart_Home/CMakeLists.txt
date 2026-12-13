@@ -41,6 +41,9 @@ qt_add_qml_module(appSmart_Home
         home_page/page_content/Status_Row.qml
         theme/Theme.qml
 
+        lighting_page/page_content/Light_Mode.qml
+        lighting_page/Lighting_Page.qml
+
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

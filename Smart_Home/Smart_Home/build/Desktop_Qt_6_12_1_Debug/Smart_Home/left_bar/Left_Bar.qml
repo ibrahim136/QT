@@ -5,7 +5,7 @@
         id:left_bar
         color: Theme.sidebarBackground
 
-        property int currentIndex: 0
+        property int currentIndex: 1
         property int next_y
         onCurrentIndexChanged: {
             var items = [home, lighting, climate, security, energy, settings]

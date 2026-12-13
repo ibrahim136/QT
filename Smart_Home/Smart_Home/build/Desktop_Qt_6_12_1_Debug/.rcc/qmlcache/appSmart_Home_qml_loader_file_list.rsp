@@ -15,3 +15,5 @@
 /qt/qml/Smart_Home/home_page/page_content/Security_Card.qml
 /qt/qml/Smart_Home/home_page/page_content/Status_Row.qml
 /qt/qml/Smart_Home/theme/Theme.qml
+/qt/qml/Smart_Home/lighting_page/page_content/Light_Mode.qml
+/qt/qml/Smart_Home/lighting_page/Lighting_Page.qml

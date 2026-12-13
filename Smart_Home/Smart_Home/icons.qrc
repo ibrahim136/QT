@@ -34,4 +34,34 @@
         <file>lock_unlocked_yellow.svg</file>
     </qresource>
     <qresource prefix="/"/>
+    <qresource prefix="/new/prefix4">
+        <file>all_off_active.svg</file>
+        <file>all_on_active.svg</file>
+        <file>bathroom_active.svg</file>
+        <file>bedtime_active.svg</file>
+        <file>eco_energy_active.svg</file>
+        <file>evening_active.svg</file>
+        <file>focus_active.svg</file>
+        <file>hosting_active.svg</file>
+        <file>kids_bedroom_active.svg</file>
+        <file>kitchen_active.svg</file>
+        <file>living_room_active.svg</file>
+        <file>master_bedroom_active.svg</file>
+        <file>morning_active.svg</file>
+        <file>outdoor_patio_active.svg</file>
+        <file>all_off_inactive.svg</file>
+        <file>all_on_inactive.svg</file>
+        <file>bathroom_inactive.svg</file>
+        <file>bedtime_inactive.svg</file>
+        <file>eco_energy_inactive.svg</file>
+        <file>evening_inactive.svg</file>
+        <file>focus_inactive.svg</file>
+        <file>hosting_inactive.svg</file>
+        <file>kids_bedroom_inactive.svg</file>
+        <file>kitchen_inactive.svg</file>
+        <file>living_room_inactive.svg</file>
+        <file>master_bedroom_inactive.svg</file>
+        <file>morning_inactive.svg</file>
+        <file>outdoor_patio_inactive.svg</file>
+    </qresource>
 </RCC>

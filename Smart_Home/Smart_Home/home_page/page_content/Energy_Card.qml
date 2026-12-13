@@ -1,6 +1,6 @@
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
-pragma ComponentBehavior: Bound
 Rectangle {
     id:energy_card
     property var energy_list: [4.8, 3.5, 6.2, 8.9, 6.8, 11.4, 14.2]

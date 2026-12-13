@@ -23,9 +23,10 @@ RowLayout {
         Layout.bottomMargin: Theme.gap
         Home_Page{
         }
-        Rectangle{
-            color:"white"
+        Lighting_Page{
+
         }
+
         Rectangle{
             color:"white"
         }

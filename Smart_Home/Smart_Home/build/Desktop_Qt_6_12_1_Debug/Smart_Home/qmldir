@@ -13,5 +13,7 @@ Living_Room 254.0 home_page/page_content/Living_Room.qml
 Security_Card 254.0 home_page/page_content/Security_Card.qml
 Status_Row 254.0 home_page/page_content/Status_Row.qml
 singleton Theme 254.0 theme/Theme.qml
+Light_Mode 254.0 lighting_page/page_content/Light_Mode.qml
+Lighting_Page 254.0 lighting_page/Lighting_Page.qml
 depends QtQuick
 
