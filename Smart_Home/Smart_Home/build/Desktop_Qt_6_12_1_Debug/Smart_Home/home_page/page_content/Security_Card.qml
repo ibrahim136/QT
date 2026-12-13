@@ -34,7 +34,7 @@ Rectangle {
             Rectangle {
                 Layout.preferredWidth: security_status_text.implicitWidth + Theme.gap
                 Layout.preferredHeight: security_status_text.implicitHeight + Theme.gap * 0.2
-                Layout.maximumWidth: parent.width * 0.5
+                Layout.maximumWidth: security_card.width * 0.5
                 Layout.minimumWidth: 0
                 radius: height / 2
                 color: security_card.is_armed ? Theme.securityArmedBg : Theme.securityDisarmedBg
@@ -54,7 +54,7 @@ Rectangle {
                     text: security_card.is_armed ? "Armed" : "Disarmed"
                     font.pixelSize: Theme.gap * 0.7
                     fontSizeMode: Text.Fit
-                    //minimumPixelSize: 6
+                    minimumPixelSize: 6
 
                     Behavior on color {
                         ColorAnimation { duration: 200 }
