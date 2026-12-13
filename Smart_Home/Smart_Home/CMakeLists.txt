@@ -43,6 +43,8 @@ qt_add_qml_module(appSmart_Home
 
         lighting_page/page_content/Light_Mode.qml
         lighting_page/Lighting_Page.qml
+        lighting_page/page_content/Header_Area_Light.qml
+        lighting_page/page_content/Light_Devices.qml
 
 )
 

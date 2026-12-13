@@ -13,6 +13,8 @@
     <file alias="theme/Theme.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml</file>
     <file alias="lighting_page/page_content/Light_Mode.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Mode.qml</file>
     <file alias="lighting_page/Lighting_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/Lighting_Page.qml</file>
+    <file alias="lighting_page/page_content/Header_Area_Light.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Header_Area_Light.qml</file>
+    <file alias="lighting_page/page_content/Light_Devices.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Devices.qml</file>
   </qresource>
 </RCC>
 

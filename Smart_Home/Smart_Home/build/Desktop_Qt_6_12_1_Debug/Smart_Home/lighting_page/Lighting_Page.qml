@@ -5,13 +5,17 @@ ColumnLayout {
     Layout.fillHeight: true
     Layout.fillWidth: true
     spacing: Theme.gap
-    Light_Mode{
-        Layout.topMargin: Theme.gap * 2
-        Layout.fillWidth: true
-        Layout.fillHeight: false
-        Layout.preferredHeight: Theme.gap * 3.2
+    Header_Area_Light{
     }
-    Item{Layout.fillHeight:true}
+
+    Light_Mode{
+
+    }
+    Light_Devices{
+
+    }
+
+    //Item{Layout.fillHeight:true}
 
 
 }

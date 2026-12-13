@@ -101,13 +101,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 62,
+				"line" : 66,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 58,
+				"line" : 62,
 				"parent" : 0
 			},
 			{
@@ -654,33 +654,33 @@
 				"parent" : 72
 			},
 			{
-				"command" : 32,
+				"command" : 28,
 				"file" : 12,
-				"line" : 4128,
+				"line" : 3849,
 				"parent" : 72
 			},
 			{
-				"command" : 31,
-				"file" : 0,
-				"line" : 419,
-				"parent" : 101
-			},
-			{
-				"command" : 30,
-				"file" : 0,
-				"line" : 2785,
-				"parent" : 102
+				"command" : 28,
+				"file" : 12,
+				"line" : 4041,
+				"parent" : 72
 			},
 			{
 				"command" : 28,
-				"file" : 0,
-				"line" : 2321,
-				"parent" : 103
+				"file" : 12,
+				"line" : 3849,
+				"parent" : 72
+			},
+			{
+				"command" : 28,
+				"file" : 12,
+				"line" : 4041,
+				"parent" : 72
 			},
 			{
 				"command" : 32,
 				"file" : 12,
-				"line" : 4182,
+				"line" : 4128,
 				"parent" : 72
 			},
 			{
@@ -702,6 +702,30 @@
 				"parent" : 107
 			},
 			{
+				"command" : 32,
+				"file" : 12,
+				"line" : 4182,
+				"parent" : 72
+			},
+			{
+				"command" : 31,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 109
+			},
+			{
+				"command" : 30,
+				"file" : 0,
+				"line" : 2785,
+				"parent" : 110
+			},
+			{
+				"command" : 28,
+				"file" : 0,
+				"line" : 2321,
+				"parent" : 111
+			},
+			{
 				"command" : 35,
 				"file" : 0,
 				"line" : 915,
@@ -711,7 +735,7 @@
 				"command" : 28,
 				"file" : 0,
 				"line" : 2446,
-				"parent" : 109
+				"parent" : 113
 			}
 		]
 	},
@@ -840,9 +864,11 @@
 				28,
 				30,
 				32,
-				33,
 				34,
-				47
+				36,
+				37,
+				38,
+				51
 			]
 		}
 	],
@@ -985,19 +1011,21 @@
 				28,
 				30,
 				32,
-				33,
 				34,
-				35,
+				36,
 				37,
 				38,
-				46,
-				47,
-				71,
-				72,
-				73,
-				74,
-				75,
-				76
+				39,
+				41,
+				42,
+				50,
+				51,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82
 			]
 		},
 		{
@@ -1017,7 +1045,9 @@
 				25,
 				27,
 				29,
-				31
+				31,
+				33,
+				35
 			]
 		},
 		{
@@ -1025,24 +1055,20 @@
 			"sourceIndexes" : 
 			[
 				2,
-				36,
-				39,
 				40,
-				41,
-				42,
 				43,
 				44,
-				45
+				45,
+				46,
+				47,
+				48,
+				49
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				48,
-				49,
-				50,
-				51,
 				52,
 				53,
 				54,
@@ -1061,7 +1087,13 @@
 				67,
 				68,
 				69,
-				70
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76
 			]
 		}
 	],
@@ -1269,81 +1301,105 @@
 			"sourceGroupIndex" : 0
 		},
 		{
+			"backtrace" : 101,
+			"path" : "lighting_page/page_content/Header_Area_Light.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 102,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Header_Area_Light_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 103,
+			"path" : "lighting_page/page_content/Light_Devices.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
 			"backtrace" : 104,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
-			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp",
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Devices_qml.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 108,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 112,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appSmart_Home_raw_qml_0_extra_qmldirs.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_Smart_Home.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmart_Home_raw_qml_0.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appSmart_Home_raw_qml_0_extra_qmldirs.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/main_screen/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/home_page/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/left_bar/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/home_page/page_content/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/theme/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/lighting_page/page_content/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 110,
+			"backtrace" : 114,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/Smart_Home/lighting_page/qmldir",
 			"sourceGroupIndex" : 2
@@ -1461,6 +1517,18 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_Lighting_Page_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Header_Area_Light_qml.cpp.rule",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appSmart_Home_lighting_page_page_content_Light_Devices_qml.cpp.rule",
 			"sourceGroupIndex" : 3
 		},
 		{

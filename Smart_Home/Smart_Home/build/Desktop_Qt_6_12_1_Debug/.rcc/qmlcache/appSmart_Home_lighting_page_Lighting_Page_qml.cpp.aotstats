@@ -8,25 +8,9 @@
                         {
                             "codegenResult": 0,
                             "column": 14,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 4000,
                             "functionName": "spacing",
                             "line": 7,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "topMargin",
-                            "line": 9,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 33,
-                            "durationMicroseconds": 0,
-                            "functionName": "preferredHeight",
-                            "line": 12,
                             "message": ""
                         }
                     ],

@@ -3,17 +3,20 @@ import QtQuick
 import QtQuick.Layouts
 RowLayout {
     id: status_row
+    Layout.fillWidth: true
     signal modeSelected(int index)
     property int selected_index: 0
     spacing: Theme.gap * 0.75
-    property double status_text_size: Theme.gap * 1
-    property double status_image_size: Theme.gap * 1.8/1.5
+    property double status_text_size: Theme.gap
+    property double status_image_size: Theme.gap
     property var mode_strings_files: [
         ["Morning", Theme.morningStart, Theme.morningEnd, Theme.morningBorder, "qrc:/new/prefix4/morning_active.svg", "qrc:/new/prefix4/morning_inactive.svg"],
         ["Focus",   Theme.focusStart,   Theme.focusEnd,   Theme.focusBorder,   "qrc:/new/prefix4/focus_active.svg",   "qrc:/new/prefix4/focus_inactive.svg"],
         ["Evening", Theme.eveningStart, Theme.eveningEnd, Theme.eveningBorder, "qrc:/new/prefix4/evening_active.svg", "qrc:/new/prefix4/evening_inactive.svg"],
         ["Hosting", Theme.hostingStart, Theme.hostingEnd, Theme.hostingBorder, "qrc:/new/prefix4/hosting_active.svg", "qrc:/new/prefix4/hosting_inactive.svg"],
-        ["Bedtime", Theme.bedtimeStart, Theme.bedtimeEnd, Theme.bedtimeBorder, "qrc:/new/prefix4/bedtime_active.svg", "qrc:/new/prefix4/bedtime_inactive.svg"]
+        ["Bedtime", Theme.bedtimeStart, Theme.bedtimeEnd, Theme.bedtimeBorder, "qrc:/new/prefix4/bedtime_active.svg", "qrc:/new/prefix4/bedtime_inactive.svg"],
+        ["All On",  Theme.allOnStart,   Theme.allOnEnd,   Theme.allOnBorder,   "qrc:/new/prefix4/all_on_active.svg",  "qrc:/new/prefix4/all_on_inactive.svg"],
+        ["All Off", Theme.allOffStart,  Theme.allOffEnd,  Theme.allOffBorder,  "qrc:/new/prefix4/all_off_active.svg", "qrc:/new/prefix4/all_off_inactive.svg"]
     ]
     Repeater{
         model:status_row.mode_strings_files.length
@@ -43,9 +46,9 @@ RowLayout {
         property color activeEnd
         property color activeBorder
         readonly property bool isSelected: status_row.selected_index === cardIndex
-        Layout.fillHeight: true
+        Layout.preferredHeight:content.height*2
+        Layout.preferredWidth:1
         Layout.fillWidth: true
-        Layout.preferredWidth: 1
         radius: Theme.gap * 0.75
         border{
             width: 1
@@ -68,9 +71,9 @@ RowLayout {
             }
         }
         RowLayout {
+            id:content
             anchors.centerIn: parent
             spacing: Theme.gap*0.5
-            anchors.margins:Theme.gap*0.5
             Image {
                 sourceSize.width: status_row.status_image_size * 2
                 sourceSize.height: status_row.status_image_size * 2

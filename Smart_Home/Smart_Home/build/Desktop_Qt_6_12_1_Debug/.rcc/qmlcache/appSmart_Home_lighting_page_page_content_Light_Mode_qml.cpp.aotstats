@@ -8,9 +8,9 @@
                         {
                             "codegenResult": 0,
                             "column": 14,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 4000,
                             "functionName": "spacing",
-                            "line": 8,
+                            "line": 9,
                             "message": ""
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "status_text_size",
-                            "line": 9,
+                            "line": 10,
                             "message": ""
                         },
                         {
@@ -26,15 +26,15 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "status_image_size",
-                            "line": 10,
+                            "line": 11,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 38,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 7000,
                             "functionName": "mode_strings_files",
-                            "line": 11,
+                            "line": 12,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 19,
+                            "line": 22,
                             "message": "Cannot load property length from Light_Mode::mode_strings_files with type QVariant."
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "cardIndex",
-                            "line": 24,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "label",
-                            "line": 25,
+                            "line": 28,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "activeStart",
-                            "line": 26,
+                            "line": 29,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "activeEnd",
-                            "line": 27,
+                            "line": 30,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "activeBorder",
-                            "line": 28,
+                            "line": 31,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "activeIcon",
-                            "line": 29,
+                            "line": 32,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "inactiveIcon",
-                            "line": 30,
+                            "line": 33,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Light_Mode::mode_strings_files with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "isSelected",
-                            "line": 45,
+                            "line": 48,
                             "message": ""
                         },
                         {
@@ -114,6 +114,14 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
+                            "line": 52,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "preferredHeight",
                             "line": 49,
                             "message": ""
                         },
@@ -122,7 +130,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 52,
+                            "line": 55,
                             "message": ""
                         },
                         {
@@ -130,14 +138,6 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "orientation",
-                            "line": 58,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 24,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
                             "line": 61,
                             "message": ""
                         },
@@ -146,7 +146,15 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 66,
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 69,
                             "message": ""
                         },
                         {
@@ -154,7 +162,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 72,
+                            "line": 76,
                             "message": ""
                         },
                         {
@@ -162,15 +170,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 71,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "margins",
-                            "line": 73,
+                            "line": 75,
                             "message": ""
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 79,
+                            "line": 82,
                             "message": ""
                         },
                         {
@@ -186,7 +186,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 80,
+                            "line": 83,
                             "message": ""
                         },
                         {
@@ -194,7 +194,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 75,
+                            "line": 78,
                             "message": ""
                         },
                         {
@@ -202,7 +202,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 76,
+                            "line": 79,
                             "message": ""
                         },
                         {
@@ -210,7 +210,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 77,
+                            "line": 80,
                             "message": ""
                         },
                         {
@@ -218,7 +218,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 78,
+                            "line": 81,
                             "message": ""
                         },
                         {
@@ -226,7 +226,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 81,
+                            "line": 84,
                             "message": ""
                         },
                         {
@@ -234,14 +234,6 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 84,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
                             "line": 87,
                             "message": ""
                         },
@@ -249,8 +241,16 @@
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
+                            "functionName": "text",
                             "line": 90,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 93,
                             "message": ""
                         },
                         {
@@ -258,7 +258,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 89,
+                            "line": 92,
                             "message": ""
                         },
                         {
@@ -266,7 +266,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 88,
+                            "line": 91,
                             "message": ""
                         },
                         {
@@ -274,7 +274,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 95,
+                            "line": 98,
                             "message": ""
                         },
                         {
@@ -282,7 +282,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 96,
+                            "line": 99,
                             "message": ""
                         }
                     ],

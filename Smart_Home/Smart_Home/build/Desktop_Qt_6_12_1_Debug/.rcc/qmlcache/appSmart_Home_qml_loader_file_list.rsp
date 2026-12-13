@@ -17,3 +17,5 @@
 /qt/qml/Smart_Home/theme/Theme.qml
 /qt/qml/Smart_Home/lighting_page/page_content/Light_Mode.qml
 /qt/qml/Smart_Home/lighting_page/Lighting_Page.qml
+/qt/qml/Smart_Home/lighting_page/page_content/Header_Area_Light.qml
+/qt/qml/Smart_Home/lighting_page/page_content/Light_Devices.qml
