@@ -1,6 +1,6 @@
 import QtQuick
 import QtQuick.Layouts
-
+pragma ComponentBehavior: Bound
 RowLayout {
     id: status_row
     signal modeSelected(int index)

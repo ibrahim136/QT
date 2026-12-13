@@ -70,11 +70,11 @@ extern const unsigned char qmlData alignas(16) [] = {
 0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,
 0x34,0x35,0x0,0x0,0x0,0x0,0x0,0x0,
 0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,
-0x0,0x0,0x0,0x0,0x5,0x61,0x84,0x85,
-0x93,0xce,0xfc,0xc5,0x11,0x52,0x5d,0x41,
-0x7,0x51,0xf3,0x5c,0x0,0x0,0x0,0x0,
+0x0,0x0,0x0,0x0,0xa7,0xb5,0xa2,0x1b,
+0x57,0xd4,0x68,0x46,0xa4,0x1d,0xe8,0xd3,
+0x42,0x72,0x64,0x3,0x0,0x0,0x0,0x0,
 0x0,0x0,0x0,0x0,0x0,0x0,0x0,0x0,
-0x0,0x0,0x0,0x0,0x23,0x0,0x0,0x0,
+0x0,0x0,0x0,0x0,0x23,0x2,0x0,0x0,
 0x7e,0x0,0x0,0x0,0xc0,0xe,0x0,0x0,
 0x23,0x0,0x0,0x0,0xd8,0x0,0x0,0x0,
 0x0,0x0,0x0,0x0,0x64,0x1,0x0,0x0,
@@ -2962,6 +2962,102 @@ if (argv[0]) {
 }
 return;
 }
+ },{ 15, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType::fromType<bool>();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for isSelected at line 55, column 9
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_0, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_0 = nullptr;
+bool v2_8;
+int v2_2_v7_4;
+int v2_6;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+while (!aotContext->loadContextIdLookup(30, &s.v2_0)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+aotContext->initLoadContextIdLookup(30);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<bool *>(argv[0]) = bool();
+}
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+while (!aotContext->getObjectLookup(31, s.v2_0, &s.v2_2_v7_4)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+aotContext->initGetObjectLookup(31, s.v2_0);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<bool *>(argv[0]) = bool();
+}
+return;
+}
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(8);
+#endif
+while (!aotContext->loadScopeObjectPropertyLookup(32, &s.v2_6)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(8);
+#endif
+aotContext->initLoadScopeObjectPropertyLookup(32);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<bool *>(argv[0]) = bool();
+}
+return;
+}
+}
+{
+}
+// generate_CmpStrictEqual
+s.v2_8 = s.v2_2_v7_4 == s.v2_6;
+{
+}
+{
+}
+// generate_Ret
+if (argv[0]) {
+    *static_cast<bool *>(argv[0]) = s.v2_8;
+}
+return;
+}
  },{ 16, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
     struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
     const auto *aotContext = &c;
@@ -3968,6 +4064,142 @@ if (argv[0]) {
 }
 return;
 }
+ },{ 26, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType::fromType<double>();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for preferredHeight at line 86, column 17
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_0, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_0 = nullptr;
+double v2_2;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+while (!aotContext->loadContextIdLookup(63, &s.v2_0)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+aotContext->initLoadContextIdLookup(63);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = double();
+}
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+while (!aotContext->getObjectLookup(64, s.v2_0, &s.v2_2)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+aotContext->initGetObjectLookup(64, s.v2_0);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = double();
+}
+return;
+}
+}
+{
+}
+{
+}
+// generate_Ret
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = s.v2_2;
+}
+return;
+}
+ },{ 27, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType::fromType<double>();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for preferredWidth at line 87, column 17
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_0, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_0 = nullptr;
+double v2_2;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+while (!aotContext->loadContextIdLookup(65, &s.v2_0)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+aotContext->initLoadContextIdLookup(65);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = double();
+}
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+while (!aotContext->getObjectLookup(66, s.v2_0, &s.v2_2)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+aotContext->initGetObjectLookup(66, s.v2_0);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = double();
+}
+return;
+}
+}
+{
+}
+{
+}
+// generate_Ret
+if (argv[0]) {
+    *static_cast<double *>(argv[0]) = s.v2_2;
+}
+return;
+}
  },{ 28, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
     struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
     const auto *aotContext = &c;
@@ -4195,6 +4427,78 @@ if (argv[0]) {
 }
 return;
 }
+ },{ 32, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType::fromType<int>();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for pixelSize at line 97, column 17
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_0, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_0 = nullptr;
+int v2_2;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+while (!aotContext->loadContextIdLookup(75, &s.v2_0)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(2);
+#endif
+aotContext->initLoadContextIdLookup(75);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<int *>(argv[0]) = int();
+}
+return;
+}
+}
+{
+}
+// generate_GetLookup
+{
+double retrieved;
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+while (!aotContext->getObjectLookup(76, s.v2_0, &retrieved)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(4);
+#endif
+aotContext->initGetObjectLookup(76, s.v2_0);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+if (argv[0]) {
+    *static_cast<int *>(argv[0]) = int();
+}
+return;
+}
+}
+s.v2_2 = QJSNumberCoercion::toInteger(std::move(retrieved));
+}
+{
+}
+{
+}
+// generate_Ret
+if (argv[0]) {
+    *static_cast<int *>(argv[0]) = s.v2_2;
+}
+return;
+}
  },{ 33, 0, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
     struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
     const auto *aotContext = &c;
@@ -4246,6 +4550,201 @@ if (argv[0]) {
     returnType.destruct(argv[0]);
     returnType.construct(argv[0], &s.v2_2);
 }
+return;
+}
+ },{ 34, 2, [](QV4::ExecutableCompilationUnit *contextUnit, QMetaType *argTypes) {
+    struct { QV4::ExecutableCompilationUnit *compilationUnit; } c { contextUnit };
+    const auto *aotContext = &c;
+    Q_UNUSED(aotContext);
+    argTypes[0] = QMetaType();
+    argTypes[1] = []() { static constexpr QByteArrayView name("QEventPoint"); static const auto t = QMetaType::fromName(name); return t; }();
+    argTypes[2] = []() { static constexpr QByteArrayView name("Qt::MouseButton"); static const auto t = QMetaType::fromName(name); return t; }();
+}, 
+    [](const QQmlPrivate::AOTCompiledContext *aotContext, void **argv) {
+Q_UNUSED(aotContext)
+Q_UNUSED(argv)
+// expression for onTapped at line 105, column 13
+struct Storage : QQmlPrivate::AOTTrackedLocalsStorage {
+Storage(const QQmlPrivate::AOTCompiledContext *ctxt, void **a)   : aotContext(ctxt), argv(a) {}
+void markObjects(QV4::MarkStack *markStack) const final {    Q_UNUSED(markStack);
+    aotContext->mark(v2_12_v7_14, markStack);
+    aotContext->mark(v2_16, markStack);
+    aotContext->mark(v2_1_v7_3, markStack);
+    aotContext->mark(v2_5, markStack);
+}
+const QQmlPrivate::AOTCompiledContext *aotContext;
+void **argv;
+QObject *v2_12_v7_14 = nullptr;
+QObject *v2_16 = nullptr;
+QObject *v2_1_v7_3 = nullptr;
+QObject *v2_5 = nullptr;
+int v2_18_v10_20;
+int v2_7;
+};
+Storage s(aotContext, argv);
+aotContext->setLocals(&s);
+// generate_CreateCallContext
+{
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(3);
+#endif
+while (!aotContext->loadContextIdLookup(79, &s.v2_1_v7_3)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(3);
+#endif
+aotContext->initLoadContextIdLookup(79);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(7);
+#endif
+while (!aotContext->loadContextIdLookup(80, &s.v2_5)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(7);
+#endif
+aotContext->initLoadContextIdLookup(80);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(9);
+#endif
+while (!aotContext->getObjectLookup(81, s.v2_5, &s.v2_7)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(9);
+#endif
+aotContext->initGetObjectLookup(81, s.v2_5);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_SetLookup
+{
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(12);
+#endif
+while (!aotContext->setObjectLookup(82, s.v2_1_v7_3, &s.v2_7)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(12);
+#endif
+aotContext->initSetObjectLookup(82, s.v2_1_v7_3);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+}
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(14);
+#endif
+while (!aotContext->loadContextIdLookup(83, &s.v2_12_v7_14)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(14);
+#endif
+aotContext->initLoadContextIdLookup(83);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_LoadQmlContextPropertyLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(18);
+#endif
+while (!aotContext->loadContextIdLookup(84, &s.v2_16)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(18);
+#endif
+aotContext->initLoadContextIdLookup(84);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_GetLookup
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(20);
+#endif
+while (!aotContext->getObjectLookup(85, s.v2_16, &s.v2_18_v10_20)) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(20);
+#endif
+aotContext->initGetObjectLookup(85, s.v2_16);
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+{
+}
+// generate_StoreReg
+{
+}
+// generate_CallPropertyLookup
+{
+const auto doCall = [&]() {
+    void *args[] = {nullptr, &s.v2_18_v10_20};
+    return aotContext->callObjectPropertyLookup(86, s.v2_12_v7_14, args, 1);
+};
+const auto doInit = [&]() {
+    aotContext->initCallObjectPropertyLookup(86, s.v2_12_v7_14, 0);
+};
+#ifndef QT_NO_DEBUG
+aotContext->setInstructionPointer(27);
+#endif
+while (!doCall()) {
+#ifdef QT_NO_DEBUG
+aotContext->setInstructionPointer(27);
+#endif
+doInit();
+if (aotContext->engine->hasError()) {
+aotContext->setReturnValueUndefined();
+return;
+}
+}
+}
+{
+}
+{
+}
+// generate_PopContext
+{}
+}
+{
+}
+{
+}
+// generate_Ret
 return;
 }
  },{ 0, 0, nullptr, nullptr }};

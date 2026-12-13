@@ -1,7 +1,6 @@
 import QtQuick
 import QtQuick.Layouts
-
-
+pragma ComponentBehavior: Bound
 Rectangle {
     id:energy_card
     property var energy_list: [4.8, 3.5, 6.2, 8.9, 6.8, 11.4, 14.2]
@@ -54,6 +53,7 @@ Rectangle {
             Repeater{
                 model:energy_card.energy_list.length
                 delegate:Rectangle{
+                    id: bar_item
                     required property int index
                     Layout.fillWidth:true
                     Layout.preferredWidth:1
@@ -64,7 +64,7 @@ Rectangle {
                     MouseArea{
                         anchors.fill:parent
                         onClicked:{
-                            energy_card.selected_index=index
+                            energy_card.selected_index=bar_item.index
                         }
                     }
                     Behavior on color{

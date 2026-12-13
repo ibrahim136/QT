@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Shapes
+pragma ComponentBehavior: Bound
 Rectangle {
     id:climate_card
     property real target_temperature: 18

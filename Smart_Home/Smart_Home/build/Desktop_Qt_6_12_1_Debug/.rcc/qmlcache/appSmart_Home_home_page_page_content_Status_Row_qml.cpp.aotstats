@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 14,
-                            "durationMicroseconds": 2000,
+                            "durationMicroseconds": 3000,
                             "functionName": "spacing",
                             "line": 8,
                             "message": ""
@@ -126,12 +126,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "isSelected",
                             "line": 55,
-                            "message": "Cannot access value for name status_row"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -214,20 +214,20 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
                             "line": 86,
-                            "message": "Cannot access value for name status_row"
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
                             "line": 87,
-                            "message": "Cannot access value for name status_row"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -262,12 +262,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
                             "line": 97,
-                            "message": "Cannot access value for name status_row"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -278,12 +278,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
                             "line": 105,
-                            "message": "Cannot access value for name status_row"
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml"

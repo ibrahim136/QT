@@ -10,7 +10,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "energy_list",
-                            "line": 7,
+                            "line": 6,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 13,
                             "durationMicroseconds": 3000,
                             "functionName": "radius",
-                            "line": 10,
+                            "line": 9,
                             "message": ""
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 11,
+                            "line": 10,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "days_list",
-                            "line": 15,
+                            "line": 14,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 13,
+                            "line": 12,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "margins",
-                            "line": 24,
+                            "line": 23,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 25,
+                            "line": 24,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 28,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 29,
+                            "line": 28,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 36,
+                            "line": 35,
                             "message": ""
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 38,
+                            "line": 37,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Energy_Card::energy_list with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 37,
+                            "line": 36,
                             "message": ""
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 39,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -114,7 +114,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 40,
+                            "line": 39,
                             "message": ""
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 43,
+                            "line": 42,
                             "message": ""
                         },
                         {
@@ -130,7 +130,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 45,
+                            "line": 44,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type Energy_Card::days_list with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -138,7 +138,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 44,
+                            "line": 43,
                             "message": ""
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 48,
+                            "line": 47,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 55,
+                            "line": 54,
                             "message": "Cannot load property length from Energy_Card::energy_list with type QVariant."
                         },
                         {
@@ -166,12 +166,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 63,
-                            "message": "Cannot access value for name energy_card"
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
@@ -179,7 +179,7 @@
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
                             "line": 60,
-                            "message": "Cannot access value for name energy_card"
+                            "message": "Instruction \"generate_CallWithSpread\" not implemented"
                         },
                         {
                             "codegenResult": 0,
@@ -190,12 +190,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
                             "line": 66,
-                            "message": "Cannot access value for name energy_card"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -235,15 +235,15 @@
                             "durationMicroseconds": 0,
                             "functionName": "text",
                             "line": 89,
-                            "message": "Cannot access value for name energy_card"
+                            "message": "Cannot generate efficient code for LoadElement with non-list base type Energy_Card::days_list with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 90,
-                            "message": "Cannot access value for name energy_card"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
