@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 13,
-                            "durationMicroseconds": 4000,
+                            "durationMicroseconds": 3000,
                             "functionName": "radius",
                             "line": 9,
                             "message": ""
@@ -328,7 +328,7 @@
                         {
                             "codegenResult": 0,
                             "column": 38,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "onCheckedChanged",
                             "line": 218,
                             "message": ""

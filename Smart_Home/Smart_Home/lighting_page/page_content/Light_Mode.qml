@@ -7,8 +7,6 @@ RowLayout {
     signal modeSelected(int index)
     property int selected_index: 0
     spacing: Theme.gap * 0.75
-    property double status_text_size: Theme.gap
-    property double status_image_size: Theme.gap
     property var mode_strings_files: [
         ["Morning", Theme.morningStart, Theme.morningEnd, Theme.morningBorder, "qrc:/new/prefix4/morning_active.svg", "qrc:/new/prefix4/morning_inactive.svg"],
         ["Focus",   Theme.focusStart,   Theme.focusEnd,   Theme.focusBorder,   "qrc:/new/prefix4/focus_active.svg",   "qrc:/new/prefix4/focus_inactive.svg"],
@@ -75,10 +73,8 @@ RowLayout {
             anchors.centerIn: parent
             spacing: Theme.gap*0.5
             Image {
-                sourceSize.width: status_row.status_image_size * 2
-                sourceSize.height: status_row.status_image_size * 2
-                Layout.preferredHeight: status_row.status_image_size
-                Layout.preferredWidth: status_row.status_image_size
+                Layout.preferredHeight: status_card.width*0.2
+                Layout.preferredWidth: Layout.preferredHeight
                 fillMode:Image.PreserveAspectFit
                 source: status_card.isSelected ? status_card.activeIcon : status_card.inactiveIcon
                 Layout.alignment: Qt.AlignVCenter
@@ -88,7 +84,7 @@ RowLayout {
                 minimumPixelSize: 8
                 Layout.fillWidth: true
                 text: status_card.label
-                font.pixelSize: status_row.status_text_size
+                font.pixelSize: status_card.width*0.15
                 Layout.alignment: Qt.AlignVCenter
                 color:Theme.textPrimary
             }

@@ -1,3 +1,4 @@
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls.Material
@@ -43,7 +44,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix2/lightbulb.svg"
             imgSrcOff:"qrc:/new/prefix2/lightbulb_white.svg"
             text:"Main Light"
-            is_slider:true;
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
 
         }
         Card{
@@ -51,7 +53,6 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix2/smart_tv.svg"
             imgSrcOff:"qrc:/new/prefix2/smart_tv_white.svg"
             text:"TV"
-            is_slider:false;
 
         }
         Card{
@@ -59,7 +60,6 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix1/fan_yellow.svg"
             imgSrcOff:"qrc:/new/prefix1/fan_white.svg"
             text:"Fan"
-            is_slider:true;
 
         }
         Card{
@@ -67,7 +67,20 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
             imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
             text:"Speaker"
-            is_slider:true;
+
+        }
+        Card{
+            id: speaker1
+            imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
+            imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
+            text:"Speaker"
+
+        }
+        Card{
+            id: speaker2
+            imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
+            imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
+            text:"Speaker"
 
         }
 
@@ -82,7 +95,9 @@ Rectangle {
         property url imgSrcOn
         property url imgSrcOff
         property string text
-        property bool is_slider
+        property string text_first_device
+        property string text_second_device
+        //property bool is_slider
         function setDeviceState(on, val) {
             _switch.checked = on
             light_slider.value = val
@@ -105,20 +120,23 @@ Rectangle {
         ColumnLayout{
 
             anchors.margins: Theme.gap * 0.35
-            spacing:Theme.gap*0.01
+            spacing:Theme.gap*0.5
             anchors.fill: parent
             RowLayout{
                 Layout.fillWidth: true
                 Item{
 
-                    Layout.preferredWidth: Theme.gap*1.9
-                    Layout.preferredHeight: Theme.gap*1.9
+                    Layout.preferredWidth: device_card.width*0.2
+                    Layout.preferredHeight: Layout.preferredWidth
                     Image{
                         id:imgSrcOnID
                         anchors.fill: parent
                         source: device_card.imgSrcOff
                         visible:!imgSrcOffID.opacity
                         fillMode: Image.PreserveAspectFit
+                        sourceSize.width:parent.width
+                        sourceSize.height:parent.height
+
                     }
                     Image {
                         id: imgSrcOffID
@@ -126,6 +144,8 @@ Rectangle {
                         source: device_card.imgSrcOn
                         fillMode: Image.PreserveAspectFit
                         opacity: _switch.checked ? 1.0 : 0.0
+                        sourceSize.width:parent.width
+                        sourceSize.height:parent.height
 
 
                     }
@@ -134,16 +154,17 @@ Rectangle {
                     Layout.fillHeight:true
                     spacing:0
                     Text{
+                        id:primary_location
                         text: device_card.text
                         color: Theme.textPrimary
-                        font.pixelSize: Theme.gap
+                        font.pixelSize: device_card.width*0.08
                         verticalAlignment: Text.AlignTop
                         fontSizeMode: Text.Fit
                     }
                     Text{
-                        text: device_card.text
+                        text: "2 Devices"
                         color: Theme.textSecondary
-                        font.pixelSize: Theme.gap *0.5
+                        font.pixelSize: primary_location.height*0.6
                         verticalAlignment: Text.AlignTop
                         fontSizeMode: Text.Fit
                     }
@@ -151,18 +172,16 @@ Rectangle {
                 Item{Layout.fillWidth: true}
                 Switch{
                     id:_switch
-                    Layout.preferredWidth: Theme.gap * 2.2
-                    Layout.preferredHeight: Theme.gap * 1.1
                     padding:0
+                    checked: device1.value > 0 || device2.value > 0
                     indicator: Rectangle {
-                        implicitWidth: Theme.gap * 2.2
-                        implicitHeight: Theme.gap * 1.1
+                        implicitWidth: device_card.width*0.17
+                        implicitHeight: implicitWidth/2
                         x: _switch.leftPadding
                         y: parent.height / 2 - height / 2
                         radius: height/2
                         color: _switch.checked ? Theme.sidebarButtonActiveBorder : Theme.switchThumb
                         border.color: _switch.checked ? Theme.accentPrimary : Theme.switchThumbPressed
-
                         Behavior on color{
                             ColorAnimation{duration:400}
                         }
@@ -182,89 +201,124 @@ Rectangle {
 
 
 
-                    onCheckedChanged:{
+                    onToggled: {
                         if (checked) {
-                            if (light_slider.value === 0) light_slider.value = 20
+                            if (device1.value == 0 && device2.value == 0) {
+                                device1.value = 20
+                                device2.value = 20
+                            }
                         } else {
-                            light_slider.value = 0
+                            device1.value = 0
+                            device2.value = 0
                         }
                     }
                 }
             }
-            ColumnLayout{
 
-                Layout.fillWidth: true
-
-
-                spacing:0
-
-                Text{
-                    id:light_percentage
-                    Layout.margins:0
-                    property string stateText: device_card.is_slider ? "0%" : (_switch.checked ? "On" : "Off")
-                    text: device_card.is_slider ? "0%" :"Off"
-                    color: Theme.textSecondary
-                    font.pixelSize: Theme.gap *0.7
-                    verticalAlignment: Text.AlignTop
-                    fontSizeMode: Text.Fit
-                    Behavior on opacity{
-                        NumberAnimation{duration:200}
-                    }
-                    onStateTextChanged:{
-                        if (text !== stateText && ! device_card.is_slider)
-                            opacity = 0
-                        else{
-                            text = stateText
-                        }
-                    }
-                    onOpacityChanged: {
-                        if (opacity === 0 && text !== stateText) {
-                            text = stateText
-                            opacity = 1
-                        }
-                    }
-
-                }
-            }
-            Item { Layout.fillHeight: true }
-            Slider{
-                id:light_slider
-                visible:device_card.is_slider
+            Rectangle{
                 Layout.fillWidth:true
-                Layout.preferredHeight: Theme.gap * 1.2
-                handle.width: Theme.gap * 0.75
-                handle.height: Theme.gap * 0.75
-                Layout.minimumHeight: 0
-                padding: 0
-                from:0
-                to:100
-                value:0
-                enabled:true
-                Material.accent: _switch.checked ? Theme.accentPrimary : Theme.sliderOffColor
-                onValueChanged:{
-                    if (device_card.is_slider) {
-                        if (value === 0) {
-                            _switch.checked = false
-                        } else if (!_switch.checked) {
-                            _switch.checked = true
-                        }
-                        light_percentage.stateText = Math.round(value) + "%"
+                Layout.preferredHeight:row.height
+                RowLayout{
+                    id:row
+                    anchors.fill:parent
+                    anchors.verticalCenter:parent.verticalCenter
+                    anchors.leftMargin:Theme.gap*0.5
+                    anchors.rightMargin:anchors.leftMargin
+
+                    Text{
+                        Layout.fillHeight:true
+                        Layout.fillWidth:true
+                        Layout.preferredWidth:1
+                        fontSizeMode:Text.Fit
+                        text:"Warm"
                     }
-
-
-
-
-                }
-                Behavior on value{
-                    NumberAnimation{duration:400}
+                    Text{
+                        Layout.fillHeight:true
+                        Layout.fillWidth:true
+                        Layout.preferredWidth:1
+                        fontSizeMode:Text.Fit
+                        text:"Warm"
+                    }
+                    Text{
+                        Layout.fillHeight:true
+                        Layout.fillWidth:true
+                        Layout.preferredWidth:1
+                        fontSizeMode:Text.Fit
+                        text:"Warm"
+                    }
                 }
             }
 
-            Item {
-                Layout.fillHeight: true
-                Layout.fillWidth: true
+            Item { Layout.fillHeight: true }
+            Device_specs{
+                id:device1
+            }
+
+            Device_specs{
+                id:device2
+
             }
         }
+    }
+    component Device_specs:ColumnLayout{
+        id:device_specs
+        property string text_device
+        property alias value: light_slider.value
+        Layout.fillWidth: true
+        RowLayout{
+
+
+
+            spacing:0
+
+            Text{
+                id:light_name
+                Layout.margins:0
+                text: device_specs.text_device
+                color: Theme.textPrimary
+                font.pixelSize: device_specs.width*0.07
+                verticalAlignment: Text.AlignTop
+                fontSizeMode: Text.Fit
+                font.bold:true
+                Behavior on opacity{
+                    NumberAnimation{duration:200}
+                }
+            }
+            Item { Layout.fillWidth: true }
+            Text{
+                id:light_percentage
+                Layout.margins:0
+                text: "0%"
+                color: Theme.textSecondary
+                font.pixelSize: device_specs.width*0.07
+                verticalAlignment: Text.AlignTop
+                fontSizeMode: Text.Fit
+                Behavior on opacity{
+                    NumberAnimation{duration:200}
+                }
+            }
+        }
+
+        Slider{
+            id:light_slider
+            Layout.fillWidth:true
+            Layout.preferredHeight: Theme.gap * 1.2
+            handle.width: Theme.gap * 0.75
+            handle.height: handle.width
+            Layout.minimumHeight: 0
+            padding: 0
+            from:0
+            to:100
+            enabled:true
+            Material.accent: value!==0 ? Theme.accentPrimary : Theme.sliderOffColor
+            onValueChanged:{
+                light_percentage.text = Math.round(value) + "%"
+            }
+            Behavior on value{
+                NumberAnimation{duration:400}
+            }
+        }
+
     }
 
 }
