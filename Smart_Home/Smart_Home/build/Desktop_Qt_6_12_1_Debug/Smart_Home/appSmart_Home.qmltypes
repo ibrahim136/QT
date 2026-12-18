@@ -16,5 +16,16 @@ Module {
         isCreatable: false
         isSingleton: true
         exportMetaObjectRevisions: [65024]
+        Property {
+            name: "totalPowerWatts"
+            type: "int"
+            read: "totalPowerWatts"
+            notify: "totalPowerWattsChanged"
+            index: 0
+            lineNumber: 12
+            isReadonly: true
+            isFinal: true
+        }
+        Signal { name: "totalPowerWattsChanged"; lineNumber: 17 }
     }
 }

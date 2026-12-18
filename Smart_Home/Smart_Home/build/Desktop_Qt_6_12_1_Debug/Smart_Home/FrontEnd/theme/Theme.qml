@@ -161,4 +161,11 @@ QtObject {
     readonly property color allOffStart:   "#1B3B63"
     readonly property color allOffEnd:     "#13253D"
 
+
+    readonly property color footerPowerText:   "#4EA1C4"
+    readonly property color footerActiveDot:   "#22C55E"
+    readonly property color footerInactiveDot: "#EF4444"
+    readonly property color footerActiveText:  "#8B9BB4"
+    readonly property color footerDivider:     "#1E2E45"
+
 }

@@ -14,6 +14,9 @@ ColumnLayout {
     Light_Devices{
 
     }
+    Footer_Area_Light{
+
+    }
 
     //Item{Layout.fillHeight:true}
 

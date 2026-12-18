@@ -117,6 +117,14 @@ namespace _qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Header_Area_Lig
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
+namespace _qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Footer_Area_Light_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
 namespace _qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Light_Devices_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
@@ -153,6 +161,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Light_Mode.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Light_Mode_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/Lighting_Page.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_Lighting_Page_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Header_Area_Light_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Footer_Area_Light.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Footer_Area_Light_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Light_Devices_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;

@@ -9,11 +9,12 @@ class LightController : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
+    Q_PROPERTY(int totalPowerWatts READ totalPowerWatts NOTIFY totalPowerWattsChanged FINAL)
 public:
     explicit LightController(QObject *parent = nullptr);
-
+    int totalPowerWatts()const ;
 signals:
-
+    void totalPowerWattsChanged(void);
 private:
     struct Light{
         int brightness;

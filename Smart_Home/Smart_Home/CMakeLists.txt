@@ -43,6 +43,7 @@ qt_add_qml_module(appSmart_Home
         FrontEnd/lighting_page/page_content/Light_Mode.qml
         FrontEnd/lighting_page/Lighting_Page.qml
         FrontEnd/lighting_page/page_content/Header_Area_Light.qml
+        FrontEnd/lighting_page/page_content/Footer_Area_Light.qml
         FrontEnd/lighting_page/page_content/Light_Devices.qml
     SOURCES BackEnd/LightController/lightcontroller.h BackEnd/LightController/lightcontroller.cpp
 )

@@ -81,6 +81,7 @@ CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart
 CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Mode.qml
 CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/Lighting_Page.qml
 CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml
+CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Footer_Area_Light.qml
 CMakeFiles/appSmart_Home_qmllint_module: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml
 CMakeFiles/appSmart_Home_qmllint_module: .rcc/qmllint/appSmart_Home_module.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appSmart_Home_module.rsp

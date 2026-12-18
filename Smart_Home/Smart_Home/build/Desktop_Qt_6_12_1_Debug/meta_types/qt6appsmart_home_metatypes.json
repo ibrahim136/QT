@@ -15,7 +15,35 @@
                 "className": "LightController",
                 "lineNumber": 7,
                 "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": true,
+                        "index": 0,
+                        "lineNumber": 12,
+                        "name": "totalPowerWatts",
+                        "notify": "totalPowerWattsChanged",
+                        "override": false,
+                        "read": "totalPowerWatts",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "int",
+                        "user": false,
+                        "virtual": false
+                    }
+                ],
                 "qualifiedClassName": "LightController",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 17,
+                        "name": "totalPowerWattsChanged",
+                        "returnType": "void"
+                    }
+                ],
                 "superClasses": [
                     {
                         "access": "public",
