@@ -386,4 +386,14 @@ CMakeFiles/appSmart_Home.dir/appsmart_home_qmltyperegistrations.cpp.o: \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/q20iterator.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlregistration.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
- /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlmoduleregistration.h
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlmoduleregistration.h \
+ /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/LightController/lightcontroller.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/QObject \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/QQmlEngine \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlengine.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qjsengine.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qtimezone.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qjsmanagedvalue.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmldebug.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlerror.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h

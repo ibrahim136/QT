@@ -2,20 +2,20 @@ module Smart_Home
 export 254.254
 typeinfo appSmart_Home.qmltypes
 prefer :/qt/qml/Smart_Home/
-Main 254.0 Main.qml
-Main_Screen 254.0 main_screen/Main_Screen.qml
-Home_Page 254.0 home_page/Home_Page.qml
-Left_Bar 254.0 left_bar/Left_Bar.qml
-Climate_Card 254.0 home_page/page_content/Climate_Card.qml
-Energy_Card 254.0 home_page/page_content/Energy_Card.qml
-Header_Area 254.0 home_page/page_content/Header_Area.qml
-Living_Room 254.0 home_page/page_content/Living_Room.qml
-Security_Card 254.0 home_page/page_content/Security_Card.qml
-Status_Row 254.0 home_page/page_content/Status_Row.qml
-singleton Theme 254.0 theme/Theme.qml
-Light_Mode 254.0 lighting_page/page_content/Light_Mode.qml
-Lighting_Page 254.0 lighting_page/Lighting_Page.qml
-Header_Area_Light 254.0 lighting_page/page_content/Header_Area_Light.qml
-Light_Devices 254.0 lighting_page/page_content/Light_Devices.qml
+Main 254.0 FrontEnd/Main.qml
+Main_Screen 254.0 FrontEnd/main_screen/Main_Screen.qml
+Home_Page 254.0 FrontEnd/home_page/Home_Page.qml
+Left_Bar 254.0 FrontEnd/left_bar/Left_Bar.qml
+Climate_Card 254.0 FrontEnd/home_page/page_content/Climate_Card.qml
+Energy_Card 254.0 FrontEnd/home_page/page_content/Energy_Card.qml
+Header_Area 254.0 FrontEnd/home_page/page_content/Header_Area.qml
+Living_Room 254.0 FrontEnd/home_page/page_content/Living_Room.qml
+Security_Card 254.0 FrontEnd/home_page/page_content/Security_Card.qml
+Status_Row 254.0 FrontEnd/home_page/page_content/Status_Row.qml
+singleton Theme 254.0 FrontEnd/theme/Theme.qml
+Light_Mode 254.0 FrontEnd/lighting_page/page_content/Light_Mode.qml
+Lighting_Page 254.0 FrontEnd/lighting_page/Lighting_Page.qml
+Header_Area_Light 254.0 FrontEnd/lighting_page/page_content/Header_Area_Light.qml
+Light_Devices 254.0 FrontEnd/lighting_page/page_content/Light_Devices.qml
 depends QtQuick
 

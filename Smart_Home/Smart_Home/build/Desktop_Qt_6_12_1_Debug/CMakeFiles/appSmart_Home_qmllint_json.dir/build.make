@@ -67,21 +67,21 @@ include CMakeFiles/appSmart_Home_qmllint_json.dir/compiler_depend.make
 include CMakeFiles/appSmart_Home_qmllint_json.dir/progress.make
 
 CMakeFiles/appSmart_Home_qmllint_json: /opt/Qt/6.12.1/gcc_64/bin/qmllint
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Mode.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/Lighting_Page.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Header_Area_Light.qml
-CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Devices.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/Main.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/main_screen/Main_Screen.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/Home_Page.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/left_bar/Left_Bar.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Climate_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Energy_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Header_Area.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Living_Room.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Security_Card.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Status_Row.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/theme/Theme.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Mode.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/Lighting_Page.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml
+CMakeFiles/appSmart_Home_qmllint_json: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml
 CMakeFiles/appSmart_Home_qmllint_json: .rcc/qmllint/appSmart_Home_json.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appSmart_Home_json.rsp
 

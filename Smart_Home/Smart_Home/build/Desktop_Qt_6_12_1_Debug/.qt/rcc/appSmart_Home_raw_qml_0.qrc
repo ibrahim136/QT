@@ -1,20 +1,20 @@
 <RCC>
   <qresource prefix="/qt/qml/Smart_Home/">
-    <file alias="Main.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/Main.qml</file>
-    <file alias="main_screen/Main_Screen.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/main_screen/Main_Screen.qml</file>
-    <file alias="home_page/Home_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/Home_Page.qml</file>
-    <file alias="left_bar/Left_Bar.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/left_bar/Left_Bar.qml</file>
-    <file alias="home_page/page_content/Climate_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Climate_Card.qml</file>
-    <file alias="home_page/page_content/Energy_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Energy_Card.qml</file>
-    <file alias="home_page/page_content/Header_Area.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Header_Area.qml</file>
-    <file alias="home_page/page_content/Living_Room.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Living_Room.qml</file>
-    <file alias="home_page/page_content/Security_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Security_Card.qml</file>
-    <file alias="home_page/page_content/Status_Row.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/home_page/page_content/Status_Row.qml</file>
-    <file alias="theme/Theme.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/theme/Theme.qml</file>
-    <file alias="lighting_page/page_content/Light_Mode.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Mode.qml</file>
-    <file alias="lighting_page/Lighting_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/Lighting_Page.qml</file>
-    <file alias="lighting_page/page_content/Header_Area_Light.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Header_Area_Light.qml</file>
-    <file alias="lighting_page/page_content/Light_Devices.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/lighting_page/page_content/Light_Devices.qml</file>
+    <file alias="FrontEnd/Main.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/Main.qml</file>
+    <file alias="FrontEnd/main_screen/Main_Screen.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/main_screen/Main_Screen.qml</file>
+    <file alias="FrontEnd/home_page/Home_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/Home_Page.qml</file>
+    <file alias="FrontEnd/left_bar/Left_Bar.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/left_bar/Left_Bar.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Climate_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Climate_Card.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Energy_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Energy_Card.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Header_Area.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Header_Area.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Living_Room.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Living_Room.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Security_Card.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Security_Card.qml</file>
+    <file alias="FrontEnd/home_page/page_content/Status_Row.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/home_page/page_content/Status_Row.qml</file>
+    <file alias="FrontEnd/theme/Theme.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/theme/Theme.qml</file>
+    <file alias="FrontEnd/lighting_page/page_content/Light_Mode.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Mode.qml</file>
+    <file alias="FrontEnd/lighting_page/Lighting_Page.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/Lighting_Page.qml</file>
+    <file alias="FrontEnd/lighting_page/page_content/Header_Area_Light.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml</file>
+    <file alias="FrontEnd/lighting_page/page_content/Light_Devices.qml">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml</file>
   </qresource>
 </RCC>
 

@@ -7,6 +7,9 @@
 #include <QtQml/qqml.h>
 #include <QtQml/qqmlmoduleregistration.h>
 
+#if __has_include(<lightcontroller.h>)
+#  include <lightcontroller.h>
+#endif
 
 
 #if !defined(QT_STATIC)
@@ -18,6 +21,7 @@ Q_QMLTYPE_EXPORT void qml_register_types_Smart_Home()
 {
     qmlRegisterModule("Smart_Home", 254, 0);
     QT_WARNING_PUSH QT_WARNING_DISABLE_DEPRECATED
+    qmlRegisterTypesAndRevisions<LightController>("Smart_Home", 254);
     QT_WARNING_POP
     qmlRegisterModule("Smart_Home", 254, 254);
 }

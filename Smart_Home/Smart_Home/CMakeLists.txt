@@ -19,33 +19,32 @@ target_sources(appSmart_Home
         icons.qrc
 )
 
-set_source_files_properties(theme/Theme.qml
+set_source_files_properties(FrontEnd/theme/Theme.qml
     PROPERTIES QT_QML_SINGLETON_TYPE TRUE
 )
 
 qt_add_qml_module(appSmart_Home
     URI Smart_Home
     QML_FILES
-        Main.qml
+        FrontEnd/Main.qml
+        FrontEnd/main_screen/Main_Screen.qml
 
-        main_screen/Main_Screen.qml
+        FrontEnd/home_page/Home_Page.qml
+        FrontEnd/left_bar/Left_Bar.qml
 
+        FrontEnd/home_page/page_content/Climate_Card.qml
+        FrontEnd/home_page/page_content/Energy_Card.qml
+        FrontEnd/home_page/page_content/Header_Area.qml
+        FrontEnd/home_page/page_content/Living_Room.qml
+        FrontEnd/home_page/page_content/Security_Card.qml
+        FrontEnd/home_page/page_content/Status_Row.qml
+        FrontEnd/theme/Theme.qml
 
-        home_page/Home_Page.qml left_bar/Left_Bar.qml
-
-        home_page/page_content/Climate_Card.qml
-        home_page/page_content/Energy_Card.qml
-        home_page/page_content/Header_Area.qml
-        home_page/page_content/Living_Room.qml
-        home_page/page_content/Security_Card.qml
-        home_page/page_content/Status_Row.qml
-        theme/Theme.qml
-
-        lighting_page/page_content/Light_Mode.qml
-        lighting_page/Lighting_Page.qml
-        lighting_page/page_content/Header_Area_Light.qml
-        lighting_page/page_content/Light_Devices.qml
-
+        FrontEnd/lighting_page/page_content/Light_Mode.qml
+        FrontEnd/lighting_page/Lighting_Page.qml
+        FrontEnd/lighting_page/page_content/Header_Area_Light.qml
+        FrontEnd/lighting_page/page_content/Light_Devices.qml
+    SOURCES BackEnd/LightController/lightcontroller.h BackEnd/LightController/lightcontroller.cpp
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
@@ -61,6 +60,11 @@ set_target_properties(appSmart_Home PROPERTIES
 
 target_link_libraries(appSmart_Home
     PRIVATE Qt6::Quick
+)
+
+target_include_directories(appSmart_Home
+    PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}/BackEnd/LightController
 )
 
 install(TARGETS appSmart_Home
