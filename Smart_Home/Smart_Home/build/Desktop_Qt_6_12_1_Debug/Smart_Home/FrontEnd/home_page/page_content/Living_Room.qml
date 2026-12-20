@@ -11,7 +11,7 @@ Rectangle {
     color: Theme.cardBackground
     border.width: 1
     border.color: Theme.cardBorder
-
+    Component.onCompleted: applyMode(0)
     function applyMode(modeIndex) {
         var devicesList = [mainLight, tv, fan, speaker]
         var modesConfig = [
@@ -76,6 +76,7 @@ Rectangle {
                 text:"Main Light"
                 is_slider:true;
                 is_rotate_on:false;
+                card_index: 0
 
             }
             Card{
@@ -85,6 +86,7 @@ Rectangle {
                 text:"TV"
                 is_slider:false;
                 is_rotate_on:false;
+                card_index: 1
 
             }
             Card{
@@ -94,6 +96,7 @@ Rectangle {
                 text:"Fan"
                 is_slider:true;
                 is_rotate_on:true;
+                card_index: 2
 
             }
             Card{
@@ -103,6 +106,7 @@ Rectangle {
                 text:"Speaker"
                 is_slider:true;
                 is_rotate_on:false;
+                card_index: 3
 
             }
 
@@ -217,10 +221,16 @@ Rectangle {
 
 
 
-                    onCheckedChanged:{
-                        if (checked) {
-                            if (light_slider.value === 0) light_slider.value = 20
-                        } else {
+                    onToggled: {
+                        if (device_card.card_index === 0) {
+                            LightController.main_controller(checked ? 40 : 0)
+                            light_slider.value = checked ? 40 : 0
+                            if (!checked){
+                                LightController.mode_selected= LightController.Alloff
+                            }
+                        } else if (checked && light_slider.value === 0 && device_card.is_slider) {
+                            light_slider.value = 20
+                        } else if (!checked) {
                             light_slider.value = 0
                         }
                     }
@@ -285,9 +295,9 @@ Rectangle {
                 onMoved:{
                     if (device_card.is_slider) {
                         if (value === 0) {
-                            _switch.checked = false
+                            _switch.toggle()
                         } else if (!_switch.checked) {
-                            _switch.checked = true
+                             _switch.toggle()
                         }
                     }
                     switch (device_card.card_index)

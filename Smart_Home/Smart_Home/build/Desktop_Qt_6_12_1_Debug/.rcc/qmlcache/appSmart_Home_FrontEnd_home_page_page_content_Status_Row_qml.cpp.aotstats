@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 14,
-                            "durationMicroseconds": 3000,
+                            "durationMicroseconds": 2000,
                             "functionName": "spacing",
                             "line": 8,
                             "message": ""
@@ -134,12 +134,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "isSelected",
                             "line": 61,
-                            "message": ""
+                            "message": "Cannot generate efficient code for LoadElement with non-list base type Status_Row::homeToLightModes with type QVariant (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
                             "codegenResult": 0,

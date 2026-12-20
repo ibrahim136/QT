@@ -1,10 +1,10 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
+import Smart_Home
 RowLayout {
     id: status_row
     signal modeSelected(int index)
-    property int selected_index: 0
     spacing: Theme.gap * 0.75
     property double status_text_size: Theme.gap * 1
     property double status_image_size: Theme.gap * 1.8
@@ -58,7 +58,7 @@ RowLayout {
         property color activeStart
         property color activeEnd
         property color activeBorder
-        readonly property bool isSelected: status_row.selected_index == cardIndex
+        readonly property bool isSelected: LightController.mode_selected === status_row.homeToLightModes[cardIndex]
         Layout.fillHeight: true
         Layout.fillWidth: true
         Layout.preferredWidth: 1
@@ -112,7 +112,6 @@ RowLayout {
 
                 LightController.mode_selected = status_row.homeToLightModes[status_card.cardIndex]
                 LightController.mode(LightController.mode_selected)
-                status_row.selected_index = status_card.cardIndex
                 status_row.modeSelected(status_card.cardIndex)
 
             }
