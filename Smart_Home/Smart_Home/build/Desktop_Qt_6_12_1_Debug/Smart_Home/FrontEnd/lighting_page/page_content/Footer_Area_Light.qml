@@ -14,18 +14,37 @@ ColumnLayout {
     Rectangle{
         color:Theme.cardBackground
         Layout.fillWidth:true
-        implicitHeight:text.height*2
+        implicitHeight:text1.height*2
         RowLayout{
             anchors.fill:parent
             anchors.leftMargin:Theme.gap
             anchors.rightMargin:anchors.leftMargin
             Text {
-                id:text
+                id:text1
                 text: "Total Lighting Power: " + LightController.totalPowerWatts + " W"
                 fontSizeMode: Text.Fit
                 font.pixelSize: Theme.gap
-                color: Theme.textPrimary
+                color: Theme.footerPowerText
             }
+            Item {
+                Layout.fillWidth:true
+            }
+            Text {
+                id:text2
+                text: "● "
+                fontSizeMode: Text.Fit
+                font.pixelSize: Theme.gap
+                color: LightController.noActiveLights >0 ? Theme.footerActiveDot: Theme.footerInactiveDot
+            }
+            Text {
+                id:text3
+                text: LightController.noActiveLights + " of 12 lights currently active"
+                fontSizeMode: Text.Fit
+                font.pixelSize: Theme.gap
+                color: Theme.footerPowerText
+            }
+
+
         }
     }
 }

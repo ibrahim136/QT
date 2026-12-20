@@ -7,11 +7,15 @@
                     "value": "auto"
                 },
                 {
-                    "name": "QML.Singleton",
-                    "value": "true"
+                    "name": "QML.Creatable",
+                    "value": "false"
+                },
+                {
+                    "name": "QML.UncreatableReason",
+                    "value": "craeted by LightController"
                 }
             ],
-            "className": "LightController",
+            "className": "Light",
             "lineNumber": 7,
             "object": true,
             "properties": [
@@ -20,7 +24,105 @@
                     "designable": true,
                     "final": true,
                     "index": 0,
+                    "lineNumber": 11,
+                    "name": "brightness",
+                    "notify": "brightnessChanged",
+                    "override": false,
+                    "read": "brightness",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setBrightness"
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": true,
+                    "index": 1,
                     "lineNumber": 12,
+                    "name": "maxWatts",
+                    "override": false,
+                    "read": "maxWatts",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "Light",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 19,
+                    "name": "brightnessChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                }
+            ],
+            "className": "LightController",
+            "enums": [
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 41,
+                    "name": "Light_Room",
+                    "values": [
+                        "LivingRoom",
+                        "Kitchen",
+                        "MasterBedroom",
+                        "KidsBedroom",
+                        "Bathroom",
+                        "OutdoorPatio"
+                    ]
+                }
+            ],
+            "lineNumber": 26,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 39,
+                    "name": "mode",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": true,
+                    "index": 0,
+                    "lineNumber": 31,
                     "name": "totalPowerWatts",
                     "notify": "totalPowerWattsChanged",
                     "override": false,
@@ -31,6 +133,39 @@
                     "type": "int",
                     "user": false,
                     "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": true,
+                    "index": 1,
+                    "lineNumber": 32,
+                    "name": "noActiveLights",
+                    "notify": "noActiveLightsChanged",
+                    "override": false,
+                    "read": "noActiveLights",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": true,
+                    "index": 2,
+                    "lineNumber": 33,
+                    "name": "lights",
+                    "override": false,
+                    "read": "lights",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QList<Light*>",
+                    "user": false,
+                    "virtual": false
                 }
             ],
             "qualifiedClassName": "LightController",
@@ -38,8 +173,22 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 17,
+                    "lineNumber": 51,
                     "name": "totalPowerWattsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 52,
+                    "name": "noActiveLightsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 53,
+                    "name": "LightsChanged",
                     "returnType": "void"
                 }
             ],

@@ -399,6 +399,7 @@ CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: \
  /opt/Qt/6.12.1/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlerror.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/QList \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmochelpers.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmocconstants.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/q20algorithm.h

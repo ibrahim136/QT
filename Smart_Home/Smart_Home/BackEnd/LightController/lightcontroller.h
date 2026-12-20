@@ -4,23 +4,56 @@
 #include <QObject>
 #include <QQmlEngine>
 
+class Light: public QObject{
+    Q_OBJECT
+    QML_ELEMENT
+    QML_UNCREATABLE("craeted by LightController")
+    Q_PROPERTY(int brightness READ brightness WRITE setBrightness NOTIFY brightnessChanged FINAL)
+    Q_PROPERTY(int maxWatts READ maxWatts CONSTANT FINAL)
+public:
+    explicit Light(int brightness, int maxWatts, QObject *parent = nullptr);
+    int brightness() const;
+    int maxWatts() const;
+    void setBrightness(int value);
+signals:
+    void brightnessChanged(void);
+
+private:
+    int m_brightness;
+    int m_maxWatts;
+};
+
 class LightController : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
     Q_PROPERTY(int totalPowerWatts READ totalPowerWatts NOTIFY totalPowerWattsChanged FINAL)
+    Q_PROPERTY(int noActiveLights READ noActiveLights NOTIFY noActiveLightsChanged FINAL)
+    Q_PROPERTY(QVector<Light*> lights READ lights CONSTANT FINAL)
 public:
     explicit LightController(QObject *parent = nullptr);
     int totalPowerWatts()const ;
+    int noActiveLights() const;
+    QVector<Light*> lights() const;
+    Q_INVOKABLE void mode(int index);
+
+    enum Light_Room{
+        LivingRoom=0,
+        Kitchen=2,
+        MasterBedroom=4,
+        KidsBedroom=6,
+        Bathroom=8,
+        OutdoorPatio=10
+    };
+    Q_ENUM(Light_Room)
 signals:
     void totalPowerWattsChanged(void);
+    void noActiveLightsChanged(void);
+    void LightsChanged();
 private:
-    struct Light{
-        int brightness;
-        int maxWatts;
-    };
-    QVector<Light> Lights = {{50,60},{100,20}};
+    QVector<QVector<int>> m_light_mode_settings;
+    QVector<Light*> m_lights;
 
 };
 

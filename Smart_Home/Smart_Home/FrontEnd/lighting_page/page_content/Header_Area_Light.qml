@@ -15,7 +15,7 @@ RowLayout {
         }
         Text {
             id: date_text
-            text: "12 active lamps across 6 rooms"
+            text: "12 lamps across 6 rooms"
             fontSizeMode: Text.Fit
             font.pixelSize: Theme.gap
             color: Theme.textSecondary

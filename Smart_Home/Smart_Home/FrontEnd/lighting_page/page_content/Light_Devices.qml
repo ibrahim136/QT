@@ -2,6 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls.Material
+import Smart_Home
 Rectangle {
     id: living_room_card
     Layout.fillHeight: true
@@ -40,49 +41,70 @@ Rectangle {
 
         Card{
 
-            id: mainLight
-            imgSrcOn:"qrc:/new/prefix2/lightbulb.svg"
-            imgSrcOff:"qrc:/new/prefix2/lightbulb_white.svg"
-            text:"Main Light"
+            id: mainLight1
+            imgSrcOn:"qrc:/new/prefix4/living_room_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/living_room_inactive.svg"
+            text:"Living Room"
             text_first_device:"Main Chandelier"
             text_second_device:"Floor Lamp"
+            device1_index:LightController.LivingRoom
 
         }
         Card{
-            id: tv
-            imgSrcOn:"qrc:/new/prefix2/smart_tv.svg"
-            imgSrcOff:"qrc:/new/prefix2/smart_tv_white.svg"
-            text:"TV"
+
+            id: mainLight2
+            imgSrcOn:"qrc:/new/prefix4/kitchen_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/kitchen_inactive.svg"
+            text:"Kitchen"
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
+            device1_index:LightController.Kitchen
 
         }
         Card{
-            id: fan
-            imgSrcOn:"qrc:/new/prefix1/fan_yellow.svg"
-            imgSrcOff:"qrc:/new/prefix1/fan_white.svg"
-            text:"Fan"
+
+            id: mainLight3
+            imgSrcOn:"qrc:/new/prefix4/outdoor_patio_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/outdoor_patio_inactive.svg"
+            text:"Outdoor Patio"
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
+            device1_index:LightController.OutdoorPatio
 
         }
         Card{
-            id: speaker
-            imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
-            imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
-            text:"Speaker"
+
+            id: mainLight4
+            imgSrcOn:"qrc:/new/prefix4/master_bedroom_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/master_bedroom_inactive.svg"
+            text:"Master Bedroom"
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
+            device1_index:LightController.MasterBedroom
 
         }
         Card{
-            id: speaker1
-            imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
-            imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
-            text:"Speaker"
+
+            id: mainLight5
+            imgSrcOn:"qrc:/new/prefix4/kids_bedroom_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/kids_bedroom_inactive.svg"
+            text:"Kids Bedroom"
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
+            device1_index:LightController.KidsBedroom
 
         }
         Card{
-            id: speaker2
-            imgSrcOn:"qrc:/new/prefix2/speaker_yellow.svg"
-            imgSrcOff:"qrc:/new/prefix2/speaker_white.svg"
-            text:"Speaker"
 
+            id: mainLight6
+            imgSrcOn:"qrc:/new/prefix4/bathroom_active.svg"
+            imgSrcOff:"qrc:/new/prefix4/bathroom_inactive.svg"
+            text:"Bathroom"
+            text_first_device:"Main Chandelier"
+            text_second_device:"Floor Lamp"
+            device1_index:LightController.Bathroom
         }
+
 
     }
     // CAAAAAAAAAARD
@@ -97,6 +119,8 @@ Rectangle {
         property string text
         property string text_first_device
         property string text_second_device
+        property int device1_index
+        property int device2_index:device1_index+1
         //property bool is_slider
         function setDeviceState(on, val) {
             _switch.checked = on
@@ -146,7 +170,9 @@ Rectangle {
                         opacity: _switch.checked ? 1.0 : 0.0
                         sourceSize.width:parent.width
                         sourceSize.height:parent.height
-
+                        Behavior on opacity {
+                            NumberAnimation { duration: 200 }
+                        }
 
                     }
                 }
@@ -157,7 +183,7 @@ Rectangle {
                         id:primary_location
                         text: device_card.text
                         color: Theme.textPrimary
-                        font.pixelSize: device_card.width*0.08
+                        font.pixelSize: device_card.width*0.06
                         verticalAlignment: Text.AlignTop
                         fontSizeMode: Text.Fit
                     }
@@ -203,48 +229,110 @@ Rectangle {
 
                     onToggled: {
                         if (checked) {
-                            if (device1.value == 0 && device2.value == 0) {
-                                device1.value = 20
-                                device2.value = 20
+                            if (LightController.lights[device_card.device1_index].brightness ==0 && LightController.lights[device_card.device2_index].brightness ==0) {
+                                LightController.lights[device_card.device1_index].brightness =20
+                                LightController.lights[device_card.device2_index].brightness =20
                             }
                         } else {
-                            device1.value = 0
-                            device2.value = 0
+                            LightController.lights[device_card.device1_index].brightness =0
+                            LightController.lights[device_card.device2_index].brightness =0
                         }
                     }
                 }
             }
 
             Rectangle{
+                id:lightTempSettings
+                property int selected_mode:0
                 Layout.fillWidth:true
-                Layout.preferredHeight:row.height
+                Layout.preferredHeight: Theme.gap * 1.2
+                radius:Theme.gap*2
+                color:Theme.colorTempBarBg
+                border.width:1
+                border.color:Theme.colorTempBarBorder
+                Rectangle{
+                    width:row.width/3
+                    height:row.height
+                    radius:parent.radius
+                    x:parent.selected_mode*row.width/3
+                    color:lightTempSettings.selected_mode==0 ? Theme.colorTempWarmBg:
+                                                               lightTempSettings.selected_mode==1 ? Theme.colorTempNeutralBg :
+                                                                                                    Theme.colorTempCoolBg
+                    border.color:lightTempSettings.selected_mode==0 ? Theme.colorTempWarmBorder:
+                                                                      lightTempSettings.selected_mode==1 ? Theme.colorTempNeutralBorder :
+                                                                                                           Theme.colorTempCoolBorder
+                    border.width:1
+                    Behavior on x{
+                        NumberAnimation{duration:200}
+                    }
+                    Behavior on color{
+                        ColorAnimation{duration:200}
+                    }
+                    Behavior on border.color{
+                        ColorAnimation{duration:200}
+                    }
+                }
+
                 RowLayout{
                     id:row
                     anchors.fill:parent
-                    anchors.verticalCenter:parent.verticalCenter
-                    anchors.leftMargin:Theme.gap*0.5
-                    anchors.rightMargin:anchors.leftMargin
-
+                    spacing:0
                     Text{
-                        Layout.fillHeight:true
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
                         Layout.fillWidth:true
                         Layout.preferredWidth:1
                         fontSizeMode:Text.Fit
+                        font.pixelSize:Theme.gap*0.9
                         text:"Warm"
+                        color:lightTempSettings.selected_mode==0 ? Theme.colorTempWarmText:Theme.colorTempInactiveText
+                        MouseArea{
+                            anchors.fill:parent
+                            onClicked:{
+                                lightTempSettings.selected_mode=0
+                            }
+                        }
+                        Behavior on color{
+                            ColorAnimation{duration:200}
+                        }
                     }
                     Text{
-                        Layout.fillHeight:true
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
                         Layout.fillWidth:true
                         Layout.preferredWidth:1
                         fontSizeMode:Text.Fit
-                        text:"Warm"
+                        font.pixelSize:Theme.gap*0.9
+                        text:"Neutral"
+                        color:lightTempSettings.selected_mode==1 ? Theme.colorTempNeutralText:Theme.colorTempInactiveText
+                        MouseArea{
+                            anchors.fill:parent
+                            onClicked:{
+                                lightTempSettings.selected_mode=1
+                            }
+                        }
+                        Behavior on color{
+                            ColorAnimation{duration:200}
+                        }
                     }
                     Text{
-                        Layout.fillHeight:true
+                        horizontalAlignment: Text.AlignHCenter
+                        verticalAlignment: Text.AlignVCenter
                         Layout.fillWidth:true
                         Layout.preferredWidth:1
                         fontSizeMode:Text.Fit
-                        text:"Warm"
+                        font.pixelSize:Theme.gap*0.9
+                        text:"Cool"
+                        color:lightTempSettings.selected_mode==2 ? Theme.colorTempCoolText:Theme.colorTempInactiveText
+                        Behavior on color{
+                            ColorAnimation{duration:200}
+                        }
+                        MouseArea{
+                            anchors.fill:parent
+                            onClicked:{
+                                lightTempSettings.selected_mode=2
+                            }
+                        }
                     }
                 }
             }
@@ -252,10 +340,14 @@ Rectangle {
             Item { Layout.fillHeight: true }
             Device_specs{
                 id:device1
+                text_device:device_card.text_first_device
+                device_index:device_card.device1_index
             }
 
             Device_specs{
                 id:device2
+                text_device:device_card.text_second_device
+                device_index:device_card.device2_index
 
             }
         }
@@ -265,6 +357,7 @@ Rectangle {
         property string text_device
         property alias value: light_slider.value
         Layout.fillWidth: true
+        property int device_index
         RowLayout{
 
 
@@ -276,7 +369,7 @@ Rectangle {
                 Layout.margins:0
                 text: device_specs.text_device
                 color: Theme.textPrimary
-                font.pixelSize: device_specs.width*0.07
+                font.pixelSize: device_specs.width*0.05
                 verticalAlignment: Text.AlignTop
                 fontSizeMode: Text.Fit
                 font.bold:true
@@ -288,9 +381,9 @@ Rectangle {
             Text{
                 id:light_percentage
                 Layout.margins:0
-                text: "0%"
+                text: LightController.lights[device_specs.device_index].brightness +"%"
                 color: Theme.textSecondary
-                font.pixelSize: device_specs.width*0.07
+                font.pixelSize: device_specs.width*0.05
                 verticalAlignment: Text.AlignTop
                 fontSizeMode: Text.Fit
                 Behavior on opacity{
@@ -310,9 +403,10 @@ Rectangle {
             from:0
             to:100
             enabled:true
+            value:LightController.lights[device_specs.device_index].brightness
             Material.accent: value!==0 ? Theme.accentPrimary : Theme.sliderOffColor
-            onValueChanged:{
-                light_percentage.text = Math.round(value) + "%"
+            onMoved:{
+                LightController.lights[device_specs.device_index].brightness = value
             }
             Behavior on value{
                 NumberAnimation{duration:400}

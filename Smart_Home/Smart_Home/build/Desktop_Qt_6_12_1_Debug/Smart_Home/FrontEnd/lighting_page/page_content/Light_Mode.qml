@@ -1,6 +1,7 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
+import Smart_Home
 RowLayout {
     id: status_row
     Layout.fillWidth: true
@@ -95,7 +96,7 @@ RowLayout {
             onTapped: {
                 status_row.selected_index = status_card.cardIndex
                 status_row.modeSelected(status_card.cardIndex)
-
+                LightController.mode(status_card.cardIndex);
             }
         }
 

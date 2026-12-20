@@ -168,4 +168,19 @@ QtObject {
     readonly property color footerActiveText:  "#8B9BB4"
     readonly property color footerDivider:     "#1E2E45"
 
+
+    readonly property color colorTempBarBg:     "#1E293B"
+    readonly property color colorTempBarBorder: "#2A3A52"
+
+    readonly property color colorTempInactiveText: "#94A3B8"
+    readonly property color colorTempWarmBg:     "#4D3D24"
+    readonly property color colorTempWarmBorder: "#B8863B"
+    readonly property color colorTempWarmText:   "#F5E8D0"
+    readonly property color colorTempNeutralBg:     "#3B4B61"
+    readonly property color colorTempNeutralBorder: "#64748B"
+    readonly property color colorTempNeutralText:   "#F8FAFC"
+    readonly property color colorTempCoolBg:     "#2C4461"
+    readonly property color colorTempCoolBorder: "#4A709E"
+    readonly property color colorTempCoolText:   "#E0F2FE"
+
 }

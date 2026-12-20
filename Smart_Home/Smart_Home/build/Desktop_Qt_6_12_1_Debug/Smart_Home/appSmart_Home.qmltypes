@@ -9,6 +9,37 @@ Module {
     Component {
         file: "lightcontroller.h"
         lineNumber: 7
+        name: "Light"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["Smart_Home/Light 254.0"]
+        isCreatable: false
+        exportMetaObjectRevisions: [65024]
+        Property {
+            name: "brightness"
+            type: "int"
+            read: "brightness"
+            write: "setBrightness"
+            notify: "brightnessChanged"
+            index: 0
+            lineNumber: 11
+            isFinal: true
+        }
+        Property {
+            name: "maxWatts"
+            type: "int"
+            read: "maxWatts"
+            index: 1
+            lineNumber: 12
+            isReadonly: true
+            isFinal: true
+            isPropertyConstant: true
+        }
+        Signal { name: "brightnessChanged"; lineNumber: 19 }
+    }
+    Component {
+        file: "lightcontroller.h"
+        lineNumber: 26
         name: "LightController"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -16,16 +47,56 @@ Module {
         isCreatable: false
         isSingleton: true
         exportMetaObjectRevisions: [65024]
+        Enum {
+            name: "Light_Room"
+            lineNumber: 41
+            values: [
+                "LivingRoom",
+                "Kitchen",
+                "MasterBedroom",
+                "KidsBedroom",
+                "Bathroom",
+                "OutdoorPatio"
+            ]
+        }
         Property {
             name: "totalPowerWatts"
             type: "int"
             read: "totalPowerWatts"
             notify: "totalPowerWattsChanged"
             index: 0
-            lineNumber: 12
+            lineNumber: 31
             isReadonly: true
             isFinal: true
         }
-        Signal { name: "totalPowerWattsChanged"; lineNumber: 17 }
+        Property {
+            name: "noActiveLights"
+            type: "int"
+            read: "noActiveLights"
+            notify: "noActiveLightsChanged"
+            index: 1
+            lineNumber: 32
+            isReadonly: true
+            isFinal: true
+        }
+        Property {
+            name: "lights"
+            type: "QList<Light*>"
+            read: "lights"
+            index: 2
+            lineNumber: 33
+            isReadonly: true
+            isFinal: true
+            isPropertyConstant: true
+        }
+        Signal { name: "totalPowerWattsChanged"; lineNumber: 51 }
+        Signal { name: "noActiveLightsChanged"; lineNumber: 52 }
+        Signal { name: "LightsChanged"; lineNumber: 53 }
+        Method {
+            name: "mode"
+            lineNumber: 39
+            Parameter { name: "index"; type: "int" }
+        }
     }
+    Component { isTypeOpaque: true; name: "QList<Light*>"; accessSemantics: "value" }
 }

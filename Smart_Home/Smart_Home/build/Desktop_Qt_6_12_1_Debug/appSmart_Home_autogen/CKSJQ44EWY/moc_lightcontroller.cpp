@@ -8,6 +8,7 @@
 
 #include "../../../../BackEnd/LightController/lightcontroller.h"
 #include <QtCore/qmetatype.h>
+#include <QtCore/QList>
 
 #include <QtCore/qtmochelpers.h>
 
@@ -31,6 +32,130 @@ QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 QT_WARNING_DISABLE_GCC("-Wuseless-cast")
 namespace {
+struct qt_meta_tag_ZN5LightE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto Light::qt_create_metaobjectdata<qt_meta_tag_ZN5LightE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "Light",
+        "QML.Element",
+        "auto",
+        "QML.Creatable",
+        "false",
+        "QML.UncreatableReason",
+        "craeted by LightController",
+        "brightnessChanged",
+        "",
+        "brightness",
+        "maxWatts"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+        // Signal 'brightnessChanged'
+        QtMocHelpers::SignalData<void()>(7, 8, QMC::AccessPublic, QMetaType::Void),
+    };
+    QtMocHelpers::UintData qt_properties {
+        // property 'brightness'
+        QtMocHelpers::PropertyData<int>(9, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 0),
+        // property 'maxWatts'
+        QtMocHelpers::PropertyData<int>(10, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Constant | QMC::Final),
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    QtMocHelpers::UintData qt_constructors {};
+    QtMocHelpers::ClassInfos qt_classinfo({
+            {    1,    2 },
+            {    3,    4 },
+            {    5,    6 },
+    });
+    return QtMocHelpers::metaObjectData<Light, void>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums, qt_constructors, qt_classinfo);
+}
+Q_CONSTINIT const QMetaObject Light::staticMetaObject = { {
+    QMetaObject::SuperData::link<QObject::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN5LightE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN5LightE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN5LightE_t>.metaTypes,
+    nullptr
+} };
+
+void Light::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<Light *>(_o);
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        switch (_id) {
+        case 0: _t->brightnessChanged(); break;
+        default: ;
+        }
+    }
+    if (_c == QMetaObject::IndexOfMethod) {
+        if (QtMocHelpers::indexOfMethod<void (Light::*)()>(_a, &Light::brightnessChanged, 0))
+            return;
+    }
+    if (_c == QMetaObject::ReadProperty) {
+        void *_v = _a[0];
+        switch (_id) {
+        case 0: *reinterpret_cast<int*>(_v) = _t->brightness(); break;
+        case 1: *reinterpret_cast<int*>(_v) = _t->maxWatts(); break;
+        default: break;
+        }
+    }
+    if (_c == QMetaObject::WriteProperty) {
+        void *_v = _a[0];
+        switch (_id) {
+        case 0: _t->setBrightness(*reinterpret_cast<int*>(_v)); break;
+        default: break;
+        }
+    }
+}
+
+const QMetaObject *Light::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *Light::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN5LightE_t>.strings))
+        return static_cast<void*>(this);
+    return QObject::qt_metacast(_clname);
+}
+
+int Light::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = QObject::qt_metacall(_c, _id, _a);
+    if (_id < 0)
+        return _id;
+    if (_c == QMetaObject::InvokeMetaMethod) {
+        if (_id < 1)
+            qt_static_metacall(this, _c, _id, _a);
+        _id -= 1;
+    }
+    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
+        if (_id < 1)
+            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+        _id -= 1;
+    }
+    if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
+            || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
+            || _c == QMetaObject::RegisterPropertyMetaType) {
+        qt_static_metacall(this, _c, _id, _a);
+        _id -= 2;
+    }
+    return _id;
+}
+
+// SIGNAL 0
+void Light::brightnessChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 0, nullptr);
+}
+namespace {
 struct qt_meta_tag_ZN15LightControllerE_t {};
 } // unnamed namespace
 
@@ -45,18 +170,53 @@ template <> constexpr inline auto LightController::qt_create_metaobjectdata<qt_m
         "true",
         "totalPowerWattsChanged",
         "",
-        "totalPowerWatts"
+        "noActiveLightsChanged",
+        "LightsChanged",
+        "mode",
+        "index",
+        "totalPowerWatts",
+        "noActiveLights",
+        "lights",
+        "QList<Light*>",
+        "Light_Room",
+        "LivingRoom",
+        "Kitchen",
+        "MasterBedroom",
+        "KidsBedroom",
+        "Bathroom",
+        "OutdoorPatio"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Signal 'totalPowerWattsChanged'
         QtMocHelpers::SignalData<void()>(5, 6, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'noActiveLightsChanged'
+        QtMocHelpers::SignalData<void()>(7, 6, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'LightsChanged'
+        QtMocHelpers::SignalData<void()>(8, 6, QMC::AccessPublic, QMetaType::Void),
+        // Method 'mode'
+        QtMocHelpers::MethodData<void(int)>(9, 6, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 10 },
+        }}),
     };
     QtMocHelpers::UintData qt_properties {
         // property 'totalPowerWatts'
-        QtMocHelpers::PropertyData<int>(7, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 0),
+        QtMocHelpers::PropertyData<int>(11, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 0),
+        // property 'noActiveLights'
+        QtMocHelpers::PropertyData<int>(12, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 1),
+        // property 'lights'
+        QtMocHelpers::PropertyData<QList<Light*>>(13, 0x80000000 | 14, QMC::DefaultPropertyFlags | QMC::EnumOrFlag | QMC::Constant | QMC::Final),
     };
     QtMocHelpers::UintData qt_enums {
+        // enum 'Light_Room'
+        QtMocHelpers::EnumData<enum Light_Room>(15, 15, QMC::EnumFlags{}).add({
+            {   16, Light_Room::LivingRoom },
+            {   17, Light_Room::Kitchen },
+            {   18, Light_Room::MasterBedroom },
+            {   19, Light_Room::KidsBedroom },
+            {   20, Light_Room::Bathroom },
+            {   21, Light_Room::OutdoorPatio },
+        }),
     };
     QtMocHelpers::UintData qt_constructors {};
     QtMocHelpers::ClassInfos qt_classinfo({
@@ -82,17 +242,33 @@ void LightController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->totalPowerWattsChanged(); break;
+        case 1: _t->noActiveLightsChanged(); break;
+        case 2: _t->LightsChanged(); break;
+        case 3: _t->mode((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
     if (_c == QMetaObject::IndexOfMethod) {
         if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::totalPowerWattsChanged, 0))
             return;
+        if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::noActiveLightsChanged, 1))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::LightsChanged, 2))
+            return;
+    }
+    if (_c == QMetaObject::RegisterPropertyMetaType) {
+        switch (_id) {
+        default: *reinterpret_cast<int*>(_a[0]) = -1; break;
+        case 2:
+            *reinterpret_cast<int*>(_a[0]) = qRegisterMetaType< QList<Light*> >(); break;
+        }
     }
     if (_c == QMetaObject::ReadProperty) {
         void *_v = _a[0];
         switch (_id) {
         case 0: *reinterpret_cast<int*>(_v) = _t->totalPowerWatts(); break;
+        case 1: *reinterpret_cast<int*>(_v) = _t->noActiveLights(); break;
+        case 2: *reinterpret_cast<QList<Light*>*>(_v) = _t->lights(); break;
         default: break;
         }
     }
@@ -117,20 +293,20 @@ int LightController::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 4;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        _id -= 4;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 3;
     }
     return _id;
 }
@@ -139,5 +315,17 @@ int LightController::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 void LightController::totalPowerWattsChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 0, nullptr);
+}
+
+// SIGNAL 1
+void LightController::noActiveLightsChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 1, nullptr);
+}
+
+// SIGNAL 2
+void LightController::LightsChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 2, nullptr);
 }
 QT_WARNING_POP
