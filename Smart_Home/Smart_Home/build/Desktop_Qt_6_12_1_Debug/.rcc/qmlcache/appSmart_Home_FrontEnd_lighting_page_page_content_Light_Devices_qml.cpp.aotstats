@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 13,
-                            "durationMicroseconds": 2000,
+                            "durationMicroseconds": 3000,
                             "functionName": "radius",
                             "line": 10,
                             "message": ""
@@ -178,7 +178,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "spacing",
-                            "line": 147,
+                            "line": 148,
                             "message": ""
                         },
                         {
@@ -191,10 +191,18 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "bottomMargin",
+                            "line": 147,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 148,
+                            "line": 149,
                             "message": ""
                         },
                         {
@@ -202,7 +210,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "preferredWidth",
-                            "line": 153,
+                            "line": 154,
                             "message": ""
                         },
                         {
@@ -210,7 +218,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 154,
+                            "line": 155,
                             "message": ""
                         },
                         {
@@ -218,7 +226,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 158,
+                            "line": 159,
                             "message": ""
                         },
                         {
@@ -226,7 +234,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 159,
+                            "line": 160,
                             "message": ""
                         },
                         {
@@ -234,7 +242,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 160,
+                            "line": 161,
                             "message": ""
                         },
                         {
@@ -242,7 +250,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 157,
+                            "line": 158,
                             "message": ""
                         },
                         {
@@ -250,7 +258,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 161,
+                            "line": 162,
                             "message": ""
                         },
                         {
@@ -258,7 +266,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 162,
+                            "line": 163,
                             "message": ""
                         },
                         {
@@ -266,7 +274,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 168,
+                            "line": 169,
                             "message": ""
                         },
                         {
@@ -274,7 +282,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fillMode",
-                            "line": 169,
+                            "line": 170,
                             "message": ""
                         },
                         {
@@ -282,7 +290,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 170,
+                            "line": 171,
                             "message": ""
                         },
                         {
@@ -290,7 +298,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 167,
+                            "line": 168,
                             "message": ""
                         },
                         {
@@ -298,7 +306,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 171,
+                            "line": 172,
                             "message": ""
                         },
                         {
@@ -306,7 +314,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 172,
+                            "line": 173,
                             "message": ""
                         },
                         {
@@ -314,23 +322,23 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 184,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
                             "line": 185,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 186,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 187,
+                            "line": 188,
                             "message": ""
                         },
                         {
@@ -338,7 +346,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 188,
+                            "line": 189,
                             "message": ""
                         },
                         {
@@ -346,7 +354,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 186,
+                            "line": 187,
                             "message": ""
                         },
                         {
@@ -354,7 +362,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 192,
+                            "line": 193,
                             "message": ""
                         },
                         {
@@ -362,7 +370,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 194,
+                            "line": 195,
                             "message": ""
                         },
                         {
@@ -370,7 +378,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 195,
+                            "line": 196,
                             "message": ""
                         },
                         {
@@ -378,7 +386,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 193,
+                            "line": 194,
                             "message": ""
                         },
                         {
@@ -386,7 +394,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 202,
+                            "line": 203,
                             "message": ""
                         },
                         {
@@ -394,7 +402,7 @@
                             "column": 32,
                             "durationMicroseconds": 1000,
                             "functionName": "onToggled",
-                            "line": 230,
+                            "line": 231,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type LightController::lights with type QList<Light*> (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -402,7 +410,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 204,
+                            "line": 205,
                             "message": ""
                         },
                         {
@@ -410,14 +418,6 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "implicitHeight",
-                            "line": 205,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "x",
                             "line": 206,
                             "message": ""
                         },
@@ -425,8 +425,16 @@
                             "codegenResult": 0,
                             "column": 28,
                             "durationMicroseconds": 0,
-                            "functionName": "y",
+                            "functionName": "x",
                             "line": 207,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "y",
+                            "line": 208,
                             "message": ""
                         },
                         {
@@ -434,20 +442,12 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 208,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
                             "line": 209,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 210,
@@ -455,10 +455,18 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 211,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 215,
+                            "line": 216,
                             "message": ""
                         },
                         {
@@ -466,14 +474,6 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 216,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
                             "line": 217,
                             "message": ""
                         },
@@ -481,21 +481,21 @@
                             "codegenResult": 0,
                             "column": 37,
                             "durationMicroseconds": 0,
-                            "functionName": "radius",
+                            "functionName": "height",
                             "line": 218,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 36,
+                            "column": 37,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
+                            "functionName": "radius",
                             "line": 219,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 43,
+                            "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 220,
@@ -503,10 +503,18 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 1000,
+                            "functionName": "color",
+                            "line": 221,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 249,
+                            "line": 250,
                             "message": ""
                         },
                         {
@@ -514,7 +522,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 250,
+                            "line": 251,
                             "message": ""
                         },
                         {
@@ -522,7 +530,7 @@
                             "column": 41,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 248,
+                            "line": 249,
                             "message": ""
                         },
                         {
@@ -530,7 +538,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 252,
+                            "line": 253,
                             "message": ""
                         },
                         {
@@ -538,7 +546,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 254,
+                            "line": 255,
                             "message": ""
                         },
                         {
@@ -546,7 +554,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 255,
+                            "line": 256,
                             "message": ""
                         },
                         {
@@ -554,7 +562,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "radius",
-                            "line": 256,
+                            "line": 257,
                             "message": "Cannot load property radius from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml)::parent with type QQuickItem."
                         },
                         {
@@ -562,7 +570,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 257,
+                            "line": 258,
                             "message": "Cannot load property selected_mode from (component in /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml)::parent with type QQuickItem."
                         },
                         {
@@ -570,15 +578,15 @@
                             "column": 27,
                             "durationMicroseconds": 1000,
                             "functionName": "color",
-                            "line": 258,
+                            "line": 259,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 34,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "color",
-                            "line": 261,
+                            "line": 262,
                             "message": ""
                         },
                         {
@@ -586,7 +594,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 278,
+                            "line": 279,
                             "message": ""
                         },
                         {
@@ -594,79 +602,79 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 281,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
                             "line": 282,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 283,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 285,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 288,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "pixelSize",
                             "line": 286,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 289,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 287,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
+                            "line": 292,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
                             "line": 291,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 42,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 290,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 300,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalAlignment",
                             "line": 301,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 302,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 304,
+                            "line": 305,
                             "message": ""
                         },
                         {
@@ -674,7 +682,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 307,
+                            "line": 308,
                             "message": ""
                         },
                         {
@@ -682,7 +690,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 305,
+                            "line": 306,
                             "message": ""
                         },
                         {
@@ -690,7 +698,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 310,
+                            "line": 311,
                             "message": ""
                         },
                         {
@@ -698,7 +706,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 309,
+                            "line": 310,
                             "message": ""
                         },
                         {
@@ -706,7 +714,7 @@
                             "column": 46,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalAlignment",
-                            "line": 319,
+                            "line": 320,
                             "message": ""
                         },
                         {
@@ -714,7 +722,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 320,
+                            "line": 321,
                             "message": ""
                         },
                         {
@@ -722,7 +730,7 @@
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 323,
+                            "line": 324,
                             "message": ""
                         },
                         {
@@ -730,7 +738,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 326,
+                            "line": 327,
                             "message": ""
                         },
                         {
@@ -738,7 +746,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 324,
+                            "line": 325,
                             "message": ""
                         },
                         {
@@ -746,7 +754,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 332,
+                            "line": 333,
                             "message": ""
                         },
                         {
@@ -754,7 +762,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 331,
+                            "line": 332,
                             "message": ""
                         },
                         {
@@ -762,23 +770,23 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "text_device",
-                            "line": 343,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 30,
-                            "durationMicroseconds": 0,
-                            "functionName": "device_index",
                             "line": 344,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "device_index",
+                            "line": 345,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "text_device",
-                            "line": 349,
+                            "line": 350,
                             "message": ""
                         },
                         {
@@ -786,7 +794,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "device_index",
-                            "line": 350,
+                            "line": 351,
                             "message": ""
                         },
                         {
@@ -794,7 +802,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 370,
+                            "line": 371,
                             "message": ""
                         },
                         {
@@ -802,7 +810,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 371,
+                            "line": 372,
                             "message": ""
                         },
                         {
@@ -810,7 +818,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 373,
+                            "line": 374,
                             "message": ""
                         },
                         {
@@ -818,7 +826,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 374,
+                            "line": 375,
                             "message": ""
                         },
                         {
@@ -826,7 +834,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 372,
+                            "line": 373,
                             "message": ""
                         },
                         {
@@ -834,7 +842,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 384,
+                            "line": 385,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type LightController::lights with type QList<Light*> (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -842,7 +850,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 385,
+                            "line": 386,
                             "message": ""
                         },
                         {
@@ -850,7 +858,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalAlignment",
-                            "line": 387,
+                            "line": 388,
                             "message": ""
                         },
                         {
@@ -858,7 +866,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fontSizeMode",
-                            "line": 388,
+                            "line": 389,
                             "message": ""
                         },
                         {
@@ -866,7 +874,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 386,
+                            "line": 387,
                             "message": ""
                         },
                         {
@@ -874,7 +882,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 406,
+                            "line": 407,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type LightController::lights with type QList<Light*> (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -882,7 +890,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onMoved",
-                            "line": 408,
+                            "line": 409,
                             "message": "Cannot generate efficient code for LoadElement with non-list base type LightController::lights with type QList<Light*> (adjusted to QJSValue, stored as QJSValue)"
                         },
                         {
@@ -890,7 +898,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
-                            "line": 398,
+                            "line": 399,
                             "message": ""
                         },
                         {
@@ -898,7 +906,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 399,
+                            "line": 400,
                             "message": ""
                         },
                         {
@@ -906,7 +914,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 400,
+                            "line": 401,
                             "message": ""
                         },
                         {
@@ -914,7 +922,7 @@
                             "column": 30,
                             "durationMicroseconds": 1000,
                             "functionName": "accent",
-                            "line": 407,
+                            "line": 408,
                             "message": ""
                         }
                     ],

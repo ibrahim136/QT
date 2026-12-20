@@ -56,8 +56,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix4/kitchen_active.svg"
             imgSrcOff:"qrc:/new/prefix4/kitchen_inactive.svg"
             text:"Kitchen"
-            text_first_device:"Main Chandelier"
-            text_second_device:"Floor Lamp"
+            text_first_device:"Ceiling Spots"
+            text_second_device:"Under-Cabinet LED"
             device1_index:LightController.Kitchen
 
         }
@@ -67,8 +67,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix4/outdoor_patio_active.svg"
             imgSrcOff:"qrc:/new/prefix4/outdoor_patio_inactive.svg"
             text:"Outdoor Patio"
-            text_first_device:"Main Chandelier"
-            text_second_device:"Floor Lamp"
+            text_first_device:"Patio Pendant"
+            text_second_device:"Garden Pathway"
             device1_index:LightController.OutdoorPatio
 
         }
@@ -78,8 +78,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix4/master_bedroom_active.svg"
             imgSrcOff:"qrc:/new/prefix4/master_bedroom_inactive.svg"
             text:"Master Bedroom"
-            text_first_device:"Main Chandelier"
-            text_second_device:"Floor Lamp"
+            text_first_device:"Main Light"
+            text_second_device:"Beside Lamp"
             device1_index:LightController.MasterBedroom
 
         }
@@ -89,8 +89,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix4/kids_bedroom_active.svg"
             imgSrcOff:"qrc:/new/prefix4/kids_bedroom_inactive.svg"
             text:"Kids Bedroom"
-            text_first_device:"Main Chandelier"
-            text_second_device:"Floor Lamp"
+            text_first_device:"Ceiling Light"
+            text_second_device:"Study Desk Lamp"
             device1_index:LightController.KidsBedroom
 
         }
@@ -100,8 +100,8 @@ Rectangle {
             imgSrcOn:"qrc:/new/prefix4/bathroom_active.svg"
             imgSrcOff:"qrc:/new/prefix4/bathroom_inactive.svg"
             text:"Bathroom"
-            text_first_device:"Main Chandelier"
-            text_second_device:"Floor Lamp"
+            text_first_device:"Ceiling Light"
+            text_second_device:"Mirror Light"
             device1_index:LightController.Bathroom
         }
 
@@ -144,13 +144,14 @@ Rectangle {
         ColumnLayout{
 
             anchors.margins: Theme.gap * 0.35
-            spacing:Theme.gap*0.5
+            anchors.bottomMargin: Theme.gap * 0.5
+            spacing:Theme.gap*0.25
             anchors.fill: parent
             RowLayout{
                 Layout.fillWidth: true
                 Item{
 
-                    Layout.preferredWidth: device_card.width*0.2
+                    Layout.preferredWidth: device_card.width*0.16
                     Layout.preferredHeight: Layout.preferredWidth
                     Image{
                         id:imgSrcOnID
@@ -158,8 +159,8 @@ Rectangle {
                         source: device_card.imgSrcOff
                         visible:!imgSrcOffID.opacity
                         fillMode: Image.PreserveAspectFit
-                        sourceSize.width:parent.width*0.9
-                        sourceSize.height:parent.height*0.9
+                        sourceSize.width:parent.width
+                        sourceSize.height:parent.height
 
                     }
                     Image {
@@ -168,8 +169,8 @@ Rectangle {
                         source: device_card.imgSrcOn
                         fillMode: Image.PreserveAspectFit
                         opacity: _switch.checked ? 1.0 : 0.0
-                        sourceSize.width:parent.width*0.9
-                        sourceSize.height:parent.height*0.9
+                        sourceSize.width:parent.width
+                        sourceSize.height:parent.height
                         Behavior on opacity {
                             NumberAnimation { duration: 200 }
                         }
@@ -245,7 +246,7 @@ Rectangle {
                 id:lightTempSettings
                 property int selected_mode:0
                 Layout.fillWidth:true
-                Layout.preferredHeight: Theme.gap * 1.6
+                Layout.preferredHeight: Theme.gap * 1.2
                 radius:Theme.gap*2
                 color:Theme.colorTempBarBg
                 border.width:1
@@ -395,7 +396,7 @@ Rectangle {
         Slider{
             id:light_slider
             Layout.fillWidth:true
-            Layout.preferredHeight: Theme.gap * 1.2
+            Layout.preferredHeight: Theme.gap * 0.9
             handle.width: Theme.gap * 0.75
             handle.height: handle.width
             Layout.minimumHeight: 0

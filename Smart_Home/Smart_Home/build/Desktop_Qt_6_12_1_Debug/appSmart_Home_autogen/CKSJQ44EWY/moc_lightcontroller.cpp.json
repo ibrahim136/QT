@@ -87,7 +87,7 @@
                 {
                     "isClass": false,
                     "isFlag": false,
-                    "lineNumber": 41,
+                    "lineNumber": 43,
                     "name": "Light_Room",
                     "values": [
                         "LivingRoom",
@@ -96,6 +96,22 @@
                         "KidsBedroom",
                         "Bathroom",
                         "OutdoorPatio"
+                    ]
+                },
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 51,
+                    "name": "Mode",
+                    "values": [
+                        "Morning",
+                        "Focus",
+                        "Evening",
+                        "Hosting",
+                        "Bedtime",
+                        "Allon",
+                        "Alloff",
+                        "Movie"
                     ]
                 }
             ],
@@ -109,9 +125,22 @@
                             "type": "int"
                         }
                     ],
-                    "index": 3,
-                    "lineNumber": 39,
+                    "index": 4,
+                    "lineNumber": 40,
                     "name": "mode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "brightness",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 41,
+                    "name": "main_controller",
                     "returnType": "void"
                 }
             ],
@@ -166,6 +195,24 @@
                     "type": "QList<Light*>",
                     "user": false,
                     "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": true,
+                    "index": 3,
+                    "lineNumber": 34,
+                    "name": "mode_selected",
+                    "notify": "modeSelectedChanged",
+                    "override": false,
+                    "read": "modeSelected",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "Mode",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setModeSelected"
                 }
             ],
             "qualifiedClassName": "LightController",
@@ -173,22 +220,29 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 51,
+                    "lineNumber": 67,
                     "name": "totalPowerWattsChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 52,
+                    "lineNumber": 68,
                     "name": "noActiveLightsChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 2,
-                    "lineNumber": 53,
+                    "lineNumber": 69,
                     "name": "LightsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 70,
+                    "name": "modeSelectedChanged",
                     "returnType": "void"
                 }
             ],

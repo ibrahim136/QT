@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls.Material
+import Smart_Home
 Rectangle {
     id: living_room_card
     Layout.fillHeight: true
@@ -119,6 +120,7 @@ Rectangle {
         property string text
         property bool is_slider
         property bool is_rotate_on
+        property int card_index
         function setDeviceState(on, val) {
             _switch.checked = on
             light_slider.value = val
@@ -240,7 +242,7 @@ Rectangle {
                 Text{
                     id:light_percentage
                     Layout.margins:0
-                    property string stateText: device_card.is_slider ? "0%" : (_switch.checked ? "On" : "Off")
+                    property string stateText: device_card.is_slider ? Math.round(light_slider.value)+ "%" : (_switch.checked ? "On" : "Off")
                     text: device_card.is_slider ? "0%" :"Off"
                     color: Theme.textSecondary
                     font.pixelSize: Theme.gap *0.7
@@ -280,14 +282,21 @@ Rectangle {
                 value:0
                 enabled:true
                 Material.accent: _switch.checked ? Theme.accentPrimary : Theme.sliderOffColor
-                onValueChanged:{
+                onMoved:{
                     if (device_card.is_slider) {
                         if (value === 0) {
                             _switch.checked = false
                         } else if (!_switch.checked) {
                             _switch.checked = true
                         }
-                        light_percentage.stateText = Math.round(value) + "%"
+                    }
+                    switch (device_card.card_index)
+                    {
+                    case 0:
+                        LightController.main_controller(Math.round(value));
+                        break;
+                    default:
+                        break;
                     }
 
 

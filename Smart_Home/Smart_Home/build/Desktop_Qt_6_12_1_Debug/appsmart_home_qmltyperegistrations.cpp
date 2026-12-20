@@ -24,6 +24,7 @@ Q_QMLTYPE_EXPORT void qml_register_types_Smart_Home()
     qmlRegisterTypesAndRevisions<Light>("Smart_Home", 254);
     qmlRegisterTypesAndRevisions<LightController>("Smart_Home", 254);
     qmlRegisterEnum<LightController::Light_Room>("LightController::Light_Room");
+    qmlRegisterEnum<LightController::Mode>("LightController::Mode");
     QT_WARNING_POP
     qmlRegisterModule("Smart_Home", 254, 254);
 }

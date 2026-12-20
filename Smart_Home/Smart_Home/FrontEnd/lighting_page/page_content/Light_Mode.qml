@@ -5,7 +5,6 @@ import Smart_Home
 RowLayout {
     id: status_row
     Layout.fillWidth: true
-    signal modeSelected(int index)
     property int selected_index: 0
     spacing: Theme.gap * 0.75
     property var mode_strings_files: [
@@ -44,7 +43,7 @@ RowLayout {
         property color activeStart
         property color activeEnd
         property color activeBorder
-        readonly property bool isSelected: status_row.selected_index === cardIndex
+        readonly property bool isSelected: LightController.mode_selected == cardIndex
         Layout.preferredHeight:content.height*2
         Layout.preferredWidth:1
         Layout.fillWidth: true
@@ -94,8 +93,8 @@ RowLayout {
 
             gesturePolicy: TapHandler.ReleaseWithinBounds
             onTapped: {
-                status_row.selected_index = status_card.cardIndex
-                status_row.modeSelected(status_card.cardIndex)
+                LightController.mode_selected = status_card.cardIndex;
+
                 LightController.mode(status_card.cardIndex);
             }
         }

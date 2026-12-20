@@ -49,7 +49,7 @@ Module {
         exportMetaObjectRevisions: [65024]
         Enum {
             name: "Light_Room"
-            lineNumber: 41
+            lineNumber: 43
             values: [
                 "LivingRoom",
                 "Kitchen",
@@ -57,6 +57,20 @@ Module {
                 "KidsBedroom",
                 "Bathroom",
                 "OutdoorPatio"
+            ]
+        }
+        Enum {
+            name: "Mode"
+            lineNumber: 51
+            values: [
+                "Morning",
+                "Focus",
+                "Evening",
+                "Hosting",
+                "Bedtime",
+                "Allon",
+                "Alloff",
+                "Movie"
             ]
         }
         Property {
@@ -89,13 +103,29 @@ Module {
             isFinal: true
             isPropertyConstant: true
         }
-        Signal { name: "totalPowerWattsChanged"; lineNumber: 51 }
-        Signal { name: "noActiveLightsChanged"; lineNumber: 52 }
-        Signal { name: "LightsChanged"; lineNumber: 53 }
+        Property {
+            name: "mode_selected"
+            type: "Mode"
+            read: "modeSelected"
+            write: "setModeSelected"
+            notify: "modeSelectedChanged"
+            index: 3
+            lineNumber: 34
+            isFinal: true
+        }
+        Signal { name: "totalPowerWattsChanged"; lineNumber: 67 }
+        Signal { name: "noActiveLightsChanged"; lineNumber: 68 }
+        Signal { name: "LightsChanged"; lineNumber: 69 }
+        Signal { name: "modeSelectedChanged"; lineNumber: 70 }
         Method {
             name: "mode"
-            lineNumber: 39
+            lineNumber: 40
             Parameter { name: "index"; type: "int" }
+        }
+        Method {
+            name: "main_controller"
+            lineNumber: 41
+            Parameter { name: "brightness"; type: "int" }
         }
     }
     Component { isTypeOpaque: true; name: "QList<Light*>"; accessSemantics: "value" }

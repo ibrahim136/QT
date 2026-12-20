@@ -172,19 +172,32 @@ template <> constexpr inline auto LightController::qt_create_metaobjectdata<qt_m
         "",
         "noActiveLightsChanged",
         "LightsChanged",
+        "modeSelectedChanged",
         "mode",
         "index",
+        "main_controller",
+        "brightness",
         "totalPowerWatts",
         "noActiveLights",
         "lights",
         "QList<Light*>",
+        "mode_selected",
+        "Mode",
         "Light_Room",
         "LivingRoom",
         "Kitchen",
         "MasterBedroom",
         "KidsBedroom",
         "Bathroom",
-        "OutdoorPatio"
+        "OutdoorPatio",
+        "Morning",
+        "Focus",
+        "Evening",
+        "Hosting",
+        "Bedtime",
+        "Allon",
+        "Alloff",
+        "Movie"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -194,28 +207,47 @@ template <> constexpr inline auto LightController::qt_create_metaobjectdata<qt_m
         QtMocHelpers::SignalData<void()>(7, 6, QMC::AccessPublic, QMetaType::Void),
         // Signal 'LightsChanged'
         QtMocHelpers::SignalData<void()>(8, 6, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'modeSelectedChanged'
+        QtMocHelpers::SignalData<void()>(9, 6, QMC::AccessPublic, QMetaType::Void),
         // Method 'mode'
-        QtMocHelpers::MethodData<void(int)>(9, 6, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 10 },
+        QtMocHelpers::MethodData<void(int)>(10, 6, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 11 },
+        }}),
+        // Method 'main_controller'
+        QtMocHelpers::MethodData<void(int)>(12, 6, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 13 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
         // property 'totalPowerWatts'
-        QtMocHelpers::PropertyData<int>(11, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 0),
+        QtMocHelpers::PropertyData<int>(14, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 0),
         // property 'noActiveLights'
-        QtMocHelpers::PropertyData<int>(12, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 1),
+        QtMocHelpers::PropertyData<int>(15, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 1),
         // property 'lights'
-        QtMocHelpers::PropertyData<QList<Light*>>(13, 0x80000000 | 14, QMC::DefaultPropertyFlags | QMC::EnumOrFlag | QMC::Constant | QMC::Final),
+        QtMocHelpers::PropertyData<QList<Light*>>(16, 0x80000000 | 17, QMC::DefaultPropertyFlags | QMC::EnumOrFlag | QMC::Constant | QMC::Final),
+        // property 'mode_selected'
+        QtMocHelpers::PropertyData<enum Mode>(18, 0x80000000 | 19, QMC::DefaultPropertyFlags | QMC::Writable | QMC::EnumOrFlag | QMC::Final, 3),
     };
     QtMocHelpers::UintData qt_enums {
         // enum 'Light_Room'
-        QtMocHelpers::EnumData<enum Light_Room>(15, 15, QMC::EnumFlags{}).add({
-            {   16, Light_Room::LivingRoom },
-            {   17, Light_Room::Kitchen },
-            {   18, Light_Room::MasterBedroom },
-            {   19, Light_Room::KidsBedroom },
-            {   20, Light_Room::Bathroom },
-            {   21, Light_Room::OutdoorPatio },
+        QtMocHelpers::EnumData<enum Light_Room>(20, 20, QMC::EnumFlags{}).add({
+            {   21, Light_Room::LivingRoom },
+            {   22, Light_Room::Kitchen },
+            {   23, Light_Room::MasterBedroom },
+            {   24, Light_Room::KidsBedroom },
+            {   25, Light_Room::Bathroom },
+            {   26, Light_Room::OutdoorPatio },
+        }),
+        // enum 'Mode'
+        QtMocHelpers::EnumData<enum Mode>(19, 19, QMC::EnumFlags{}).add({
+            {   27, Mode::Morning },
+            {   28, Mode::Focus },
+            {   29, Mode::Evening },
+            {   30, Mode::Hosting },
+            {   31, Mode::Bedtime },
+            {   32, Mode::Allon },
+            {   33, Mode::Alloff },
+            {   34, Mode::Movie },
         }),
     };
     QtMocHelpers::UintData qt_constructors {};
@@ -244,7 +276,9 @@ void LightController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         case 0: _t->totalPowerWattsChanged(); break;
         case 1: _t->noActiveLightsChanged(); break;
         case 2: _t->LightsChanged(); break;
-        case 3: _t->mode((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 3: _t->modeSelectedChanged(); break;
+        case 4: _t->mode((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 5: _t->main_controller((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
@@ -254,6 +288,8 @@ void LightController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::noActiveLightsChanged, 1))
             return;
         if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::LightsChanged, 2))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (LightController::*)()>(_a, &LightController::modeSelectedChanged, 3))
             return;
     }
     if (_c == QMetaObject::RegisterPropertyMetaType) {
@@ -269,6 +305,14 @@ void LightController::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         case 0: *reinterpret_cast<int*>(_v) = _t->totalPowerWatts(); break;
         case 1: *reinterpret_cast<int*>(_v) = _t->noActiveLights(); break;
         case 2: *reinterpret_cast<QList<Light*>*>(_v) = _t->lights(); break;
+        case 3: *reinterpret_cast<enum Mode*>(_v) = _t->modeSelected(); break;
+        default: break;
+        }
+    }
+    if (_c == QMetaObject::WriteProperty) {
+        void *_v = _a[0];
+        switch (_id) {
+        case 3: _t->setModeSelected(*reinterpret_cast<enum Mode*>(_v)); break;
         default: break;
         }
     }
@@ -293,20 +337,20 @@ int LightController::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 6)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 6;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 6)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 6;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 3;
+        _id -= 4;
     }
     return _id;
 }
@@ -327,5 +371,11 @@ void LightController::noActiveLightsChanged()
 void LightController::LightsChanged()
 {
     QMetaObject::activate(this, &staticMetaObject, 2, nullptr);
+}
+
+// SIGNAL 3
+void LightController::modeSelectedChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 3, nullptr);
 }
 QT_WARNING_POP

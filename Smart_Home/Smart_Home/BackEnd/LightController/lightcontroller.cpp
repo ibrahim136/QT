@@ -25,9 +25,11 @@ LightController::LightController(QObject *parent)
         {90, 85, 80, 70, 0, 15, 0, 0, 80, 60, 90, 100},
         {0, 10, 0, 0, 0, 15, 0, 10, 15, 0, 20, 30},
         {100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100},
-        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+        {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0},
+        {15, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
     };
 
+    m_mode_selected = Morning;
 
 }
 
@@ -66,6 +68,42 @@ void LightController::mode(int index)
         m_lights[i]->setBrightness(m_light_mode_settings[index][i]);
     }
 }
+
+void LightController::main_controller(int brightness)
+{
+    bool changed=false;
+    for(Light *light : m_lights)
+    {
+        if (light->brightness()>0){
+            light->setBrightness(brightness);
+            changed=true;
+        }
+    }
+    if (!changed){
+        for(Light *light : m_lights)
+        {
+
+            light->setBrightness(brightness);
+            changed=true;
+        }
+    }
+}
+
+void LightController::setModeSelected(Mode mode)
+{
+    if (m_mode_selected == mode)
+        return;
+    m_mode_selected = mode;
+    emit modeSelectedChanged();
+}
+
+LightController::Mode LightController::modeSelected() const
+{
+    return m_mode_selected;
+}
+
+
+
 
 
 Light::Light(int brightness, int maxWatts, QObject *parent): m_brightness(brightness),
