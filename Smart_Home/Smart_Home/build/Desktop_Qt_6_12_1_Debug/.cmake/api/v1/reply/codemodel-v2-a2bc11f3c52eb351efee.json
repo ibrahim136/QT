@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-42ccdcd7f6dc51fa5120.json",
+					"jsonFile" : "directory-.-Debug-5b0153163d9fa2491a74.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -80,7 +80,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-all_aotstats-Debug-a8beb0244ea11db625e2.json",
+					"jsonFile" : "target-all_aotstats-Debug-b227b911ea58590f33a5.json",
 					"name" : "all_aotstats",
 					"projectIndex" : 0
 				},
@@ -115,7 +115,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "appSmart_Home::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-appSmart_Home-Debug-adf91f3b635577396fbb.json",
+					"jsonFile" : "target-appSmart_Home-Debug-2b85707e8091df8cfe4c.json",
 					"name" : "appSmart_Home",
 					"projectIndex" : 0
 				},
@@ -220,7 +220,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "module_appSmart_Home_aotstats_target::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-module_appSmart_Home_aotstats_target-Debug-c4a55423a0f1a2ca6b57.json",
+					"jsonFile" : "target-module_appSmart_Home_aotstats_target-Debug-9c0445b7974693aa6924.json",
 					"name" : "module_appSmart_Home_aotstats_target",
 					"projectIndex" : 0
 				}

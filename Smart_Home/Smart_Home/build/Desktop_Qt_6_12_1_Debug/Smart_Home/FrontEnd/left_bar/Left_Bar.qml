@@ -140,6 +140,9 @@
                 }
             }
 
+            Item {
+                Layout.fillHeight: true
+            }
             Icon_Text {
                 id : settings
                 size: Theme.gap
@@ -154,9 +157,6 @@
                 }
             }
 
-            Item {
-                Layout.fillHeight: true
-            }
 
 
         }

@@ -8,6 +8,8 @@
     <file alias="FrontEnd/theme/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/theme/qmldir</file>
     <file alias="FrontEnd/lighting_page/page_content/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/lighting_page/page_content/qmldir</file>
     <file alias="FrontEnd/lighting_page/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/lighting_page/qmldir</file>
+    <file alias="FrontEnd/climate_page/page_content/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/page_content/qmldir</file>
+    <file alias="FrontEnd/climate_page/qmldir">/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/qmldir</file>
   </qresource>
 </RCC>
 

@@ -84,6 +84,11 @@ CMakeFiles/module_appSmart_Home_aotstats_target: .rcc/qmlcache/module_appSmart_H
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_lighting_page_page_content_Header_Area_Light_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_lighting_page_page_content_Footer_Area_Light_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_lighting_page_page_content_Light_Devices_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_climate_page_page_content_Climate_Devices_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_climate_page_page_content_Climate_Mode_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_climate_page_page_content_Footer_Area_Climate_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_climate_page_page_content_Header_Area_Climate_qml.cpp.aotstats
+.rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/appSmart_Home_FrontEnd_climate_page_Climate_Page_qml.cpp.aotstats
 .rcc/qmlcache/module_appSmart_Home.aotstats: .rcc/qmlcache/module_appSmart_Home.aotstatslist
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appSmart_Home.aotstats"
 	/opt/Qt/6.12.1/gcc_64/libexec/qmlaotstats aggregate /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appSmart_Home.aotstatslist /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appSmart_Home.aotstats

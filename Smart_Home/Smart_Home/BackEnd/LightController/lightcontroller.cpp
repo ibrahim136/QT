@@ -63,10 +63,11 @@ QVector<Light *> LightController::lights() const
 
 void LightController::mode(int index)
 {
-    for (int i=0;i<12;i++)
-    {
+    if (index < 0 || index >= m_light_mode_settings.size())
+        return;
+    setModeSelected(static_cast<Mode>(index));
+    for (int i = 0; i < m_lights.size(); ++i)
         m_lights[i]->setBrightness(m_light_mode_settings[index][i]);
-    }
 }
 
 void LightController::main_controller(int brightness)

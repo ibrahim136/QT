@@ -88,6 +88,11 @@ CMakeFiles/appSmart_Home_qmlimportscan: .qt/qml_imports/appSmart_Home_build.cmak
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Footer_Area_Light.qml
 .qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Climate_Devices.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Climate_Mode.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Footer_Area_Climate.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Header_Area_Climate.qml
+.qt/qml_imports/appSmart_Home_build.cmake: /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/Climate_Page.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appSmart_Home"
 	cd /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appSmart_Home_build.rsp
 

@@ -133,6 +133,46 @@ namespace _qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Light_Devices_q
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
+namespace _qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Climate_Devices_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Climate_Mode_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Footer_Area_Climate_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Header_Area_Climate_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
+namespace _qt_qml_Smart_Home_FrontEnd_climate_page_Climate_Page_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
 
 }
 namespace {
@@ -163,6 +203,11 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Header_Area_Light.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Header_Area_Light_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Footer_Area_Light.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Footer_Area_Light_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_lighting_page_page_content_Light_Devices_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/climate_page/page_content/Climate_Devices.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Climate_Devices_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/climate_page/page_content/Climate_Mode.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Climate_Mode_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/climate_page/page_content/Footer_Area_Climate.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Footer_Area_Climate_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/climate_page/page_content/Header_Area_Climate.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_climate_page_page_content_Header_Area_Climate_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/Smart_Home/FrontEnd/climate_page/Climate_Page.qml"), &QmlCacheGeneratedCode::_qt_qml_Smart_Home_FrontEnd_climate_page_Climate_Page_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

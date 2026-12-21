@@ -59,6 +59,8 @@ ColumnLayout {
 
                 Climate_Card{
                     id:climate_card
+                    upper_title:"Climate"
+                    seperate:true
                 }
             }
         }

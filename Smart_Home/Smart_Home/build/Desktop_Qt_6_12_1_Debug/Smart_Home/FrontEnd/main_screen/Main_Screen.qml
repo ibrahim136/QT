@@ -23,14 +23,16 @@ RowLayout {
         Layout.topMargin: Theme.gap
         Layout.bottomMargin: Theme.gap
         Home_Page{
+
         }
         Lighting_Page{
 
         }
 
-        Rectangle{
-            color:"white"
+        Climate_Page{
+
         }
+
         Rectangle{
             color:"white"
         }

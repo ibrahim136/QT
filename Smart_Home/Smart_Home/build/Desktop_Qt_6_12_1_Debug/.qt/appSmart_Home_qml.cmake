@@ -34,6 +34,16 @@ set(src_and_dest_list
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/lighting_page/page_content/Footer_Area_Light.qml"
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml"
     "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/lighting_page/page_content/Light_Devices.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Climate_Devices.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/page_content/Climate_Devices.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Climate_Mode.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/page_content/Climate_Mode.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Footer_Area_Climate.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/page_content/Footer_Area_Climate.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/page_content/Header_Area_Climate.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/page_content/Header_Area_Climate.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/FrontEnd/climate_page/Climate_Page.qml"
+    "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/Smart_Home/FrontEnd/climate_page/Climate_Page.qml"
 
 )
 set(timestamp_file "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/.qt/appSmart_Home_qml.txt")

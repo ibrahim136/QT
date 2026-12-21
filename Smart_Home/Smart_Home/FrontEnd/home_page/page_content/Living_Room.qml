@@ -6,6 +6,7 @@ Rectangle {
     id: living_room_card
     Layout.fillHeight: true
     Layout.fillWidth: true
+
     //Layout.preferredWidth: 1
     radius: Theme.gap * 0.75
     color: Theme.cardBackground
@@ -223,10 +224,11 @@ Rectangle {
 
                     onToggled: {
                         if (device_card.card_index === 0) {
-                            LightController.main_controller(checked ? 40 : 0)
-                            light_slider.value = checked ? 40 : 0
-                            if (!checked){
-                                LightController.mode_selected= LightController.Alloff
+                            const val = checked ? 40 : 0
+                            light_slider.value = val
+                            LightController.main_controller(val)
+                            if (!checked) {
+                                LightController.mode_selected = LightController.Alloff
                             }
                         } else if (checked && light_slider.value === 0 && device_card.is_slider) {
                             light_slider.value = 20
@@ -292,26 +294,14 @@ Rectangle {
                 value:0
                 enabled:true
                 Material.accent: _switch.checked ? Theme.accentPrimary : Theme.sliderOffColor
-                onMoved:{
+                onMoved: {
                     if (device_card.is_slider) {
-                        if (value === 0) {
-                            _switch.toggle()
-                        } else if (!_switch.checked) {
-                             _switch.toggle()
-                        }
-                    }
-                    switch (device_card.card_index)
-                    {
-                    case 0:
-                        LightController.main_controller(Math.round(value));
-                        break;
-                    default:
-                        break;
+                        _switch.checked = (value > 0)
                     }
 
-
-
-
+                    if (device_card.card_index === 0) {
+                        LightController.main_controller(Math.round(value))
+                    }
                 }
                 Behavior on value{
                     NumberAnimation{duration:400}

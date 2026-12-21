@@ -4,11 +4,13 @@ import QtQuick.Layouts
 import QtQuick.Shapes
 Rectangle {
     id:climate_card
+    property bool seperate
     property real target_temperature: 18
     property real now_temperature: 18
     readonly property real max_temp:28
     readonly property real min_temp:16
     property bool is_celsius: true
+    property string upper_title
     property real prev_mode
     property bool turned_off:false
     property int humidity:45
@@ -52,7 +54,7 @@ Rectangle {
         spacing: Theme.gap*0.8
         Text {
             id:title
-            text: "Climate"
+            text: climate_card.upper_title
             color: Theme.modeText
             font.pixelSize: Theme.gap*1.2
             font.weight:Font.DemiBold
@@ -260,7 +262,7 @@ Rectangle {
             }
         }
 
-        Item{Layout.fillHeight:true}
+        Item{Layout.fillHeight:climate_card.seperate}
         RowLayout {
             Layout.preferredHeight: Theme.gap * 0.05
             spacing:Theme.gap*2

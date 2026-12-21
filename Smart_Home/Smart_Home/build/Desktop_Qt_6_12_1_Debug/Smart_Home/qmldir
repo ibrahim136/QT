@@ -18,5 +18,10 @@ Lighting_Page 254.0 FrontEnd/lighting_page/Lighting_Page.qml
 Header_Area_Light 254.0 FrontEnd/lighting_page/page_content/Header_Area_Light.qml
 Footer_Area_Light 254.0 FrontEnd/lighting_page/page_content/Footer_Area_Light.qml
 Light_Devices 254.0 FrontEnd/lighting_page/page_content/Light_Devices.qml
+Climate_Devices 254.0 FrontEnd/climate_page/page_content/Climate_Devices.qml
+Climate_Mode 254.0 FrontEnd/climate_page/page_content/Climate_Mode.qml
+Footer_Area_Climate 254.0 FrontEnd/climate_page/page_content/Footer_Area_Climate.qml
+Header_Area_Climate 254.0 FrontEnd/climate_page/page_content/Header_Area_Climate.qml
+Climate_Page 254.0 FrontEnd/climate_page/Climate_Page.qml
 depends QtQuick
 
