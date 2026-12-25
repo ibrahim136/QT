@@ -47,6 +47,8 @@ qt_add_qml_module(appSmart_Home
         FrontEnd/lighting_page/page_content/Light_Devices.qml
         FrontEnd/climate_page/page_content/Climate_Devices.qml FrontEnd/climate_page/page_content/Climate_Mode.qml FrontEnd/climate_page/page_content/Footer_Area_Climate.qml FrontEnd/climate_page/page_content/Header_Area_Climate.qml FrontEnd/climate_page/Climate_Page.qml
     SOURCES BackEnd/LightController/lightcontroller.h BackEnd/LightController/lightcontroller.cpp
+    BackEnd/ClimateController/climatecontroller.h BackEnd/ClimateController/climatecontroller.cpp
+
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
@@ -67,6 +69,7 @@ target_link_libraries(appSmart_Home
 target_include_directories(appSmart_Home
     PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}/BackEnd/LightController
+        ${CMAKE_CURRENT_SOURCE_DIR}/BackEnd/ClimateController
 )
 
 install(TARGETS appSmart_Home

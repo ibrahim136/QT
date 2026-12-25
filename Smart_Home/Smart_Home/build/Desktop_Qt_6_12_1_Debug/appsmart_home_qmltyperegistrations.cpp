@@ -7,6 +7,9 @@
 #include <QtQml/qqml.h>
 #include <QtQml/qqmlmoduleregistration.h>
 
+#if __has_include(<climatecontroller.h>)
+#  include <climatecontroller.h>
+#endif
 #if __has_include(<lightcontroller.h>)
 #  include <lightcontroller.h>
 #endif
@@ -25,6 +28,7 @@ Q_QMLTYPE_EXPORT void qml_register_types_Smart_Home()
     qmlRegisterTypesAndRevisions<LightController>("Smart_Home", 254);
     qmlRegisterEnum<LightController::Light_Room>("LightController::Light_Room");
     qmlRegisterEnum<LightController::Mode>("LightController::Mode");
+    qmlRegisterTypesAndRevisions<climatecontroller>("Smart_Home", 254);
     QT_WARNING_POP
     qmlRegisterModule("Smart_Home", 254, 254);
 }

@@ -1,0 +1,12 @@
+module MediaPlayer
+export 254.254
+typeinfo appMediaPlayer.qmltypes
+prefer :/qt/qml/MediaPlayer/
+Main 254.0 Main.qml
+singleton Theme 254.0 qml/Theme.qml
+IconButton 254.0 qml/IconButton.qml
+TransportControls 254.0 qml/TransportControls.qml
+NowPlaying 254.0 qml/NowPlaying.qml
+ProgressRow 254.0 qml/ProgressRow.qml
+depends QtQuick
+

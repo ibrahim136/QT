@@ -434,6 +434,30 @@ appSmart_Home_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home_autogen.dir/build.make CMakeFiles/appSmart_Home_autogen.dir/build
 .PHONY : appSmart_Home_autogen/fast
 
+BackEnd/ClimateController/climatecontroller.o: BackEnd/ClimateController/climatecontroller.cpp.o
+.PHONY : BackEnd/ClimateController/climatecontroller.o
+
+# target to build an object file
+BackEnd/ClimateController/climatecontroller.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.o
+.PHONY : BackEnd/ClimateController/climatecontroller.cpp.o
+
+BackEnd/ClimateController/climatecontroller.i: BackEnd/ClimateController/climatecontroller.cpp.i
+.PHONY : BackEnd/ClimateController/climatecontroller.i
+
+# target to preprocess a source file
+BackEnd/ClimateController/climatecontroller.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.i
+.PHONY : BackEnd/ClimateController/climatecontroller.cpp.i
+
+BackEnd/ClimateController/climatecontroller.s: BackEnd/ClimateController/climatecontroller.cpp.s
+.PHONY : BackEnd/ClimateController/climatecontroller.s
+
+# target to generate assembly for a file
+BackEnd/ClimateController/climatecontroller.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appSmart_Home.dir/build.make CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.s
+.PHONY : BackEnd/ClimateController/climatecontroller.cpp.s
+
 BackEnd/LightController/lightcontroller.o: BackEnd/LightController/lightcontroller.cpp.o
 .PHONY : BackEnd/LightController/lightcontroller.o
 
@@ -1187,6 +1211,9 @@ help:
 	@echo "... generate_qmlls_build_ini_file"
 	@echo "... module_appSmart_Home_aotstats_target"
 	@echo "... appSmart_Home"
+	@echo "... BackEnd/ClimateController/climatecontroller.o"
+	@echo "... BackEnd/ClimateController/climatecontroller.i"
+	@echo "... BackEnd/ClimateController/climatecontroller.s"
 	@echo "... BackEnd/LightController/lightcontroller.o"
 	@echo "... BackEnd/LightController/lightcontroller.i"
 	@echo "... BackEnd/LightController/lightcontroller.s"

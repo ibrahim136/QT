@@ -1,8 +1,8 @@
 CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: \
  /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/mocs_compilation.cpp \
  /usr/include/stdc-predef.h \
- /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/CKSJQ44EWY/moc_lightcontroller.cpp \
- /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/CKSJQ44EWY/../../../../BackEnd/LightController/lightcontroller.h \
+ /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/NASWFOAKOI/moc_climatecontroller.cpp \
+ /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/NASWFOAKOI/../../../../BackEnd/ClimateController/climatecontroller.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/QObject \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qobject.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qobjectdefs.h \
@@ -399,7 +399,9 @@ CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o: \
  /opt/Qt/6.12.1/gcc_64/include/QtQmlIntegration/qqmlintegration.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlerror.h \
  /opt/Qt/6.12.1/gcc_64/include/QtQml/qqmlabstracturlinterceptor.h \
- /opt/Qt/6.12.1/gcc_64/include/QtCore/QList \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmochelpers.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmocconstants.h \
- /opt/Qt/6.12.1/gcc_64/include/QtCore/q20algorithm.h
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/q20algorithm.h \
+ /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/CKSJQ44EWY/moc_lightcontroller.cpp \
+ /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/CKSJQ44EWY/../../../../BackEnd/LightController/lightcontroller.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/QList

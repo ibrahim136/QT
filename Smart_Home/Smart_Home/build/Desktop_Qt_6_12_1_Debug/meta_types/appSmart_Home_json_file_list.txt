@@ -1,1 +1,2 @@
 /home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/include/../CKSJQ44EWY/moc_lightcontroller.cpp.json
+/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/include/../NASWFOAKOI/moc_climatecontroller.cpp.json

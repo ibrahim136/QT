@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "appSmart_Home_autogen/timestamp" "custom" "appSmart_Home_autogen/deps"
+  "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/ClimateController/climatecontroller.cpp" "CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.o" "gcc" "CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.o.d"
   "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/LightController/lightcontroller.cpp" "CMakeFiles/appSmart_Home.dir/BackEnd/LightController/lightcontroller.cpp.o" "gcc" "CMakeFiles/appSmart_Home.dir/BackEnd/LightController/lightcontroller.cpp.o.d"
   "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp" "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o" "gcc" "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o.d"
   "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/appSmart_Home_autogen/mocs_compilation.cpp" "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/mocs_compilation.cpp.o.d"

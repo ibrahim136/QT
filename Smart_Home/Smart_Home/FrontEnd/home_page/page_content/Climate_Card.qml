@@ -5,6 +5,7 @@ import QtQuick.Shapes
 Rectangle {
     id:climate_card
     property bool seperate
+    property bool fan
     property real target_temperature: 18
     property real now_temperature: 18
     readonly property real max_temp:28
@@ -261,7 +262,7 @@ Rectangle {
                 }
             }
         }
-
+        // add fan
         Item{Layout.fillHeight:climate_card.seperate}
         RowLayout {
             Layout.preferredHeight: Theme.gap * 0.05

@@ -257,5 +257,29 @@
         ],
         "inputFile": "lightcontroller.h",
         "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "auto"
+                    }
+                ],
+                "className": "climatecontroller",
+                "lineNumber": 7,
+                "object": true,
+                "qualifiedClassName": "climatecontroller",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "climatecontroller.h",
+        "outputRevision": 69
     }
 ]

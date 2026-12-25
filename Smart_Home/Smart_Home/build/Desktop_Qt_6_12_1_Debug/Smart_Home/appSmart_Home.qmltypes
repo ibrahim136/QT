@@ -128,5 +128,14 @@ Module {
             Parameter { name: "brightness"; type: "int" }
         }
     }
+    Component {
+        file: "climatecontroller.h"
+        lineNumber: 7
+        name: "climatecontroller"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["Smart_Home/climatecontroller 254.0"]
+        exportMetaObjectRevisions: [65024]
+    }
     Component { isTypeOpaque: true; name: "QList<Light*>"; accessSemantics: "value" }
 }

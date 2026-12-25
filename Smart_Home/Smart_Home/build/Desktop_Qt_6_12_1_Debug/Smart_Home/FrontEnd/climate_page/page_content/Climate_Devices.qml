@@ -20,7 +20,7 @@ Rectangle {
             Layout.fillWidth:true
             Layout.preferredWidth:1
             upper_title:"Center AC"
-            seperate:false
+            seperate:true
         }
 
         GridLayout {

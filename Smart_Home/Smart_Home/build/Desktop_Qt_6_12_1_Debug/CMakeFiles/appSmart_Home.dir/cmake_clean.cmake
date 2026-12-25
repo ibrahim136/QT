@@ -48,6 +48,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/appSmart_Home_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/appSmart_Home_autogen.dir/ParseCache.txt"
   "appSmart_Home_autogen"
+  "CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.o"
+  "CMakeFiles/appSmart_Home.dir/BackEnd/ClimateController/climatecontroller.cpp.o.d"
   "CMakeFiles/appSmart_Home.dir/BackEnd/LightController/lightcontroller.cpp.o"
   "CMakeFiles/appSmart_Home.dir/BackEnd/LightController/lightcontroller.cpp.o.d"
   "CMakeFiles/appSmart_Home.dir/appSmart_Home_autogen/EWIEGA46WW/qrc_icons.cpp.o"

@@ -1466,6 +1466,12 @@
 	"HEADERS" : 
 	[
 		[
+			"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/ClimateController/climatecontroller.h",
+			"MU",
+			"NASWFOAKOI/moc_climatecontroller.cpp",
+			null
+		],
+		[
 			"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/LightController/lightcontroller.h",
 			"MU",
 			"CKSJQ44EWY/moc_lightcontroller.cpp",
@@ -1497,6 +1503,7 @@
 	[
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home",
 		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/LightController",
+		"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/ClimateController",
 		"/opt/Qt/6.12.1/gcc_64/include/QtQml",
 		"/opt/Qt/6.12.1/gcc_64/include",
 		"/opt/Qt/6.12.1/gcc_64/include/QtCore",
@@ -1574,6 +1581,11 @@
 	"SETTINGS_FILE" : "/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appSmart_Home_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/ClimateController/climatecontroller.cpp",
+			"MU",
+			null
+		],
 		[
 			"/home/ibrahim-haggag/Documents/Qt/Smart_Home/Smart_Home/BackEnd/LightController/lightcontroller.cpp",
 			"MU",

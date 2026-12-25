@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="/qt/qml/MediaPlayer/">
+    <file alias="icons/audio.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/audio.svg</file>
+    <file alias="icons/folder.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/folder.svg</file>
+    <file alias="icons/mute.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/mute.svg</file>
+    <file alias="icons/next.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/next.svg</file>
+    <file alias="icons/pause.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/pause.svg</file>
+    <file alias="icons/play.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/play.svg</file>
+    <file alias="icons/podcast.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/podcast.svg</file>
+    <file alias="icons/prev.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/prev.svg</file>
+    <file alias="icons/radio.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/radio.svg</file>
+    <file alias="icons/stop.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/stop.svg</file>
+    <file alias="icons/unmute.svg">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/unmute.svg</file>
+  </qresource>
+</RCC>
+
