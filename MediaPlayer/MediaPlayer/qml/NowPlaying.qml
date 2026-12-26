@@ -5,7 +5,9 @@ RowLayout{
     required property AudioPlayer player
     spacing:Theme.dp(15)
     Image{
-        source:Theme.icon("audio")
+        source: nowPlaying.player.audioImage ?
+                    nowPlaying.player.audioImage :
+                    Theme.icon("audio")
         Layout.preferredWidth:Theme.iconSize
         Layout.preferredHeight:Theme.iconSize
         sourceSize.width:Theme.iconSize

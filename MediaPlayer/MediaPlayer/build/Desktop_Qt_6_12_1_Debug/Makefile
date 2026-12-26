@@ -627,6 +627,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.o
 
@@ -747,6 +771,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.o
 
@@ -771,6 +819,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.s
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.s
 
+localplaylist.o: localplaylist.cpp.o
+.PHONY : localplaylist.o
+
+# target to build an object file
+localplaylist.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o
+.PHONY : localplaylist.cpp.o
+
+localplaylist.i: localplaylist.cpp.i
+.PHONY : localplaylist.i
+
+# target to preprocess a source file
+localplaylist.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.i
+.PHONY : localplaylist.cpp.i
+
+localplaylist.s: localplaylist.cpp.s
+.PHONY : localplaylist.s
+
+# target to generate assembly for a file
+localplaylist.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.s
+.PHONY : localplaylist.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -794,6 +866,30 @@ main.s: main.cpp.s
 main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/main.cpp.s
 .PHONY : main.cpp.s
+
+playbacksource.o: playbacksource.cpp.o
+.PHONY : playbacksource.o
+
+# target to build an object file
+playbacksource.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o
+.PHONY : playbacksource.cpp.o
+
+playbacksource.i: playbacksource.cpp.i
+.PHONY : playbacksource.i
+
+# target to preprocess a source file
+playbacksource.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.i
+.PHONY : playbacksource.cpp.i
+
+playbacksource.s: playbacksource.cpp.s
+.PHONY : playbacksource.s
+
+# target to generate assembly for a file
+playbacksource.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.s
+.PHONY : playbacksource.cpp.s
 
 # Help Target
 help:
@@ -852,6 +948,9 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.s"
@@ -867,12 +966,21 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.s"
+	@echo "... localplaylist.o"
+	@echo "... localplaylist.i"
+	@echo "... localplaylist.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... playbacksource.o"
+	@echo "... playbacksource.i"
+	@echo "... playbacksource.s"
 .PHONY : help
 
 

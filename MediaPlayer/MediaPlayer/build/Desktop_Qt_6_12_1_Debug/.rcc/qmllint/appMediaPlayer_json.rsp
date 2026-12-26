@@ -21,5 +21,7 @@
 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/TransportControls.qml
 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/NowPlaying.qml
 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml
+/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
 --json
 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_qmllint.json

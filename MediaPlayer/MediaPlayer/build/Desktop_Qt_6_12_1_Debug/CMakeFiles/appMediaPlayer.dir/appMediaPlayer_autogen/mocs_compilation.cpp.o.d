@@ -411,6 +411,31 @@ CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o: \
  /opt/Qt/6.12.1/gcc_64/include/QtMultimedia/qaudio.h \
  /opt/Qt/6.12.1/gcc_64/include/QtMultimedia/QAudioOutput \
  /opt/Qt/6.12.1/gcc_64/include/QtMultimedia/qaudiooutput.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/QImage \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qimage.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qcolor.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qrgb.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qrgba64.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qpaintdevice.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qwindowdefs.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qrect.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qcheckedint_impl.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qmargins.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qsize.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qpoint.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qpixelformat.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qtransform.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qpolygon.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtGui/qregion.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qline.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qloggingcategory.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmochelpers.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qtmocconstants.h \
- /opt/Qt/6.12.1/gcc_64/include/QtCore/q20algorithm.h
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/q20algorithm.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/moc_localplaylist.cpp \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/../../../../localplaylist.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/moc_playbacksource.cpp \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/EWIEGA46WW/../../../../playbacksource.h

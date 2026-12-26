@@ -1487,6 +1487,18 @@
 			"MU",
 			"EWIEGA46WW/moc_audioplayer.cpp",
 			null
+		],
+		[
+			"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.h",
+			"MU",
+			"EWIEGA46WW/moc_localplaylist.cpp",
+			null
+		],
+		[
+			"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.h",
+			"MU",
+			"EWIEGA46WW/moc_playbacksource.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -1560,11 +1572,13 @@
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appmediaplayer_qmltyperegistrations.cpp"
 	],
@@ -1584,7 +1598,17 @@
 			null
 		],
 		[
+			"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.cpp",
+			"MU",
+			null
+		],
+		[
 			"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/main.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.cpp",
 			"MU",
 			null
 		]
@@ -1598,11 +1622,13 @@
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp",
+		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp",
 		"/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appmediaplayer_qmltyperegistrations.cpp"
 	],

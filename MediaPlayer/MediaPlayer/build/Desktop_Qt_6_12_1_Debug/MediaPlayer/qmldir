@@ -8,5 +8,7 @@ IconButton 254.0 qml/IconButton.qml
 TransportControls 254.0 qml/TransportControls.qml
 NowPlaying 254.0 qml/NowPlaying.qml
 ProgressRow 254.0 qml/ProgressRow.qml
+VolumeControl 254.0 qml/VolumeControl.qml
+ControlBar 254.0 qml/ControlBar.qml
 depends QtQuick
 

@@ -4,7 +4,7 @@ import QtQuick.Layouts
 Image {
     id:iconButton
     signal clicked
-    property real size:Theme.iconSize
+    property real size:Theme.buttonSize
     Layout.preferredWidth:size
     Layout.preferredHeight:size
 

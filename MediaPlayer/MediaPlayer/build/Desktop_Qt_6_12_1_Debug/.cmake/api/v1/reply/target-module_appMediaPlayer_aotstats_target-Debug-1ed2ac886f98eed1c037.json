@@ -90,7 +90,9 @@
 				10,
 				11,
 				12,
-				13
+				13,
+				14,
+				15
 			]
 		}
 	],
@@ -123,6 +125,12 @@
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
@@ -148,6 +156,12 @@
 			"backtrace" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.rule",
 			"sourceGroupIndex" : 1
 		},
 		{

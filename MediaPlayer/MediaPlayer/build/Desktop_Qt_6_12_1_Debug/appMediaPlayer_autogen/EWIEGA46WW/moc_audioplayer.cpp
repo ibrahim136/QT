@@ -49,10 +49,13 @@ template <> constexpr inline auto AudioPlayer::qt_create_metaobjectdata<qt_meta_
         "volumeChanged",
         "metaDataChanged",
         "errorOccured",
+        "sourceChanged",
+        "navigationChanged",
         "playpause",
         "stop",
         "formattime",
         "ms",
+        "localChanged",
         "playing",
         "position",
         "duration",
@@ -62,7 +65,12 @@ template <> constexpr inline auto AudioPlayer::qt_create_metaobjectdata<qt_meta_
         "audioAuthor",
         "audioAlbum",
         "audioType",
-        "errorString"
+        "audioImage",
+        "errorString",
+        "local",
+        "LocalPlaylist*",
+        "canGoNext",
+        "canGoPrev"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -80,36 +88,48 @@ template <> constexpr inline auto AudioPlayer::qt_create_metaobjectdata<qt_meta_
         QtMocHelpers::SignalData<void()>(9, 4, QMC::AccessPublic, QMetaType::Void),
         // Signal 'errorOccured'
         QtMocHelpers::SignalData<void()>(10, 4, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'sourceChanged'
+        QtMocHelpers::SignalData<void()>(11, 4, QMC::AccessPublic, QMetaType::Void),
+        // Signal 'navigationChanged'
+        QtMocHelpers::SignalData<void()>(12, 4, QMC::AccessPublic, QMetaType::Void),
         // Method 'playpause'
-        QtMocHelpers::MethodData<void()>(11, 4, QMC::AccessPublic, QMetaType::Void),
+        QtMocHelpers::MethodData<void()>(13, 4, QMC::AccessPublic, QMetaType::Void),
         // Method 'stop'
-        QtMocHelpers::MethodData<void()>(12, 4, QMC::AccessPublic, QMetaType::Void),
+        QtMocHelpers::MethodData<void()>(14, 4, QMC::AccessPublic, QMetaType::Void),
         // Method 'formattime'
-        QtMocHelpers::MethodData<QString(qint64) const>(13, 4, QMC::AccessPublic, QMetaType::QString, {{
-            { QMetaType::LongLong, 14 },
+        QtMocHelpers::MethodData<QString(qint64) const>(15, 4, QMC::AccessPublic, QMetaType::QString, {{
+            { QMetaType::LongLong, 16 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
         // property 'playing'
-        QtMocHelpers::PropertyData<bool>(15, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Final, 0),
+        QtMocHelpers::PropertyData<bool>(18, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Final, 0),
         // property 'position'
-        QtMocHelpers::PropertyData<qint64>(16, QMetaType::LongLong, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 1),
+        QtMocHelpers::PropertyData<qint64>(19, QMetaType::LongLong, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 1),
         // property 'duration'
-        QtMocHelpers::PropertyData<qint64>(17, QMetaType::LongLong, QMC::DefaultPropertyFlags | QMC::Final, 2),
+        QtMocHelpers::PropertyData<qint64>(20, QMetaType::LongLong, QMC::DefaultPropertyFlags | QMC::Final, 2),
         // property 'muted'
-        QtMocHelpers::PropertyData<bool>(18, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 3),
+        QtMocHelpers::PropertyData<bool>(21, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 3),
         // property 'volume'
-        QtMocHelpers::PropertyData<float>(19, QMetaType::Float, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 4),
+        QtMocHelpers::PropertyData<float>(22, QMetaType::Float, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 4),
         // property 'audioTitle'
-        QtMocHelpers::PropertyData<QString>(20, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
-        // property 'audioAuthor'
-        QtMocHelpers::PropertyData<QString>(21, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
-        // property 'audioAlbum'
-        QtMocHelpers::PropertyData<QString>(22, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
-        // property 'audioType'
         QtMocHelpers::PropertyData<QString>(23, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
+        // property 'audioAuthor'
+        QtMocHelpers::PropertyData<QString>(24, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
+        // property 'audioAlbum'
+        QtMocHelpers::PropertyData<QString>(25, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
+        // property 'audioType'
+        QtMocHelpers::PropertyData<QString>(26, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
+        // property 'audioImage'
+        QtMocHelpers::PropertyData<QString>(27, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 5),
         // property 'errorString'
-        QtMocHelpers::PropertyData<QString>(24, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 6),
+        QtMocHelpers::PropertyData<QString>(28, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Final, 6),
+        // property 'local'
+        QtMocHelpers::PropertyData<LocalPlaylist*>(29, 0x80000000 | 30, QMC::DefaultPropertyFlags | QMC::EnumOrFlag, 0x70000000 | 17),
+        // property 'canGoNext'
+        QtMocHelpers::PropertyData<bool>(31, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Final, 8),
+        // property 'canGoPrev'
+        QtMocHelpers::PropertyData<bool>(32, QMetaType::Bool, QMC::DefaultPropertyFlags | QMC::Final, 8),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -142,9 +162,11 @@ void AudioPlayer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
         case 4: _t->volumeChanged(); break;
         case 5: _t->metaDataChanged(); break;
         case 6: _t->errorOccured(); break;
-        case 7: _t->playpause(); break;
-        case 8: _t->stop(); break;
-        case 9: { QString _r = _t->formattime((*reinterpret_cast<std::add_pointer_t<qint64>>(_a[1])));
+        case 7: _t->sourceChanged(); break;
+        case 8: _t->navigationChanged(); break;
+        case 9: _t->playpause(); break;
+        case 10: _t->stop(); break;
+        case 11: { QString _r = _t->formattime((*reinterpret_cast<std::add_pointer_t<qint64>>(_a[1])));
             if (_a[0]) *reinterpret_cast<QString*>(_a[0]) = std::move(_r); }  break;
         default: ;
         }
@@ -164,6 +186,17 @@ void AudioPlayer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
             return;
         if (QtMocHelpers::indexOfMethod<void (AudioPlayer::*)()>(_a, &AudioPlayer::errorOccured, 6))
             return;
+        if (QtMocHelpers::indexOfMethod<void (AudioPlayer::*)()>(_a, &AudioPlayer::sourceChanged, 7))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (AudioPlayer::*)()>(_a, &AudioPlayer::navigationChanged, 8))
+            return;
+    }
+    if (_c == QMetaObject::RegisterPropertyMetaType) {
+        switch (_id) {
+        default: *reinterpret_cast<int*>(_a[0]) = -1; break;
+        case 11:
+            *reinterpret_cast<int*>(_a[0]) = qRegisterMetaType< LocalPlaylist* >(); break;
+        }
     }
     if (_c == QMetaObject::ReadProperty) {
         void *_v = _a[0];
@@ -177,7 +210,11 @@ void AudioPlayer::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
         case 6: *reinterpret_cast<QString*>(_v) = _t->audioAuthor(); break;
         case 7: *reinterpret_cast<QString*>(_v) = _t->audioAlbum(); break;
         case 8: *reinterpret_cast<QString*>(_v) = _t->audioType(); break;
-        case 9: *reinterpret_cast<QString*>(_v) = _t->errorString(); break;
+        case 9: *reinterpret_cast<QString*>(_v) = _t->audioImage(); break;
+        case 10: *reinterpret_cast<QString*>(_v) = _t->errorString(); break;
+        case 11: *reinterpret_cast<LocalPlaylist**>(_v) = _t->local(); break;
+        case 12: *reinterpret_cast<bool*>(_v) = _t->canGoNext(); break;
+        case 13: *reinterpret_cast<bool*>(_v) = _t->canGoPrev(); break;
         default: break;
         }
     }
@@ -211,20 +248,20 @@ int AudioPlayer::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 10)
+        if (_id < 12)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 10;
+        _id -= 12;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 10)
+        if (_id < 12)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 10;
+        _id -= 12;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty
             || _c == QMetaObject::RegisterPropertyMetaType) {
         qt_static_metacall(this, _c, _id, _a);
-        _id -= 10;
+        _id -= 14;
     }
     return _id;
 }
@@ -269,5 +306,23 @@ void AudioPlayer::metaDataChanged()
 void AudioPlayer::errorOccured()
 {
     QMetaObject::activate(this, &staticMetaObject, 6, nullptr);
+}
+
+// SIGNAL 7
+void AudioPlayer::sourceChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 7, nullptr);
+}
+
+// SIGNAL 8
+void AudioPlayer::navigationChanged()
+{
+    QMetaObject::activate(this, &staticMetaObject, 8, nullptr);
+}
+namespace CheckNotifySignalValidity_ZN11AudioPlayerE {
+template<typename T> using has_nullary_localChanged = decltype(std::declval<T>().localChanged());
+template<typename T> using has_unary_localChanged = decltype(std::declval<T>().localChanged(std::declval<LocalPlaylist*>()));
+static_assert(qxp::is_detected_v<has_nullary_localChanged, AudioPlayer> || qxp::is_detected_v<has_unary_localChanged, AudioPlayer>,
+              "NOTIFY signal localChanged does not exist in class (or is private in its parent)");
 }
 QT_WARNING_POP

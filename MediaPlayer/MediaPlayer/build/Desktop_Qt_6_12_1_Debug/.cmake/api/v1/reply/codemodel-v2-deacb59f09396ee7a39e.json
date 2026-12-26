@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-d6763d72c53eea5a4237.json",
+					"jsonFile" : "directory-.-Debug-4aa2aacdd1d934a097e1.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -80,7 +80,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-all_aotstats-Debug-19da6da06371fde95a29.json",
+					"jsonFile" : "target-all_aotstats-Debug-74c223ac14772b223f60.json",
 					"name" : "all_aotstats",
 					"projectIndex" : 0
 				},
@@ -115,7 +115,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "appMediaPlayer::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-appMediaPlayer-Debug-5c32cc74d87a09094c38.json",
+					"jsonFile" : "target-appMediaPlayer-Debug-b6376d0a91e886ef6b8c.json",
 					"name" : "appMediaPlayer",
 					"projectIndex" : 0
 				},
@@ -220,7 +220,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "module_appMediaPlayer_aotstats_target::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-module_appMediaPlayer_aotstats_target-Debug-b9755addc5bb68547538.json",
+					"jsonFile" : "target-module_appMediaPlayer_aotstats_target-Debug-1ed2ac886f98eed1c037.json",
 					"name" : "module_appMediaPlayer_aotstats_target",
 					"projectIndex" : 0
 				}

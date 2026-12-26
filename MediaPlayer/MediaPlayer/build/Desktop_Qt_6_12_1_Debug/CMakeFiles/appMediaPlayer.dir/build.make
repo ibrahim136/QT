@@ -198,15 +198,47 @@ MediaPlayer/appMediaPlayer.qmltypes: appmediaplayer_qmltyperegistrations.cpp
 .rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.aotstats: .rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.aotstats
 
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: .qt/rcc/qmake_MediaPlayer.qrc
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: .qt/rcc/appMediaPlayer_raw_qml_0.qrc
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: .qt/rcc/appMediaPlayer_raw_res_0.qrc
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: .qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: MediaPlayer/appMediaPlayer.qmltypes
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp: MediaPlayer/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp, .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/MediaPlayer/qml/VolumeControl.qml -I /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qmldir --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_MediaPlayer.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_res_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=MediaPlayer(appMediaPlayer)" -o /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+
+.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.aotstats: .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.aotstats
+
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: .qt/rcc/qmake_MediaPlayer.qrc
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: .qt/rcc/appMediaPlayer_raw_qml_0.qrc
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: .qt/rcc/appMediaPlayer_raw_res_0.qrc
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: .qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: MediaPlayer/appMediaPlayer.qmltypes
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp: MediaPlayer/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp, .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/MediaPlayer/qml/ControlBar.qml -I /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qmldir --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_MediaPlayer.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_res_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=MediaPlayer(appMediaPlayer)" -o /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
+
+.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.aotstats: .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.aotstats
+
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/Main.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/Theme.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/IconButton.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/TransportControls.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/NowPlaying.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml
+.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: .qt/rcc/appMediaPlayer_raw_qml_0.qrc
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Running rcc for resource appMediaPlayer_raw_qml_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Running rcc for resource appMediaPlayer_raw_qml_0"
 	/opt/Qt/6.12.1/gcc_64/libexec/rcc --output /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp --name appMediaPlayer_raw_qml_0 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0.qrc
 
 .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/audio.svg
@@ -222,34 +254,34 @@ MediaPlayer/appMediaPlayer.qmltypes: appmediaplayer_qmltyperegistrations.cpp
 .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/icons/unmute.svg
 .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp: .qt/rcc/appMediaPlayer_raw_res_0.qrc
 .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Running rcc for resource appMediaPlayer_raw_res_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Running rcc for resource appMediaPlayer_raw_res_0"
 	/opt/Qt/6.12.1/gcc_64/libexec/rcc --output /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp --name appMediaPlayer_raw_res_0 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_res_0.qrc
 
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp: MediaPlayer/qml/qmldir
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp: .qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc
 .qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Running rcc for resource appMediaPlayer_raw_qml_0_extra_qmldirs"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Running rcc for resource appMediaPlayer_raw_qml_0_extra_qmldirs"
 	/opt/Qt/6.12.1/gcc_64/libexec/rcc --output /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp --name appMediaPlayer_raw_qml_0_extra_qmldirs /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appMediaPlayer_raw_qml_0_extra_qmldirs.qrc
 
 appMediaPlayer_autogen/timestamp: /opt/Qt/6.12.1/gcc_64/libexec/moc
 appMediaPlayer_autogen/timestamp: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Automatic MOC and UIC for target appMediaPlayer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Automatic MOC and UIC for target appMediaPlayer"
 	/opt/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appMediaPlayer_autogen.dir/AutogenInfo.json Debug
 	/opt/Qt/Tools/CMake/bin/cmake -E touch /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/timestamp
 
 meta_types/appMediaPlayer_json_file_list.txt: /opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser
 meta_types/appMediaPlayer_json_file_list.txt: appMediaPlayer_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Running AUTOMOC file extraction for target appMediaPlayer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Running AUTOMOC file extraction for target appMediaPlayer"
 	/opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser --cmake-autogen-cache-file /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appMediaPlayer_autogen.dir/ParseCache.txt --cmake-autogen-info-file /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appMediaPlayer_autogen.dir/AutogenInfo.json --output-file-path /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/meta_types/appMediaPlayer_json_file_list.txt --timestamp-file-path /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/meta_types/appMediaPlayer_json_file_list.txt.timestamp --cmake-autogen-include-dir-path /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/include
 
 meta_types/qt6appmediaplayer_metatypes.json: meta_types/qt6appmediaplayer_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Generating meta_types/qt6appmediaplayer_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Generating meta_types/qt6appmediaplayer_metatypes.json"
 	/opt/Qt/Tools/CMake/bin/cmake -E true
 
 CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o: appMediaPlayer_autogen/mocs_compilation.cpp
 CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o -MF CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/mocs_compilation.cpp
 
 CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.i: cmake_force
@@ -263,7 +295,7 @@ CMakeFiles/appMediaPlayer.dir/appMediaPlayer_autogen/mocs_compilation.cpp.s: cma
 CMakeFiles/appMediaPlayer.dir/main.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/main.cpp.o: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/main.cpp
 CMakeFiles/appMediaPlayer.dir/main.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appMediaPlayer.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/appMediaPlayer.dir/main.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/main.cpp.o -MF CMakeFiles/appMediaPlayer.dir/main.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/main.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/main.cpp
 
 CMakeFiles/appMediaPlayer.dir/main.cpp.i: cmake_force
@@ -277,7 +309,7 @@ CMakeFiles/appMediaPlayer.dir/main.cpp.s: cmake_force
 CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o: appmediaplayer_qmltyperegistrations.cpp
 CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o -MF CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appmediaplayer_qmltyperegistrations.cpp
 
 CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.i: cmake_force
@@ -291,7 +323,7 @@ CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.s: cmake_f
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o: .qt/rcc/qrc_qmake_MediaPlayer.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.i: cmake_force
@@ -305,7 +337,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_Me
 CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/audioplayer.cpp
 CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o -MF CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/audioplayer.cpp
 
 CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.i: cmake_force
@@ -316,10 +348,38 @@ CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.s"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/audioplayer.cpp -o CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.s
 
+CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
+CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.cpp
+CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o -MF CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.cpp
+
+CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.cpp > CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.i
+
+CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.cpp -o CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.s
+
+CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
+CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.cpp
+CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o -MF CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.cpp
+
+CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.cpp > CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.i
+
+CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.cpp -o CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.s
+
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o: .rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.i: cmake_force
@@ -333,7 +393,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_Main_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.i: cmake_force
@@ -347,7 +407,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.i: cmake_force
@@ -361,7 +421,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.i: cmake_force
@@ -375,7 +435,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.i: cmake_force
@@ -389,7 +449,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.i: cmake_force
@@ -403,7 +463,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.i: cmake_force
@@ -414,10 +474,38 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMed
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.s"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.s
 
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp
+
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp > CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.i
+
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.s
+
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o: .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp
+
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp > CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.i
+
+CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.s
+
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o: .qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.i: cmake_force
@@ -431,7 +519,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMedia
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o: .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.i: cmake_force
@@ -445,7 +533,7 @@ CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMedia
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o: CMakeFiles/appMediaPlayer.dir/flags.make
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o: .qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o: CMakeFiles/appMediaPlayer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o -MF CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o.d -o CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o -c /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp
 
 CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.i: cmake_force
@@ -463,6 +551,8 @@ appMediaPlayer_OBJECTS = \
 "CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o" \
+"CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o" \
+"CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o" \
@@ -470,6 +560,8 @@ appMediaPlayer_OBJECTS = \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o" \
+"CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o" \
+"CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o" \
 "CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o"
@@ -482,6 +574,8 @@ appMediaPlayer: CMakeFiles/appMediaPlayer.dir/main.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/appmediaplayer_qmltyperegistrations.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_MediaPlayer.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o
+appMediaPlayer: CMakeFiles/appMediaPlayer.dir/playbacksource.cpp.o
+appMediaPlayer: CMakeFiles/appMediaPlayer.dir/localplaylist.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_Main_qml.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o
@@ -489,6 +583,8 @@ appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.o
+appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.o
+appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp.o
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appMediaPlayer_raw_qml_0_extra_qmldirs.cpp.o
@@ -503,7 +599,7 @@ appMediaPlayer: /usr/lib/x86_64-linux-gnu/libGLX.so
 appMediaPlayer: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 appMediaPlayer: /opt/Qt/6.12.1/gcc_64/lib/libQt6Core.so.6.12.1
 appMediaPlayer: CMakeFiles/appMediaPlayer.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Linking CXX executable appMediaPlayer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Linking CXX executable appMediaPlayer"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/appMediaPlayer.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -520,6 +616,8 @@ CMakeFiles/appMediaPlayer.dir/depend: .qt/rcc/qrc_appMediaPlayer_raw_res_0.cpp
 CMakeFiles/appMediaPlayer.dir/depend: .qt/rcc/qrc_qmake_MediaPlayer.cpp
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_Main_qml.cpp
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_Main_qml.cpp.aotstats
+CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp
+CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.aotstats
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_IconButton_qml.cpp.aotstats
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_NowPlaying_qml.cpp
@@ -530,6 +628,8 @@ CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_Theme_qml
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.aotstats
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_TransportControls_qml.cpp.aotstats
+CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp
+CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.aotstats
 CMakeFiles/appMediaPlayer.dir/depend: .rcc/qmlcache/appMediaPlayer_qmlcache_loader.cpp
 CMakeFiles/appMediaPlayer.dir/depend: MediaPlayer/appMediaPlayer.qmltypes
 CMakeFiles/appMediaPlayer.dir/depend: appMediaPlayer_autogen/timestamp

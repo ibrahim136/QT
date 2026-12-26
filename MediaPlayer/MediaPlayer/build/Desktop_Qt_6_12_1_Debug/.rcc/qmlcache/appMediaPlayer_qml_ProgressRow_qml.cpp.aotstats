@@ -18,7 +18,7 @@
                             "column": 14,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 10,
+                            "line": 11,
                             "message": ""
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 15,
                             "durationMicroseconds": 3000,
                             "functionName": "color",
-                            "line": 12,
+                            "line": 13,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 11,
+                            "line": 12,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "to",
-                            "line": 18,
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 26,
                             "durationMicroseconds": 1000,
                             "functionName": "onPressedChanged",
-                            "line": 24,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -58,7 +58,15 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "onMoved",
-                            "line": 32,
+                            "line": 35,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "accent",
+                            "line": 17,
                             "message": ""
                         },
                         {
@@ -66,7 +74,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "when",
-                            "line": 20,
+                            "line": 23,
                             "message": ""
                         },
                         {
@@ -74,7 +82,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "value",
-                            "line": 21,
+                            "line": 24,
                             "message": ""
                         },
                         {
@@ -82,7 +90,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "restoreMode",
-                            "line": 22,
+                            "line": 25,
                             "message": ""
                         },
                         {
@@ -90,7 +98,7 @@
                             "column": 14,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 41,
+                            "line": 45,
                             "message": ""
                         },
                         {
@@ -98,7 +106,7 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 43,
+                            "line": 47,
                             "message": ""
                         },
                         {
@@ -106,7 +114,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "pixelSize",
-                            "line": 42,
+                            "line": 46,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         }
                     ],

@@ -8,7 +8,7 @@ import QtQuick.tooling 1.2
 Module {
     Component {
         file: "audioplayer.h"
-        lineNumber: 9
+        lineNumber: 10
         name: "AudioPlayer"
         accessSemantics: "reference"
         prototype: "QObject"
@@ -20,7 +20,7 @@ Module {
             read: "playing"
             notify: "playingChanged"
             index: 0
-            lineNumber: 16
+            lineNumber: 17
             isReadonly: true
             isFinal: true
         }
@@ -31,7 +31,7 @@ Module {
             write: "setPosition"
             notify: "positionChanged"
             index: 1
-            lineNumber: 17
+            lineNumber: 18
             isFinal: true
         }
         Property {
@@ -40,7 +40,7 @@ Module {
             read: "duration"
             notify: "durationChanged"
             index: 2
-            lineNumber: 18
+            lineNumber: 19
             isReadonly: true
             isFinal: true
         }
@@ -51,7 +51,7 @@ Module {
             write: "setMuted"
             notify: "mutedChanged"
             index: 3
-            lineNumber: 22
+            lineNumber: 23
             isFinal: true
         }
         Property {
@@ -61,7 +61,7 @@ Module {
             write: "setVolume"
             notify: "volumeChanged"
             index: 4
-            lineNumber: 23
+            lineNumber: 24
             isFinal: true
         }
         Property {
@@ -70,7 +70,7 @@ Module {
             read: "audioTitle"
             notify: "metaDataChanged"
             index: 5
-            lineNumber: 26
+            lineNumber: 27
             isReadonly: true
             isFinal: true
         }
@@ -80,7 +80,7 @@ Module {
             read: "audioAuthor"
             notify: "metaDataChanged"
             index: 6
-            lineNumber: 27
+            lineNumber: 28
             isReadonly: true
             isFinal: true
         }
@@ -90,7 +90,7 @@ Module {
             read: "audioAlbum"
             notify: "metaDataChanged"
             index: 7
-            lineNumber: 28
+            lineNumber: 29
             isReadonly: true
             isFinal: true
         }
@@ -100,7 +100,17 @@ Module {
             read: "audioType"
             notify: "metaDataChanged"
             index: 8
-            lineNumber: 29
+            lineNumber: 30
+            isReadonly: true
+            isFinal: true
+        }
+        Property {
+            name: "audioImage"
+            type: "QString"
+            read: "audioImage"
+            notify: "metaDataChanged"
+            index: 9
+            lineNumber: 31
             isReadonly: true
             isFinal: true
         }
@@ -109,26 +119,124 @@ Module {
             type: "QString"
             read: "errorString"
             notify: "errorOccured"
-            index: 9
-            lineNumber: 31
+            index: 10
+            lineNumber: 32
             isReadonly: true
             isFinal: true
         }
-        Signal { name: "playingChanged"; lineNumber: 58 }
-        Signal { name: "positionChanged"; lineNumber: 59 }
-        Signal { name: "durationChanged"; lineNumber: 60 }
-        Signal { name: "mutedChanged"; lineNumber: 61 }
-        Signal { name: "volumeChanged"; lineNumber: 62 }
-        Signal { name: "metaDataChanged"; lineNumber: 63 }
-        Signal { name: "errorOccured"; lineNumber: 64 }
-        Method { name: "playpause"; lineNumber: 51 }
-        Method { name: "stop"; lineNumber: 52 }
+        Property {
+            name: "local"
+            type: "LocalPlaylist"
+            isPointer: true
+            read: "local"
+            notify: "localChanged"
+            index: 11
+            lineNumber: 34
+            isReadonly: true
+        }
+        Property {
+            name: "canGoNext"
+            type: "bool"
+            read: "canGoNext"
+            notify: "navigationChanged"
+            index: 12
+            lineNumber: 35
+            isReadonly: true
+            isFinal: true
+        }
+        Property {
+            name: "canGoPrev"
+            type: "bool"
+            read: "canGoPrev"
+            notify: "navigationChanged"
+            index: 13
+            lineNumber: 36
+            isReadonly: true
+            isFinal: true
+        }
+        Signal { name: "playingChanged"; lineNumber: 67 }
+        Signal { name: "positionChanged"; lineNumber: 68 }
+        Signal { name: "durationChanged"; lineNumber: 69 }
+        Signal { name: "mutedChanged"; lineNumber: 70 }
+        Signal { name: "volumeChanged"; lineNumber: 71 }
+        Signal { name: "metaDataChanged"; lineNumber: 72 }
+        Signal { name: "errorOccured"; lineNumber: 73 }
+        Signal { name: "sourceChanged"; lineNumber: 75 }
+        Signal { name: "navigationChanged"; lineNumber: 76 }
+        Method { name: "playpause"; lineNumber: 60 }
+        Method { name: "stop"; lineNumber: 61 }
         Method {
             name: "formattime"
             type: "QString"
             isMethodConstant: true
-            lineNumber: 53
+            lineNumber: 62
             Parameter { name: "ms"; type: "qlonglong" }
         }
+    }
+    Component {
+        file: "localplaylist.h"
+        lineNumber: 7
+        name: "LocalPlaylist"
+        accessSemantics: "reference"
+        prototype: "PlaybackSource"
+        exports: ["MediaPlayer/LocalPlaylist 254.0"]
+        isCreatable: false
+        exportMetaObjectRevisions: [65024]
+        Property {
+            name: "files"
+            type: "QStringList"
+            read: "files"
+            notify: "filesChanged"
+            index: 0
+            lineNumber: 12
+            isReadonly: true
+            isFinal: true
+        }
+        Property {
+            name: "index"
+            type: "int"
+            read: "index"
+            write: "setIndex"
+            notify: "indexChanged"
+            index: 1
+            lineNumber: 13
+            isFinal: true
+        }
+        Signal { name: "filesChanged"; lineNumber: 30 }
+        Signal { name: "indexChanged"; lineNumber: 31 }
+        Method {
+            name: "loadFolder"
+            lineNumber: 20
+            Parameter { name: "folder_url"; type: "QString" }
+        }
+    }
+    Component {
+        file: "playbacksource.h"
+        lineNumber: 10
+        name: "PlaybackSource"
+        accessSemantics: "reference"
+        prototype: "QObject"
+        exports: ["MediaPlayer/PlaybackSource 254.0"]
+        isCreatable: false
+        exportMetaObjectRevisions: [65024]
+        Enum {
+            name: "Start"
+            isScoped: true
+            lineNumber: 18
+            values: ["Now", "Wait", "KeepUserChoice"]
+        }
+        Signal {
+            name: "loadRequested"
+            lineNumber: 40
+            Parameter { type: "QUrl" }
+            Parameter { name: "start"; type: "PlaybackSource::Start" }
+        }
+        Signal { name: "stopRequested"; lineNumber: 41 }
+        Signal {
+            name: "errorOccurred"
+            lineNumber: 42
+            Parameter { name: "message"; type: "QString" }
+        }
+        Signal { name: "navigationChanged"; lineNumber: 43 }
     }
 }

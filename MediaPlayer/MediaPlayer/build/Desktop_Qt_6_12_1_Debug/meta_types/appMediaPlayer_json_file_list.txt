@@ -1,1 +1,3 @@
 /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/include/../EWIEGA46WW/moc_audioplayer.cpp.json
+/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/include/../EWIEGA46WW/moc_localplaylist.cpp.json
+/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/appMediaPlayer_autogen/include/../EWIEGA46WW/moc_playbacksource.cpp.json

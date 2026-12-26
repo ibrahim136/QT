@@ -23,10 +23,11 @@ ApplicationWindow {
     }
 
     // ----------Main Layout ---------
-
     ColumnLayout{
         anchors.fill:parent
         anchors.margins:Theme.dp(10)
+
+        //============APP Title================
         Text{
             text: qsTr("Media Player")
             font.bold:true
@@ -37,22 +38,30 @@ ApplicationWindow {
 
 
         }
+        //============Audio Meta Data================
         NowPlaying{
             player:media_player
             Layout.alignment:Qt.AlignHCenter
 
         }
+        //============Audio Silder================
+        //elapsed time + slider + remaining time
         ProgressRow{
             player:media_player
             Layout.alignment:Qt.AlignHCenter
             Layout.leftMargin:Theme.dp(20)
             Layout.rightMargin:Theme.dp(20)
         }
-        TransportControls{
-            player:media_player
-            Layout.alignment:Qt.AlignHCenter
+        //============PlayBack controls + volume/muting controls================
 
+        ControlBar{
+            player:media_player
+            Layout.fillWidth:true
+            Layout.preferredHeight:Theme.buttonSize
+            Layout.leftMargin:Theme.dp(20)
+            Layout.rightMargin:Theme.dp(20)
         }
+
 
     }
 

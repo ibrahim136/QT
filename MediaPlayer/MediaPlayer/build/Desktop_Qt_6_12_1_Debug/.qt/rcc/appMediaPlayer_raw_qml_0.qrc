@@ -6,6 +6,8 @@
     <file alias="qml/TransportControls.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/TransportControls.qml</file>
     <file alias="qml/NowPlaying.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/NowPlaying.qml</file>
     <file alias="qml/ProgressRow.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml</file>
+    <file alias="qml/VolumeControl.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml</file>
+    <file alias="qml/ControlBar.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml</file>
   </qresource>
 </RCC>
 

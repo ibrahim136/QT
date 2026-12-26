@@ -79,6 +79,8 @@ CMakeFiles/appMediaPlayer_qmlimportscan: .qt/qml_imports/appMediaPlayer_build.cm
 .qt/qml_imports/appMediaPlayer_build.cmake: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/TransportControls.qml
 .qt/qml_imports/appMediaPlayer_build.cmake: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/NowPlaying.qml
 .qt/qml_imports/appMediaPlayer_build.cmake: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml
+.qt/qml_imports/appMediaPlayer_build.cmake: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+.qt/qml_imports/appMediaPlayer_build.cmake: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appMediaPlayer"
 	cd /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appMediaPlayer_build.rsp
 

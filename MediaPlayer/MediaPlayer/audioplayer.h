@@ -5,7 +5,8 @@
 #include <QQmlEngine>
 #include <QMediaPlayer>
 #include <QAudioOutput>
-
+#include <QImage>
+#include <localplaylist.h>
 class AudioPlayer : public QObject
 {
     Q_OBJECT
@@ -27,9 +28,12 @@ class AudioPlayer : public QObject
     Q_PROPERTY(QString audioAuthor READ audioAuthor NOTIFY metaDataChanged FINAL)
     Q_PROPERTY(QString audioAlbum READ audioAlbum NOTIFY metaDataChanged FINAL)
     Q_PROPERTY(QString audioType READ audioType NOTIFY metaDataChanged FINAL)
-
+    Q_PROPERTY(QString audioImage READ audioImage NOTIFY metaDataChanged FINAL)
     Q_PROPERTY(QString errorString READ errorString NOTIFY errorOccured FINAL)
 
+    Q_PROPERTY(LocalPlaylist* local READ local NOTIFY localChanged CONSTANT)
+    Q_PROPERTY(bool canGoNext READ canGoNext NOTIFY navigationChanged FINAL)
+    Q_PROPERTY(bool canGoPrev READ canGoPrev NOTIFY navigationChanged FINAL)
 public:
     explicit AudioPlayer(QObject *parent = nullptr);
     //------getters---------
@@ -42,7 +46,12 @@ public:
     QString audioAuthor() const;
     QString audioAlbum() const;
     QString audioType() const;
+    QString audioImage() const;
     QString errorString() const;
+    LocalPlaylist local() const;
+    bool canGoNext() const;
+    bool canGoPrev() const;
+
     //----------setters-----------
     void setPosition(qint64 position_ms);
     void setMuted(bool muted_state);
@@ -63,11 +72,25 @@ signals:
     void metaDataChanged();
     void errorOccured();
 
+    void sourceChanged();
+    void navigationChanged();
+
 private:
     QMediaPlayer* m_mediaplayer;
     QAudioOutput* m_audioOutput;
-    QString m_audioTitle,m_audioAuthor,m_audioAlbum,m_audioType;
+    QString m_audioTitle,m_audioAuthor,m_audioAlbum,m_audioType,m_imgURL;
+    QImage m_audioImg;
     QString m_errorString;
+
+    LocalPlaylist* m_localPlaylist;
+    PlaybackSource* m_active; //which active audio source now. init---> local
+    bool m_playRequest=false;
+
+    //helper functions
+    void addSource(PlaybackSource* source);
+    void load(PlaybackSource * source, const QUrl & url, PlaybackSource::Start start);
+    void showErr(const QString & message);
+    void clearMediaMetaData();
 };
 
 #endif // AUDIOPLAYER_H

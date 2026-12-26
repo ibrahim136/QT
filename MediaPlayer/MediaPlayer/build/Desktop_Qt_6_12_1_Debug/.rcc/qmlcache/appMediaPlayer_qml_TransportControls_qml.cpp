@@ -24,8 +24,8 @@ QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
     using namespace Qt::StringLiterals;
     using namespace QQmlPrivate::AOTLookupValidation;
     return {
-        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"playpause"_s, u""_s }, MethodSignature{ { }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 7, IsSignal::No } },
-        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"stop"_s, u""_s }, MethodSignature{ { }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 8, IsSignal::No } },
+        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"playpause"_s, u""_s }, MethodSignature{ { }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 9, IsSignal::No } },
+        { Lookup{ Type{ u""_s, u"AudioPlayer"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, u"stop"_s, u""_s }, MethodSignature{ { }, { Type{ u""_s, u"void"_s, u""_s, QTypeRevision(), IsComposite::No, IsIC::No }, }, 10, IsSignal::No } },
     };
 }
 

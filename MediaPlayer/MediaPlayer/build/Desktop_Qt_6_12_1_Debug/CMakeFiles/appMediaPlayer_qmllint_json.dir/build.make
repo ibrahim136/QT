@@ -73,6 +73,8 @@ CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaP
 CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/TransportControls.qml
 CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/NowPlaying.qml
 CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml
+CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
+CMakeFiles/appMediaPlayer_qmllint_json: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
 CMakeFiles/appMediaPlayer_qmllint_json: .rcc/qmllint/appMediaPlayer_json.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appMediaPlayer_json.rsp
 
