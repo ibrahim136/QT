@@ -129,10 +129,10 @@ Module {
             type: "LocalPlaylist"
             isPointer: true
             read: "local"
-            notify: "localChanged"
             index: 11
             lineNumber: 34
             isReadonly: true
+            isPropertyConstant: true
         }
         Property {
             name: "canGoNext"
@@ -154,15 +154,15 @@ Module {
             isReadonly: true
             isFinal: true
         }
-        Signal { name: "playingChanged"; lineNumber: 67 }
-        Signal { name: "positionChanged"; lineNumber: 68 }
-        Signal { name: "durationChanged"; lineNumber: 69 }
-        Signal { name: "mutedChanged"; lineNumber: 70 }
-        Signal { name: "volumeChanged"; lineNumber: 71 }
-        Signal { name: "metaDataChanged"; lineNumber: 72 }
-        Signal { name: "errorOccured"; lineNumber: 73 }
-        Signal { name: "sourceChanged"; lineNumber: 75 }
-        Signal { name: "navigationChanged"; lineNumber: 76 }
+        Signal { name: "playingChanged"; lineNumber: 69 }
+        Signal { name: "positionChanged"; lineNumber: 70 }
+        Signal { name: "durationChanged"; lineNumber: 71 }
+        Signal { name: "mutedChanged"; lineNumber: 72 }
+        Signal { name: "volumeChanged"; lineNumber: 73 }
+        Signal { name: "metaDataChanged"; lineNumber: 74 }
+        Signal { name: "errorOccured"; lineNumber: 75 }
+        Signal { name: "sourceChanged"; lineNumber: 77 }
+        Signal { name: "navigationChanged"; lineNumber: 78 }
         Method { name: "playpause"; lineNumber: 60 }
         Method { name: "stop"; lineNumber: 61 }
         Method {
@@ -172,6 +172,8 @@ Module {
             lineNumber: 62
             Parameter { name: "ms"; type: "qlonglong" }
         }
+        Method { name: "next"; lineNumber: 64 }
+        Method { name: "prev"; lineNumber: 65 }
     }
     Component {
         file: "localplaylist.h"
@@ -196,10 +198,10 @@ Module {
             name: "index"
             type: "int"
             read: "index"
-            write: "setIndex"
             notify: "indexChanged"
             index: 1
             lineNumber: 13
+            isReadonly: true
             isFinal: true
         }
         Signal { name: "filesChanged"; lineNumber: 30 }

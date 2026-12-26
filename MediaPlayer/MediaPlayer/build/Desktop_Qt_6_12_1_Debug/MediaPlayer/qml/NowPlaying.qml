@@ -33,7 +33,6 @@ RowLayout{
         Text{
             Layout.fillWidth:true
             text: qsTr(nowPlaying.player.audioAuthor)
-            font.bold:true
             font.pixelSize:Theme.dp(18)
             wrapMode:Text.WordWrap
             color:Theme.textColor
@@ -43,7 +42,6 @@ RowLayout{
         Text{
             Layout.fillWidth:true
             text: qsTr(nowPlaying.player.audioAlbum)
-            font.bold:true
             font.pixelSize:Theme.dp(18)
             wrapMode:Text.WordWrap
             color:Theme.textColor
@@ -54,7 +52,6 @@ RowLayout{
         Text{
             Layout.fillWidth:true
             text: qsTr(nowPlaying.player.audioType)
-            font.bold:true
             wrapMode:Text.WordWrap
             font.pixelSize:Theme.dp(18)
             color:Theme.textColor

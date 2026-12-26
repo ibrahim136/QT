@@ -21,6 +21,9 @@ AudioPlayer::AudioPlayer(QObject *parent)
     connect(m_mediaplayer,&QMediaPlayer::positionChanged,this,[this](qint64 position){
         m_active->positionChanged(position);
     });
+    connect(m_mediaplayer, &QMediaPlayer::mediaStatusChanged, this, [this](QMediaPlayer::MediaStatus status){
+        m_active->mediaStatusChanged(status);
+    });
     m_localPlaylist = new LocalPlaylist(this);
     m_active = m_localPlaylist;
     addSource(m_localPlaylist);
@@ -71,7 +74,7 @@ AudioPlayer::AudioPlayer(QObject *parent)
     });
 
     // temp to be deleted
-    m_mediaplayer->setSource(QUrl::fromLocalFile("/home/ibrahim-haggag/Downloads/Bahaa Sultan - Ana Mosamem _ بهاء سلطان - أنا مصمم (320kbps).mp3"));
+    //m_mediaplayer->setSource(QUrl::fromLocalFile("/home/ibrahim-haggag/Downloads/Bahaa Sultan - Ana Mosamem _ بهاء سلطان - أنا مصمم (320kbps).mp3"));
 
 }
 
@@ -131,19 +134,19 @@ QString AudioPlayer::errorString() const
     return m_errorString;
 }
 
-LocalPlaylist AudioPlayer::local() const
+LocalPlaylist* AudioPlayer::local() const
 {
-
+    return m_localPlaylist;
 }
 
 bool AudioPlayer::canGoNext() const
 {
-
+    return m_active->canGoNext();
 }
 
 bool AudioPlayer::canGoPrev() const
 {
-
+    return m_active->canGoPrevious();
 }
 
 //----------setters-----------
@@ -177,9 +180,11 @@ void AudioPlayer::playpause()
 
     if (playing())
     {
+        m_playRequest = false;
         m_mediaplayer->pause();
     }
     else{
+        m_playRequest = true;
         m_mediaplayer->play();
     }
     return;
@@ -187,11 +192,9 @@ void AudioPlayer::playpause()
 
 void AudioPlayer::stop()
 {
-    if (m_mediaplayer->playbackState() != QMediaPlayer::StoppedState)
-    {
-        m_mediaplayer->stop();
-    }
-    return;
+    m_active->stopped();
+    m_playRequest = false;
+    m_mediaplayer->stop();
 }
 
 QString AudioPlayer::formattime(qint64 ms) const
@@ -216,22 +219,88 @@ QString AudioPlayer::formattime(qint64 ms) const
     return ret;
 }
 
-void AudioPlayer::addSource(PlaybackSource *source)
+void AudioPlayer::next()
 {
+    m_active->next();
+}
+
+void AudioPlayer::prev()
+{
+    m_active->previous();
 
 }
 
+
+void AudioPlayer::addSource(PlaybackSource *source)
+{
+    // 1. connect loadReq with Src load
+    connect(source,&PlaybackSource::loadRequested,this,
+            [this,source](const QUrl & url,PlaybackSource::Start start){
+                load(source,url,start);
+            });
+    connect(source,&PlaybackSource::stopRequested,this,
+            [this](){m_mediaplayer->stop();});
+
+    connect(source,&PlaybackSource::errorOccurred,this,&AudioPlayer::showErr);
+    connect(source,&PlaybackSource::navigationChanged,this,
+            [this,source](){
+                if (m_active == source)
+                {
+                    emit navigationChanged();
+                }
+            });
+
+}
+
+
+// Source ask to play URL, becomes the active one
+// switch to new audio source, clear any old data of old audio source
+// load new url --> stop old track
+// play now, wait,keep usr choice
 void AudioPlayer::load(PlaybackSource *source, const QUrl &url, PlaybackSource::Start start)
 {
-
+    if(source!=m_active)
+    {
+        PlaybackSource* oldSrc = m_active;
+        oldSrc->deactivate();
+        emit sourceChanged();
+    }
+    clearMediaMetaData();
+    m_mediaplayer->stop();
+    // for radio disconnections handling
+    if (m_mediaplayer->source() != url){
+        m_mediaplayer->setSource(url);
+    }
+    m_mediaplayer->setSource(url);
+    switch(start)
+    {
+    case PlaybackSource::Start::Now:
+        m_playRequest = true;
+        break;
+    case PlaybackSource::Start::Wait:
+        m_playRequest = false;
+        break;
+    default:
+        break;
+    }
+    if (m_playRequest)
+    {
+        m_mediaplayer->play();
+    }
 }
 
 void AudioPlayer::showErr(const QString &message)
 {
-
+    m_errorString = message;
+    emit errorOccured();
 }
 
 void AudioPlayer::clearMediaMetaData()
 {
-
+    m_audioTitle.clear();
+    m_audioAuthor.clear();
+    m_audioAlbum.clear();
+    m_audioType.clear();
+    m_imgURL.clear();
+    emit metaDataChanged();
 }

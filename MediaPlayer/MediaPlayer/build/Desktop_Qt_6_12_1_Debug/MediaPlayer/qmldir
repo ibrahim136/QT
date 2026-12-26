@@ -10,5 +10,6 @@ NowPlaying 254.0 qml/NowPlaying.qml
 ProgressRow 254.0 qml/ProgressRow.qml
 VolumeControl 254.0 qml/VolumeControl.qml
 ControlBar 254.0 qml/ControlBar.qml
+SourceButtons 254.0 qml/SourceButtons.qml
 depends QtQuick
 

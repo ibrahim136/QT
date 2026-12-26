@@ -31,7 +31,7 @@ class AudioPlayer : public QObject
     Q_PROPERTY(QString audioImage READ audioImage NOTIFY metaDataChanged FINAL)
     Q_PROPERTY(QString errorString READ errorString NOTIFY errorOccured FINAL)
 
-    Q_PROPERTY(LocalPlaylist* local READ local NOTIFY localChanged CONSTANT)
+    Q_PROPERTY(LocalPlaylist* local READ local CONSTANT)
     Q_PROPERTY(bool canGoNext READ canGoNext NOTIFY navigationChanged FINAL)
     Q_PROPERTY(bool canGoPrev READ canGoPrev NOTIFY navigationChanged FINAL)
 public:
@@ -48,7 +48,7 @@ public:
     QString audioType() const;
     QString audioImage() const;
     QString errorString() const;
-    LocalPlaylist local() const;
+    LocalPlaylist* local() const;
     bool canGoNext() const;
     bool canGoPrev() const;
 
@@ -61,6 +61,8 @@ public:
     Q_INVOKABLE void stop();
     Q_INVOKABLE QString formattime(qint64 ms) const;
 
+    Q_INVOKABLE void next();
+    Q_INVOKABLE void prev();
 
 
 signals:

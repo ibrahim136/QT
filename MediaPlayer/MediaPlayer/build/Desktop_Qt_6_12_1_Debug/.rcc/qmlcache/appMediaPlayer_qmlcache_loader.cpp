@@ -69,6 +69,14 @@ namespace _qt_qml_MediaPlayer_qml_ControlBar_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
+namespace _qt_qml_MediaPlayer_qml_SourceButtons_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
 
 }
 namespace {
@@ -91,6 +99,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/MediaPlayer/qml/ProgressRow.qml"), &QmlCacheGeneratedCode::_qt_qml_MediaPlayer_qml_ProgressRow_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/MediaPlayer/qml/VolumeControl.qml"), &QmlCacheGeneratedCode::_qt_qml_MediaPlayer_qml_VolumeControl_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/MediaPlayer/qml/ControlBar.qml"), &QmlCacheGeneratedCode::_qt_qml_MediaPlayer_qml_ControlBar_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/MediaPlayer/qml/SourceButtons.qml"), &QmlCacheGeneratedCode::_qt_qml_MediaPlayer_qml_SourceButtons_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

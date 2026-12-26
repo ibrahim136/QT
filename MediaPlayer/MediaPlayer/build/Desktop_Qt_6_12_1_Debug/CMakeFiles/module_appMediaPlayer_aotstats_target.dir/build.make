@@ -76,6 +76,7 @@ CMakeFiles/module_appMediaPlayer_aotstats_target: .rcc/qmlcache/module_appMediaP
 .rcc/qmlcache/module_appMediaPlayer.aotstats: .rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.aotstats
 .rcc/qmlcache/module_appMediaPlayer.aotstats: .rcc/qmlcache/appMediaPlayer_qml_VolumeControl_qml.cpp.aotstats
 .rcc/qmlcache/module_appMediaPlayer.aotstats: .rcc/qmlcache/appMediaPlayer_qml_ControlBar_qml.cpp.aotstats
+.rcc/qmlcache/module_appMediaPlayer.aotstats: .rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.aotstats
 .rcc/qmlcache/module_appMediaPlayer.aotstats: .rcc/qmlcache/module_appMediaPlayer.aotstatslist
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appMediaPlayer.aotstats"
 	/opt/Qt/6.12.1/gcc_64/libexec/qmlaotstats aggregate /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appMediaPlayer.aotstatslist /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appMediaPlayer.aotstats

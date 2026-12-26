@@ -37,6 +37,20 @@
                     "lineNumber": 62,
                     "name": "formattime",
                     "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 64,
+                    "name": "next",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 65,
+                    "name": "prev",
+                    "returnType": "void"
                 }
             ],
             "object": true,
@@ -232,13 +246,12 @@
                     "virtual": false
                 },
                 {
-                    "constant": false,
+                    "constant": true,
                     "designable": true,
                     "final": false,
                     "index": 11,
                     "lineNumber": 34,
                     "name": "local",
-                    "notify": "localChanged",
                     "override": false,
                     "read": "local",
                     "required": false,
@@ -288,63 +301,63 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 67,
+                    "lineNumber": 69,
                     "name": "playingChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 68,
+                    "lineNumber": 70,
                     "name": "positionChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 2,
-                    "lineNumber": 69,
+                    "lineNumber": 71,
                     "name": "durationChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 3,
-                    "lineNumber": 70,
+                    "lineNumber": 72,
                     "name": "mutedChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 4,
-                    "lineNumber": 71,
+                    "lineNumber": 73,
                     "name": "volumeChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 5,
-                    "lineNumber": 72,
+                    "lineNumber": 74,
                     "name": "metaDataChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 6,
-                    "lineNumber": 73,
+                    "lineNumber": 75,
                     "name": "errorOccured",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 7,
-                    "lineNumber": 75,
+                    "lineNumber": 77,
                     "name": "sourceChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 8,
-                    "lineNumber": 76,
+                    "lineNumber": 78,
                     "name": "navigationChanged",
                     "returnType": "void"
                 }

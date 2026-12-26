@@ -68,7 +68,7 @@ template <> constexpr inline auto LocalPlaylist::qt_create_metaobjectdata<qt_met
         // property 'files'
         QtMocHelpers::PropertyData<QStringList>(12, QMetaType::QStringList, QMC::DefaultPropertyFlags | QMC::Final, 0),
         // property 'index'
-        QtMocHelpers::PropertyData<int>(13, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet | QMC::Final, 1),
+        QtMocHelpers::PropertyData<int>(13, QMetaType::Int, QMC::DefaultPropertyFlags | QMC::Final, 1),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -113,13 +113,6 @@ void LocalPlaylist::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _i
         switch (_id) {
         case 0: *reinterpret_cast<QStringList*>(_v) = _t->files(); break;
         case 1: *reinterpret_cast<int*>(_v) = _t->index(); break;
-        default: break;
-        }
-    }
-    if (_c == QMetaObject::WriteProperty) {
-        void *_v = _a[0];
-        switch (_id) {
-        case 1: _t->setIndex(*reinterpret_cast<int*>(_v)); break;
         default: break;
         }
     }

@@ -18,8 +18,16 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 11,
+                            "line": 10,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 11,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -34,7 +42,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "source",
-                            "line": 17,
+                            "line": 19,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -42,7 +50,47 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 18,
+                            "line": 20,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 25,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "source",
+                            "line": 31,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 32,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 33,
                             "message": ""
                         }
                     ],

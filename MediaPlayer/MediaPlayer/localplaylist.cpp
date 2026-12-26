@@ -4,12 +4,12 @@ LocalPlaylist::LocalPlaylist(QObject *parent)
     : PlaybackSource{parent}
 {}
 
-QStringList LocalPlaylist::getFiles() const
+QStringList LocalPlaylist::files() const
 {
     return m_files;
 }
 
-int LocalPlaylist::getIndex() const
+int LocalPlaylist::index() const
 {
     return m_index;
 }
@@ -19,15 +19,15 @@ void LocalPlaylist::loadFolder(const QString &folder_url)
     const QString localFolderPath= QUrl(folder_url).toLocalFile();
     qCDebug(mediaPlayer) << "loadFoler: " << folder_url << "--> " << localFolderPath;
     QDir dir(localFolderPath);
-    if (dir.exists())
+    if (!dir.exists())
     {
         const QString errMessage = QString("Folder does not exits : %1").arg(localFolderPath);
         qCWarning(mediaPlayer) << errMessage;
         emit errorOccurred(errMessage);
         return;
     }
-    const QStringList filters={"*.mp3","*.wav","*.m4a","*.acc",
-                                 "*.ogg","*opus","*.flac","*.amr"};
+    const QStringList filters={"*.mp3","*.wav","*.m4a","*.aac",
+                                 "*.ogg","*.opus","*.flac","*.amr"};
     const QFileInfoList filteredAudioFiles = dir.entryInfoList(filters,QDir::Files);
     if(filteredAudioFiles.isEmpty())
     {
@@ -76,12 +76,12 @@ void LocalPlaylist::previous()
 
 bool LocalPlaylist::canGoNext() const
 {
-    return m_files.isEmpty();
+    return m_files.size() > 1;
 }
 
 bool LocalPlaylist::canGoPrevious() const
 {
-    return m_files.isEmpty();
+    return m_files.size() > 1;
 }
 
 void LocalPlaylist::mediaStatusChanged(QMediaPlayer::MediaStatus status)

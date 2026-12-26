@@ -427,6 +427,8 @@ CMakeFiles/appMediaPlayer.dir/audioplayer.cpp.o: \
  /opt/Qt/6.12.1/gcc_64/include/QtGui/qpolygon.h \
  /opt/Qt/6.12.1/gcc_64/include/QtGui/qregion.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qline.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/localplaylist.h \
+ /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/playbacksource.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/QLoggingCategory \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qloggingcategory.h \
  /opt/Qt/6.12.1/gcc_64/include/QtMultimedia/QMediaMetaData \

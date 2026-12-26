@@ -135,6 +135,14 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "onOpenFolder",
+                            "line": 63,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "preferredHeight",
@@ -156,6 +164,14 @@
                             "functionName": "rightMargin",
                             "line": 62,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "onAccepted",
+                            "line": 72,
+                            "message": ""
                         }
                     ],
                     "filePath": "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/Main.qml"

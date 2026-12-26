@@ -77,6 +77,7 @@ CMakeFiles/appMediaPlayer_copy_qml: .qt/appMediaPlayer_qml.txt
 .qt/appMediaPlayer_qml.txt: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml
 .qt/appMediaPlayer_qml.txt: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml
 .qt/appMediaPlayer_qml.txt: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml
+.qt/appMediaPlayer_qml.txt: /home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/SourceButtons.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appMediaPlayer qml sources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/appMediaPlayer_qml.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

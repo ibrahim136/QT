@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls.Basic
-
+import QtQuick.Dialogs
 ApplicationWindow {
     id: window
     width: 800
@@ -60,9 +60,20 @@ ApplicationWindow {
             Layout.preferredHeight:Theme.buttonSize
             Layout.leftMargin:Theme.dp(20)
             Layout.rightMargin:Theme.dp(20)
+            onOpenFolder:{
+                folderDialog.open();
+            }
         }
 
 
+    }
+    FolderDialog{
+        id:folderDialog
+        onAccepted:{
+
+
+            media_player.local.loadFolder(selectedFolder);
+        }
     }
 
 

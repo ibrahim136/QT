@@ -33,6 +33,7 @@ qt_add_qml_module(appMediaPlayer
         qml/ProgressRow.qml
         qml/VolumeControl.qml
         qml/ControlBar.qml
+        qml/SourceButtons.qml
     RESOURCES
         ${ICON_FILES}
     SOURCES audioplayer.h audioplayer.cpp

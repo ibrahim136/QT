@@ -723,6 +723,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.c
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appMediaPlayer.dir/build.make CMakeFiles/appMediaPlayer.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.o
 
@@ -960,6 +984,9 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_ProgressRow_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_SourceButtons_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appMediaPlayer_qml_Theme_qml.s"

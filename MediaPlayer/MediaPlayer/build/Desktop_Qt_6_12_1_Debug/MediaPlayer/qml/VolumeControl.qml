@@ -16,6 +16,7 @@ RowLayout {
     }
     Slider{
         Layout.fillWidth:true
+        Material.accent:Theme.accentColor
         from:0
         to:1
         value: volumeControl.player.volume

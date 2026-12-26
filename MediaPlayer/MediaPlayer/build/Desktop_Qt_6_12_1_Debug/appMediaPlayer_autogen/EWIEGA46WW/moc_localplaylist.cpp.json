@@ -66,8 +66,7 @@
                     "stored": true,
                     "type": "int",
                     "user": false,
-                    "virtual": false,
-                    "write": "setIndex"
+                    "virtual": false
                 }
             ],
             "qualifiedClassName": "LocalPlaylist",

@@ -10,12 +10,12 @@ class LocalPlaylist : public PlaybackSource
     QML_ELEMENT
     QML_UNCREATABLE("Use player.local")
     Q_PROPERTY(QStringList files READ files NOTIFY filesChanged FINAL)
-    Q_PROPERTY(int index READ index WRITE setIndex NOTIFY indexChanged FINAL)
+    Q_PROPERTY(int index READ index NOTIFY indexChanged FINAL)
 public:
     explicit LocalPlaylist(QObject *parent = nullptr);
     //=====getters=====
-    QStringList getFiles() const;
-    int getIndex() const;
+    QStringList files() const;
+    int index() const;
     // come from QML Folder Dialog : "file:///home/ibrahim-haggag....
     Q_INVOKABLE void loadFolder(const QString &folder_url);
 

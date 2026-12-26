@@ -18,6 +18,8 @@ set(src_and_dest_list
     "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qml/VolumeControl.qml"
     "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml"
     "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qml/ControlBar.qml"
+    "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/SourceButtons.qml"
+    "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/MediaPlayer/qml/SourceButtons.qml"
 
 )
 set(timestamp_file "/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/build/Desktop_Qt_6_12_1_Debug/.qt/appMediaPlayer_qml.txt")

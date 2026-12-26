@@ -8,6 +8,7 @@
     <file alias="qml/ProgressRow.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ProgressRow.qml</file>
     <file alias="qml/VolumeControl.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/VolumeControl.qml</file>
     <file alias="qml/ControlBar.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/ControlBar.qml</file>
+    <file alias="qml/SourceButtons.qml">/home/ibrahim-haggag/Documents/Qt/MediaPlayer/MediaPlayer/qml/SourceButtons.qml</file>
   </qresource>
 </RCC>
 
