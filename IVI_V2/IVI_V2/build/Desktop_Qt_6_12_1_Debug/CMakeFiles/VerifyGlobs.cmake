@@ -33,6 +33,8 @@ set(OLD_GLOB
   "icons/pause_on.svg"
   "icons/phone_off.svg"
   "icons/phone_on.svg"
+  "icons/play_off.svg"
+  "icons/play_on.svg"
   "icons/plus_off.svg"
   "icons/plus_on.svg"
   "icons/previous_off.svg"
@@ -60,8 +62,8 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false RELATIVE "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2" "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/*.png")
 set(OLD_GLOB
   "images/hvac_seat_airflow.png"
-  "images/map_view.png"
-  "images/radio_equalizer.png"
+  "images/map_arrow.png"
+  "images/map_background.png"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

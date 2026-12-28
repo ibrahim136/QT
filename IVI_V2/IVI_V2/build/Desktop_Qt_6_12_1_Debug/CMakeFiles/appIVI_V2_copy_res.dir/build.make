@@ -97,6 +97,8 @@ CMakeFiles/appIVI_V2_copy_res: .qt/appIVI_V2_res.txt
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/pause_on.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/phone_off.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/phone_on.svg
+.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_off.svg
+.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_on.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_off.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_on.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/previous_off.svg
@@ -115,8 +117,8 @@ CMakeFiles/appIVI_V2_copy_res: .qt/appIVI_V2_res.txt
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_2.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_3.svg
 .qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/hvac_seat_airflow.png
-.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_view.png
-.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/radio_equalizer.png
+.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_arrow.png
+.qt/appIVI_V2_res.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_background.png
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appIVI_V2 qml resources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/appIVI_V2_res.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

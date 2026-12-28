@@ -857,13 +857,13 @@
 				16,
 				18,
 				19,
-				68,
-				82,
-				83,
+				70,
 				84,
 				85,
 				86,
-				87
+				87,
+				88,
+				89
 			]
 		},
 		{
@@ -929,15 +929,15 @@
 				64,
 				65,
 				66,
-				67
+				67,
+				68,
+				69
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				69,
-				70,
 				71,
 				72,
 				73,
@@ -948,7 +948,9 @@
 				78,
 				79,
 				80,
-				81
+				81,
+				82,
+				83
 			]
 		}
 	],
@@ -1222,6 +1224,16 @@
 		},
 		{
 			"backtrace" : 91,
+			"path" : "icons/play_off.svg",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 91,
+			"path" : "icons/play_on.svg",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 91,
 			"path" : "icons/plus_off.svg",
 			"sourceGroupIndex" : 2
 		},
@@ -1312,12 +1324,12 @@
 		},
 		{
 			"backtrace" : 91,
-			"path" : "images/map_view.png",
+			"path" : "images/map_arrow.png",
 			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 91,
-			"path" : "images/radio_equalizer.png",
+			"path" : "images/map_background.png",
 			"sourceGroupIndex" : 2
 		},
 		{

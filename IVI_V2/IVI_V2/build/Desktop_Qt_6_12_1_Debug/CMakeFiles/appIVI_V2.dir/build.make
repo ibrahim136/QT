@@ -199,6 +199,8 @@ IVI_V2/appIVI_V2.qmltypes: appivi_v2_qmltyperegistrations.cpp
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/pause_on.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/phone_off.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/phone_on.svg
+.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_off.svg
+.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_on.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_off.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_on.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/previous_off.svg
@@ -217,8 +219,8 @@ IVI_V2/appIVI_V2.qmltypes: appivi_v2_qmltyperegistrations.cpp
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_2.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_3.svg
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/hvac_seat_airflow.png
-.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_view.png
-.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/radio_equalizer.png
+.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_arrow.png
+.qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_background.png
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: .qt/rcc/appIVI_V2_raw_res_0.qrc
 .qt/rcc/qrc_appIVI_V2_raw_res_0.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Running rcc for resource appIVI_V2_raw_res_0"

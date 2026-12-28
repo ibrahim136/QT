@@ -20,6 +20,10 @@ QtObject {
     readonly property color cardHeaderBackgroundColor:"#FFFFFF"
 
 
+    readonly property color cardTopRecEqLevelColor:"#6EC1FF"
+    readonly property color cardRecEqLevelColor:"#1E88E5"
+
+
 
 
 

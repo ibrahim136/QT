@@ -58,6 +58,10 @@ set(src_and_dest_list
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/phone_off.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/phone_on.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/phone_on.svg"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_off.svg"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/play_off.svg"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/play_on.svg"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/play_on.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_off.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/plus_off.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/plus_on.svg"
@@ -94,10 +98,10 @@ set(src_and_dest_list
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/icons/wifi_strength_3.svg"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/hvac_seat_airflow.png"
     "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/images/hvac_seat_airflow.png"
-    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_view.png"
-    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/images/map_view.png"
-    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/radio_equalizer.png"
-    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/images/radio_equalizer.png"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_arrow.png"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/images/map_arrow.png"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_background.png"
+    "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/images/map_background.png"
 
 )
 set(timestamp_file "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/appIVI_V2_res.txt")

@@ -103,7 +103,7 @@ Rectangle{
                 gesturePolicy:TapHandler.ReleaseWithinBounds
                 onTapped:{
                     root.muted=!root.muted
-                    root.itemClicked("Volume "+(root.muted?"Unmuted":"Muted"))
+                    root.itemClicked("Volume "+(root.muted?"Muted":"Unmuted"))
                 }
             }
         }
@@ -147,6 +147,9 @@ Rectangle{
         TapHandler{
             id:profileTap
             gesturePolicy:TapHandler.ReleaseWithinBounds
+            onTapped:{
+                root.itemClicked("Driver Profile Clicked")
+            }
         }
     }
 
