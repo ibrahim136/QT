@@ -68,6 +68,10 @@ include CMakeFiles/appIVI_qmllint.dir/progress.make
 
 CMakeFiles/appIVI_qmllint: /opt/Qt/6.12.1/gcc_64/bin/qmllint
 CMakeFiles/appIVI_qmllint: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
+CMakeFiles/appIVI_qmllint: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+CMakeFiles/appIVI_qmllint: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+CMakeFiles/appIVI_qmllint: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+CMakeFiles/appIVI_qmllint: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
 CMakeFiles/appIVI_qmllint: .rcc/qmllint/appIVI.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/IVI/IVI && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appIVI.rsp
 

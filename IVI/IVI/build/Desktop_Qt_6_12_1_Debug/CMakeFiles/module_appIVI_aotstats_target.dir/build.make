@@ -69,6 +69,10 @@ include CMakeFiles/module_appIVI_aotstats_target.dir/progress.make
 CMakeFiles/module_appIVI_aotstats_target: .rcc/qmlcache/module_appIVI.aotstats
 
 .rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/appIVI_Main_qml.cpp.aotstats
+.rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.aotstats
+.rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.aotstats
+.rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.aotstats
+.rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.aotstats
 .rcc/qmlcache/module_appIVI.aotstats: .rcc/qmlcache/module_appIVI.aotstatslist
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appIVI.aotstats"
 	/opt/Qt/6.12.1/gcc_64/libexec/qmlaotstats aggregate /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appIVI.aotstatslist /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/module_appIVI.aotstats

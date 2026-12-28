@@ -71,7 +71,12 @@ CMakeFiles/appIVI_qmlimportscan: .qt/qml_imports/appIVI_build.cmake
 .qt/qml_imports/appIVI_build.cmake: /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner
 .qt/qml_imports/appIVI_build.cmake: .qt/rcc/qmake_IVI.qrc
 .qt/qml_imports/appIVI_build.cmake: .qt/rcc/appIVI_raw_qml_0.qrc
+.qt/qml_imports/appIVI_build.cmake: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
 .qt/qml_imports/appIVI_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
+.qt/qml_imports/appIVI_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+.qt/qml_imports/appIVI_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+.qt/qml_imports/appIVI_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+.qt/qml_imports/appIVI_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appIVI"
 	cd /home/ibrahim-haggag/Documents/Qt/IVI/IVI && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appIVI_build.rsp
 

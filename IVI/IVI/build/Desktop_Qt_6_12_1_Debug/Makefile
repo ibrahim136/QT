@@ -530,6 +530,30 @@ build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.o: build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.i: build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.s: build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.o: build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.o
 
@@ -554,6 +578,78 @@ build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.o
 
@@ -577,6 +673,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.s: build/Desktop_Qt_
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.s
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI.dir/build.make CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s
 
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.o
@@ -671,12 +791,27 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.s"

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/IVI_V2">
+    <file alias="qmldir">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/IVI_V2/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -70,6 +70,10 @@ CMakeFiles/appIVI_copy_qml: .qt/appIVI_qml.txt
 
 .qt/appIVI_qml.txt: /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 .qt/appIVI_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
+.qt/appIVI_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+.qt/appIVI_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+.qt/appIVI_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+.qt/appIVI_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appIVI qml sources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/appIVI_qml.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

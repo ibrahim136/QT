@@ -102,6 +102,7 @@ IVI/appIVI.qmltypes: appivi_qmltyperegistrations.cpp
 .rcc/qmlcache/appIVI_qmlcache_loader.cpp: .rcc/qmlcache/appIVI_qml_loader_file_list.rsp
 .rcc/qmlcache/appIVI_qmlcache_loader.cpp: .qt/rcc/qmake_IVI.qrc
 .rcc/qmlcache/appIVI_qmlcache_loader.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_qmlcache_loader.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/appIVI_qmlcache_loader.cpp"
 	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --resource-name qmlcache_appIVI -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp @/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qml_loader_file_list.rsp
 
@@ -109,24 +110,92 @@ IVI/appIVI.qmltypes: appivi_qmltyperegistrations.cpp
 .rcc/qmlcache/appIVI_Main_qml.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
 .rcc/qmlcache/appIVI_Main_qml.cpp: .qt/rcc/qmake_IVI.qrc
 .rcc/qmlcache/appIVI_Main_qml.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_Main_qml.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
 .rcc/qmlcache/appIVI_Main_qml.cpp: IVI/appIVI.qmltypes
 .rcc/qmlcache/appIVI_Main_qml.cpp: IVI/qmldir
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Generating .rcc/qmlcache/appIVI_Main_qml.cpp, .rcc/qmlcache/appIVI_Main_qml.cpp.aotstats"
 	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
-	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Main.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Main.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
 
 .rcc/qmlcache/appIVI_Main_qml.cpp.aotstats: .rcc/qmlcache/appIVI_Main_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appIVI_Main_qml.cpp.aotstats
 
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: .qt/rcc/qmake_IVI.qrc
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: IVI/appIVI.qmltypes
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp: IVI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp, .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Bars/Upper_Bar.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+
+.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.aotstats: .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.aotstats
+
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: .qt/rcc/qmake_IVI.qrc
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: IVI/appIVI.qmltypes
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp: IVI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp, .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Theme/Theme.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+
+.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.aotstats: .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.aotstats
+
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: .qt/rcc/qmake_IVI.qrc
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: IVI/appIVI.qmltypes
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp: IVI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp, .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Bars/Lower_Bar.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+
+.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.aotstats: .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.aotstats
+
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: /opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: .qt/rcc/qmake_IVI.qrc
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: IVI/appIVI.qmltypes
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp: IVI/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp, .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.aotstats"
+	/opt/Qt/Tools/CMake/bin/cmake -E make_directory /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache
+	/opt/Qt/6.12.1/gcc_64/libexec/qmlcachegen --bare --resource-path /qt/qml/IVI/Bars/Middle_Bar.qml -I /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug -I /opt/Qt/6.12.1/gcc_64/qml -i /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/IVI/qmldir --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc --resource /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc --dump-aot-stats "--module-id=IVI(appIVI)" -o /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
+
+.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.aotstats: .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.aotstats
+
 .qt/rcc/qrc_appIVI_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml
+.qt/rcc/qrc_appIVI_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml
+.qt/rcc/qrc_appIVI_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml
+.qt/rcc/qrc_appIVI_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml
+.qt/rcc/qrc_appIVI_raw_qml_0.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml
 .qt/rcc/qrc_appIVI_raw_qml_0.cpp: .qt/rcc/appIVI_raw_qml_0.qrc
 .qt/rcc/qrc_appIVI_raw_qml_0.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Running rcc for resource appIVI_raw_qml_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Running rcc for resource appIVI_raw_qml_0"
 	/opt/Qt/6.12.1/gcc_64/libexec/rcc --output /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp --name appIVI_raw_qml_0 /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc
+
+.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp: IVI/Bars/qmldir
+.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp: IVI/Theme/qmldir
+.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp: .qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
+.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Running rcc for resource appIVI_raw_qml_0_extra_qmldirs"
+	/opt/Qt/6.12.1/gcc_64/libexec/rcc --output /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp --name appIVI_raw_qml_0_extra_qmldirs /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
 
 appIVI_autogen/timestamp: /opt/Qt/6.12.1/gcc_64/libexec/moc
 appIVI_autogen/timestamp: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Automatic MOC and UIC for target appIVI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Automatic MOC and UIC for target appIVI"
 	/opt/Qt/Tools/CMake/bin/cmake -E cmake_autogen /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appIVI_autogen.dir/AutogenInfo.json Debug
 	/opt/Qt/Tools/CMake/bin/cmake -E touch /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/appIVI_autogen/timestamp
 
@@ -154,22 +223,22 @@ appIVI_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/I
 appIVI_autogen/EWIEGA46WW/qrc_resources.cpp: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/bluetooth.png
 appIVI_autogen/EWIEGA46WW/qrc_resources.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
 appIVI_autogen/EWIEGA46WW/qrc_resources.cpp: /opt/Qt/6.12.1/gcc_64/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Automatic RCC for resources.qrc"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Automatic RCC for resources.qrc"
 	/opt/Qt/Tools/CMake/bin/cmake -E cmake_autorcc /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appIVI_autogen.dir/AutoRcc_resources_EWIEGA46WW_Info.json Debug
 
 meta_types/appIVI_json_file_list.txt: /opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser
 meta_types/appIVI_json_file_list.txt: appIVI_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Running AUTOMOC file extraction for target appIVI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Running AUTOMOC file extraction for target appIVI"
 	/opt/Qt/6.12.1/gcc_64/libexec/cmake_automoc_parser --cmake-autogen-cache-file /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appIVI_autogen.dir/ParseCache.txt --cmake-autogen-info-file /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles/appIVI_autogen.dir/AutogenInfo.json --output-file-path /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/meta_types/appIVI_json_file_list.txt --timestamp-file-path /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/meta_types/appIVI_json_file_list.txt.timestamp --cmake-autogen-include-dir-path /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/appIVI_autogen/include
 
 meta_types/qt6appivi_metatypes.json: meta_types/qt6appivi_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating meta_types/qt6appivi_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Generating meta_types/qt6appivi_metatypes.json"
 	/opt/Qt/Tools/CMake/bin/cmake -E true
 
 CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o: appIVI_autogen/mocs_compilation.cpp
 CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o -MF CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/appIVI_autogen/mocs_compilation.cpp
 
 CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.i: cmake_force
@@ -183,7 +252,7 @@ CMakeFiles/appIVI.dir/appIVI_autogen/mocs_compilation.cpp.s: cmake_force
 CMakeFiles/appIVI.dir/main.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/main.cpp.o: /home/ibrahim-haggag/Documents/Qt/IVI/IVI/main.cpp
 CMakeFiles/appIVI.dir/main.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/appIVI.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appIVI.dir/main.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/main.cpp.o -MF CMakeFiles/appIVI.dir/main.cpp.o.d -o CMakeFiles/appIVI.dir/main.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/main.cpp
 
 CMakeFiles/appIVI.dir/main.cpp.i: cmake_force
@@ -197,7 +266,7 @@ CMakeFiles/appIVI.dir/main.cpp.s: cmake_force
 CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o: appivi_qmltyperegistrations.cpp
 CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o -MF CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o.d -o CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/appivi_qmltyperegistrations.cpp
 
 CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.i: cmake_force
@@ -211,7 +280,7 @@ CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.s: cmake_force
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o: .qt/rcc/qrc_qmake_IVI.cpp
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp
 
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.i: cmake_force
@@ -225,7 +294,7 @@ CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.s:
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o: .rcc/qmlcache/appIVI_qmlcache_loader.cpp
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp
 
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.i: cmake_force
@@ -239,7 +308,7 @@ CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcach
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o: .rcc/qmlcache/appIVI_Main_qml.cpp
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp
 
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.i: cmake_force
@@ -250,10 +319,66 @@ CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.s"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.s
 
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/flags.make
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o: .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp > CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.i
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.s
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o: CMakeFiles/appIVI.dir/flags.make
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o: .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp > CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.i
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.s
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/flags.make
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o: .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp > CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.i
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.s
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/flags.make
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o: .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp > CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.i
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.s
+
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o: .qt/rcc/qrc_appIVI_raw_qml_0.cpp
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp
 
 CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.i: cmake_force
@@ -264,10 +389,24 @@ CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.s"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.s
 
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o: CMakeFiles/appIVI.dir/flags.make
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o: .qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o -MF CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o.d -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp > CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.i
+
+CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s"
+	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp -o CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.s
+
 CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o: CMakeFiles/appIVI.dir/flags.make
 CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o: appIVI_autogen/EWIEGA46WW/qrc_resources.cpp
 CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o: CMakeFiles/appIVI.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o"
 	/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o -MF CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o.d -o CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o -c /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp
 
 CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.i: cmake_force
@@ -286,7 +425,12 @@ appIVI_OBJECTS = \
 "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o" \
 "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o" \
 "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o" \
+"CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o" \
+"CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o" \
+"CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o" \
+"CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o" \
 "CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o" \
+"CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o" \
 "CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o"
 
 # External object files for target appIVI
@@ -298,7 +442,12 @@ appIVI: CMakeFiles/appIVI.dir/appivi_qmltyperegistrations.cpp.o
 appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_qmake_IVI.cpp.o
 appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_qmlcache_loader.cpp.o
 appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Main_qml.cpp.o
+appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.o
+appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.o
+appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.o
+appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.o
 appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0.cpp.o
+appIVI: CMakeFiles/appIVI.dir/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp.o
 appIVI: CMakeFiles/appIVI.dir/appIVI_autogen/EWIEGA46WW/qrc_resources.cpp.o
 appIVI: CMakeFiles/appIVI.dir/build.make
 appIVI: /opt/Qt/6.12.1/gcc_64/lib/libQt6Quick.so.6.12.1
@@ -310,7 +459,7 @@ appIVI: /opt/Qt/6.12.1/gcc_64/lib/libQt6Qml.so.6.12.1
 appIVI: /opt/Qt/6.12.1/gcc_64/lib/libQt6Network.so.6.12.1
 appIVI: /opt/Qt/6.12.1/gcc_64/lib/libQt6Core.so.6.12.1
 appIVI: CMakeFiles/appIVI.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking CXX executable appIVI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Linking CXX executable appIVI"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/appIVI.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -322,9 +471,18 @@ CMakeFiles/appIVI.dir/clean:
 .PHONY : CMakeFiles/appIVI.dir/clean
 
 CMakeFiles/appIVI.dir/depend: .qt/rcc/qrc_appIVI_raw_qml_0.cpp
+CMakeFiles/appIVI.dir/depend: .qt/rcc/qrc_appIVI_raw_qml_0_extra_qmldirs.cpp
 CMakeFiles/appIVI.dir/depend: .qt/rcc/qrc_qmake_IVI.cpp
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Lower_Bar_qml.cpp.aotstats
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Middle_Bar_qml.cpp.aotstats
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Bars_Upper_Bar_qml.cpp.aotstats
 CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Main_qml.cpp
 CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Main_qml.cpp.aotstats
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp
+CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_Theme_Theme_qml.cpp.aotstats
 CMakeFiles/appIVI.dir/depend: .rcc/qmlcache/appIVI_qmlcache_loader.cpp
 CMakeFiles/appIVI.dir/depend: IVI/appIVI.qmltypes
 CMakeFiles/appIVI.dir/depend: appIVI_autogen/EWIEGA46WW/qrc_resources.cpp

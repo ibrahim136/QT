@@ -1,0 +1,8 @@
+--interactive
+--resource
+/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI_V2.qrc
+--resource
+/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_V2_raw_qml_0.qrc
+--resource
+/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_V2_raw_res_0.qrc
+/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/appIVI_V2

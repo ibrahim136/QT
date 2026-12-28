@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <mask id="user-cutout">
+      <rect width="24" height="24" fill="white"/>
+      <circle cx="12" cy="9" r="3.2" fill="black"/>
+      <path d="M6.2 19.2C7.1 16.2 9.3 14.6 12 14.6C14.7 14.6 16.9 16.2 17.8 19.2" fill="black"/>
+    </mask>
+  </defs>
+  <circle cx="12" cy="12" r="10" fill="#FFFFFF" mask="url(#user-cutout)"/>
+</svg>

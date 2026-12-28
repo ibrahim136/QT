@@ -1,0 +1,10 @@
+module IVI_V2
+export 254.254
+typeinfo appIVI_V2.qmltypes
+prefer :/qt/qml/IVI_V2/
+Main 254.0 Main.qml
+TopStatusBar 254.0 TopStatusBar.qml
+singleton Theme 254.0 Theme.qml
+IVI_Home 254.0 IVI_Home.qml
+depends QtQuick
+

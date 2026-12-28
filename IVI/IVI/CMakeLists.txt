@@ -19,10 +19,16 @@ target_sources(appIVI
         resources.qrc
 )
 
+set_source_files_properties(Theme/Theme.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+
 qt_add_qml_module(appIVI
     URI IVI
     QML_FILES
-    Main.qml
+        Main.qml
+        Bars/Upper_Bar.qml
+        Theme/Theme.qml
+        Bars/Lower_Bar.qml
+        Bars/Middle_Bar.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

@@ -3,5 +3,9 @@ export 254.254
 typeinfo appIVI.qmltypes
 prefer :/qt/qml/IVI/
 Main 254.0 Main.qml
+Upper_Bar 254.0 Bars/Upper_Bar.qml
+singleton Theme 254.0 Theme/Theme.qml
+Lower_Bar 254.0 Bars/Lower_Bar.qml
+Middle_Bar 254.0 Bars/Middle_Bar.qml
 depends QtQuick
 

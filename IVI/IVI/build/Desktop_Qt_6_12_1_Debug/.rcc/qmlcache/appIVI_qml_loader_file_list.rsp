@@ -2,4 +2,10 @@
 /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/qmake_IVI.qrc
 --resource
 /home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0.qrc
+--resource
+/home/ibrahim-haggag/Documents/Qt/IVI/IVI/build/Desktop_Qt_6_12_1_Debug/.qt/rcc/appIVI_raw_qml_0_extra_qmldirs.qrc
 /qt/qml/IVI/Main.qml
+/qt/qml/IVI/Bars/Upper_Bar.qml
+/qt/qml/IVI/Theme/Theme.qml
+/qt/qml/IVI/Bars/Lower_Bar.qml
+/qt/qml/IVI/Bars/Middle_Bar.qml

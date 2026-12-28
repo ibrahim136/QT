@@ -1,6 +1,10 @@
 <RCC>
   <qresource prefix="/qt/qml/IVI/">
     <file alias="Main.qml">/home/ibrahim-haggag/Documents/Qt/IVI/IVI/Main.qml</file>
+    <file alias="Bars/Upper_Bar.qml">/home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Upper_Bar.qml</file>
+    <file alias="Theme/Theme.qml">/home/ibrahim-haggag/Documents/Qt/IVI/IVI/Theme/Theme.qml</file>
+    <file alias="Bars/Lower_Bar.qml">/home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Lower_Bar.qml</file>
+    <file alias="Bars/Middle_Bar.qml">/home/ibrahim-haggag/Documents/Qt/IVI/IVI/Bars/Middle_Bar.qml</file>
   </qresource>
 </RCC>
 
