@@ -16,7 +16,7 @@
                         {
                             "codegenResult": 0,
                             "column": 40,
-                            "durationMicroseconds": 2000,
+                            "durationMicroseconds": 3000,
                             "functionName": "textColor",
                             "line": 38,
                             "message": ""
@@ -271,10 +271,50 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 15,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 124,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 15,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 128,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "pixelSize",
+                            "line": 125,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 127,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTriggered",
+                            "line": 135,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "opacity",
-                            "line": 130,
+                            "line": 145,
                             "message": ""
                         },
                         {
@@ -282,7 +322,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 126,
+                            "line": 141,
                             "message": ""
                         },
                         {
@@ -290,7 +330,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 128,
+                            "line": 143,
                             "message": ""
                         },
                         {
@@ -298,7 +338,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 132,
+                            "line": 147,
                             "message": ""
                         },
                         {
@@ -306,7 +346,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 139,
+                            "line": 154,
                             "message": ""
                         },
                         {
@@ -314,7 +354,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 137,
+                            "line": 152,
                             "message": ""
                         },
                         {
@@ -322,7 +362,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 143,
+                            "line": 158,
                             "message": ""
                         },
                         {
@@ -330,7 +370,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "gesturePolicy",
-                            "line": 149,
+                            "line": 164,
                             "message": ""
                         },
                         {
@@ -338,7 +378,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "onTapped",
-                            "line": 150,
+                            "line": 165,
                             "message": ""
                         }
                     ],

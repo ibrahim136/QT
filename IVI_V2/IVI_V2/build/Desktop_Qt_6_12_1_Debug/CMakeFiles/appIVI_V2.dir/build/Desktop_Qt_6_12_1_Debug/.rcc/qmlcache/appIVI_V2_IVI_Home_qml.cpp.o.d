@@ -384,6 +384,14 @@ CMakeFiles/appIVI_V2.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_I
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qversionnumber.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qspan.h /usr/include/c++/15/cassert \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/q20iterator.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qcoreapplication.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qcoreevent.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qbasictimer.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qabstracteventdispatcher.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qeventloop.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qdeadlinetimer.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qnativeinterface.h \
+ /opt/Qt/6.12.1/gcc_64/include/QtCore/qcoreapplication_platform.h \
  /opt/Qt/6.12.1/gcc_64/include/QtCore/qrandom.h \
  /usr/include/c++/15/random /usr/include/c++/15/bits/random.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/opt_random.h \

@@ -37,6 +37,14 @@ namespace _qt_qml_IVI_V2_IVI_Home_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
+namespace _qt_qml_IVI_V2_Toast_qml { 
+    extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
+    };
+}
 
 }
 namespace {
@@ -55,6 +63,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/IVI_V2/TopStatusBar.qml"), &QmlCacheGeneratedCode::_qt_qml_IVI_V2_TopStatusBar_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/IVI_V2/Theme.qml"), &QmlCacheGeneratedCode::_qt_qml_IVI_V2_Theme_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/IVI_V2/IVI_Home.qml"), &QmlCacheGeneratedCode::_qt_qml_IVI_V2_IVI_Home_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/IVI_V2/Toast.qml"), &QmlCacheGeneratedCode::_qt_qml_IVI_V2_Toast_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

@@ -60,9 +60,10 @@
 			"expression" : "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/*.png",
 			"paths" : 
 			[
-				"images/hvac_seat_airflow.png",
+				"images/airflow.png",
 				"images/map_arrow.png",
-				"images/map_background.png"
+				"images/map_background.png",
+				"images/seat.png"
 			],
 			"recurse" : true,
 			"relative" : "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2"

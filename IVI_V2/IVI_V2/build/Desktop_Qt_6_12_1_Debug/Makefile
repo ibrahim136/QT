@@ -627,6 +627,30 @@ build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI_V2.dir/build.make CMakeFiles/appIVI_V2.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.cpp.s
 
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.o
+
+# target to build an object file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI_V2.dir/build.make CMakeFiles/appIVI_V2.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.o
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.o
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.i: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI_V2.dir/build.make CMakeFiles/appIVI_V2.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.i
+
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.s: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appIVI_V2.dir/build.make CMakeFiles/appIVI_V2.dir/build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.cpp.s
+
 build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.o: build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.cpp.o
 .PHONY : build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.o
 
@@ -756,6 +780,9 @@ help:
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Theme_qml.s"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.o"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.i"
+	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_Toast_qml.s"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.o"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.i"
 	@echo "... build/Desktop_Qt_6_12_1_Debug/.rcc/qmlcache/appIVI_V2_TopStatusBar_qml.s"

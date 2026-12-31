@@ -14,7 +14,11 @@ Rectangle{
     // App State
     property bool playing:true
     property var eqLevels: [2,3,4,5,3,2,5,4,2,3,2,1]
-
+    property real temperature: 18
+    property real temperature_f: temperature*1.8 + 32
+    property bool temperature_mode_c:true
+    property bool _HVAC_mode_Auto:true
+    property int currentTab:0
     Timer{
         interval:200
         repeat:true
@@ -30,6 +34,7 @@ Rectangle{
     function notify(message)
     {
         console.log("[IVI] "+message)
+        toast.show(message)
     }
     component Icon:Image{
         property real size:28
@@ -162,6 +167,7 @@ Rectangle{
         //Body
         Item{
             id:body
+            clip: true
             anchors{
                 left:parent.left
                 right:parent.right
@@ -300,7 +306,7 @@ Rectangle{
                             id:freq
                             text:qsTr("95.4")
                             color:"white"
-                            font.pixelSize: Math.max(24, radioBody.width * 0.25)
+                            font.pixelSize: Math.max(20, Math.min(radioBody.width * 0.25, radioBody.height * 0.22))
                             font.weight:Font.Bold
                         }
                         Text{
@@ -357,9 +363,9 @@ Rectangle{
                         id: transportRow
                         Layout.alignment: Qt.AlignHCenter
                         spacing: Math.max(10, radioBody.width * 0.08)
-
-                        property real sideSize: Math.min(75, Math.max(40, radioBody.width * 0.24))
-                        property real centerSize: Math.min(100, Math.max(52, radioBody.width * 0.32))
+                        Layout.bottomMargin:5
+                        property real sideSize: Math.min(75, Math.max(32, Math.min(radioBody.width * 0.24, radioBody.height * 0.26)))
+                        property real centerSize: Math.min(100, Math.max(42, Math.min(radioBody.width * 0.32, radioBody.height * 0.32)))
                         CircleButton {
                             size: transportRow.sideSize
                             anchors.verticalCenter: parent.verticalCenter
@@ -382,7 +388,6 @@ Rectangle{
                             onClicked: home.notify("Radio: Next station")
                         }
                     }
-                    Item { Layout.fillHeight: true }
                 }
             }
 
@@ -395,8 +400,205 @@ Rectangle{
                 title:"HVAC"
                 iconSrc:"icons/hvac_snowflake_off.svg"
                 onHeaderClicked:home.notify("HVAC Card Opened")
+                ColumnLayout{
+                    id: hvacBody
+                    anchors.fill: parent
+                    anchors.margins: Math.max(12, parent.width * 0.05)
+                    spacing: Math.max(8, parent.height * 0.03)
+                    Item{
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+
+                        Image{
+                            anchors.left: parent.left
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: parent.width * 0.48
+                            height: parent.height * 0.9
+                            source: "images/airflow.png"
+                            fillMode: Image.PreserveAspectFit
+                            opacity: airTap.pressed ? 0.6 : 1.0
+                            TapHandler{
+                                id: airTap
+                                gesturePolicy: TapHandler.ReleaseWithinBounds
+                                onTapped: home.notify("HVAC: Air-Flow direction")
+                            }
+                        }
+
+                        Image{
+                            anchors.right: parent.right
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: parent.width * 0.48
+                            height: parent.height * 0.95
+                            source: "images/seat.png"
+                            fillMode: Image.PreserveAspectFit
+                            opacity: seatTap.pressed ? 0.6 : 1.0
+                            TapHandler{
+                                id: seatTap
+                                gesturePolicy: TapHandler.ReleaseWithinBounds
+                                onTapped: home.notify("HVAC: Seat Settings")
+                            }
+                        }
+                    }
+
+                    Row{
+                        spacing: 6
+                        Text{
+                            id: tempText
+                            text: home.temperature_mode_c? (home.temperature % 1 === 0 ? home.temperature : home.temperature.toFixed(1)) :
+                                                           (home.temperature_f % 1 === 0 ? home.temperature_f : home.temperature_f.toFixed(1))
+                            color: "white"
+                            font.pixelSize: Math.max(36, Math.min(95, hvacBody.height * 0.22))
+                            font.weight: Font.DemiBold
+                        }
+                        Text{
+                            anchors.baseline: tempText.baseline
+                            text: home.temperature_mode_c? qsTr("℃") : qsTr("℉")
+                            color: "white"
+                            font.pixelSize: Math.max(20, tempText.font.pixelSize * 0.48)
+                        }
+                        TapHandler{
+                            gesturePolicy: TapHandler.ReleaseWithinBounds
+                            onTapped: {
+                                home.temperature_mode_c = !home.temperature_mode_c
+                                home.notify("Temperature mode: " + (home.temperature_mode_c ? "℃" : "℉"))
+                            }
+                        }
+                    }
+
+                    Rectangle{
+                        Layout.fillWidth: true
+                        Layout.preferredHeight: 2
+                        color: Theme.cardBorderColor
+                    }
+
+                    RowLayout{
+                        id: hvacControls
+                        Layout.fillWidth: true
+                        spacing: 8
+                        property real btnSize: Math.min(75, Math.max(36, hvacControls.width * 0.22))
+
+                        CircleButton{
+                            size: hvacControls.btnSize
+                            iconSrc: "icons/minus_off.svg"
+                            onClicked: {
+                                home.temperature = Math.max(16, home.temperature - 1)
+                                home.notify("Temperature " + home.temperature + "℃")
+                            }
+                        }
+                        Text{
+                            Layout.fillWidth: true
+                            horizontalAlignment: Text.AlignHCenter
+                            text:home._HVAC_mode_Auto? "Auto" : "Manual"
+                            color: Theme.cardHVACModeTextColor
+                            font.pixelSize: Math.max(16, Math.min(35, hvacControls.width * 0.12))
+                            minimumPixelSize: 12
+                            fontSizeMode: Text.HorizontalFit
+                            opacity: autoTap.pressed ? 0.5 : 1.0
+                            TapHandler{
+                                id: autoTap
+                                gesturePolicy: TapHandler.ReleaseWithinBounds
+                                onTapped: {
+                                    home._HVAC_mode_Auto = !home._HVAC_mode_Auto
+                                    home.notify("HVAC: Auto Mode : "+home._HVAC_mode_Auto)
+                                }
+                            }
+                        }
+                        CircleButton{
+                            size: hvacControls.btnSize
+                            iconSrc: "icons/plus_off.svg"
+                            onClicked: {
+                                home.temperature = Math.min(29, home.temperature + 1)
+                                home.notify("Temperature " + home.temperature + "℃")
+                            }
+                        }
+                    }
+                }
             }
         }
 
+        Rectangle{
+            id:lower_bar
+            Layout.fillWidth:true
+            Layout.preferredHeight: Math.max(70, Math.min(125, home.height * 0.14))
+            radius:30
+            color:Theme.cardBackgroundColor2
+            border.width:2
+            border.color:Theme.cardBorderColor
+            RowLayout{
+                anchors.fill:parent
+                anchors.margins:5
+                spacing:0
+                Repeater{
+                    model:[
+                        {label:"Home",icon:"icons/home_off.svg"},
+                        {label:"Navigation",icon:"icons/navigation_off.svg"},
+                        {label:"Media",icon:"icons/media_off.svg"},
+                        {label:"Phone",icon:"icons/phone_off.svg"},
+                        {label:"Settings",icon:"icons/settings_off.svg"},
+
+                    ]
+                    delegate:Item{
+                        id:tab
+                        required property var modelData
+                        required property int index
+                        readonly property bool selected:home.currentTab===index
+                        Layout.fillWidth:true
+                        Layout.fillHeight:true
+                        Rectangle{
+                            anchors.fill:parent
+                            radius:26
+                            visible:tab.selected
+                            border.color:Theme.bottomSelectedBorderColor
+                            border.width:2
+                            gradient:Gradient{
+                                GradientStop {position:0.0;color:Theme.bottomSelectedColor1}
+                                GradientStop {position:1.0;color:Theme.bottomSelectedColor2}
+                            }
+
+                        }
+                        Column{
+                            anchors.centerIn:parent
+                            spacing:5
+                            Icon{
+                                anchors.horizontalCenter:parent.horizontalCenter
+                                size:50
+                                source:tab.modelData.icon
+                            }
+                            Text{
+                                anchors.horizontalCenter:parent.horizontalCenter
+                                text:tab.modelData.label
+                                color:"white"
+                                font.pixelSize:30
+
+                            }
+
+                        }
+                        Rectangle{
+                            anchors.right:parent.right
+                            anchors.verticalCenter:parent.verticalCenter
+                            width:2
+                            height:parent.height*0.5
+                            color:Theme.circleBtnBorderunhighlitedColor
+                            visible:tab.index<4 && !tab.selected && home.currentTab!== tab.index+1
+                        }
+
+                        TapHandler{
+                            gesturePolicy:TapHandler.ReleaseWithinBounds
+                            onTapped:{
+                                home.currentTab=tab.index
+                                home.notify(tab.modelData.label+" tab selected")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+    Toast {
+        id: toast
+        anchors.horizontalCenter: parent.horizontalCenter
+        anchors.bottom: parent.bottom
+        anchors.bottomMargin: lower_bar.height + 35
     }
 }

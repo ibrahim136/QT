@@ -76,6 +76,7 @@ CMakeFiles/appIVI_V2_qmlimportscan: .qt/qml_imports/appIVI_V2_build.cmake
 .qt/qml_imports/appIVI_V2_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/TopStatusBar.qml
 .qt/qml_imports/appIVI_V2_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Theme.qml
 .qt/qml_imports/appIVI_V2_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/IVI_Home.qml
+.qt/qml_imports/appIVI_V2_build.cmake: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Toast.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appIVI_V2"
 	cd /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2 && /opt/Qt/6.12.1/gcc_64/libexec/qmlimportscanner @/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/qml_imports/appIVI_V2_build.rsp
 

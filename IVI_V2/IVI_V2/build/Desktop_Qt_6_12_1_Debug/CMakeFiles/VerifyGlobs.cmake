@@ -61,9 +61,10 @@ endif()
 # IMAGES_FILES at CMakeLists.txt:16 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false RELATIVE "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2" "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/*.png")
 set(OLD_GLOB
-  "images/hvac_seat_airflow.png"
+  "images/airflow.png"
   "images/map_arrow.png"
   "images/map_background.png"
+  "images/seat.png"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")

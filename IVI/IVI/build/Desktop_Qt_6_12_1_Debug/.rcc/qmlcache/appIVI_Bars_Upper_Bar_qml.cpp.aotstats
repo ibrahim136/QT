@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 0,
                             "column": 13,
-                            "durationMicroseconds": 4000,
+                            "durationMicroseconds": 6000,
                             "functionName": "radius",
                             "line": 19,
                             "message": ""

@@ -13,7 +13,6 @@
 				"icons/chevron_right_off.svg",
 				"icons/chevron_right_on.svg",
 				"icons/driver_profile.svg",
-				"icons/driver_profile_on.svg",
 				"icons/home_off.svg",
 				"icons/home_on.svg",
 				"icons/hvac_snowflake_off.svg",
@@ -34,6 +33,8 @@
 				"icons/pause_on.svg",
 				"icons/phone_off.svg",
 				"icons/phone_on.svg",
+				"icons/play_off.svg",
+				"icons/play_on.svg",
 				"icons/plus_off.svg",
 				"icons/plus_on.svg",
 				"icons/previous_off.svg",
@@ -59,9 +60,10 @@
 			"expression" : "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/*.png",
 			"paths" : 
 			[
-				"images/hvac_seat_airflow.png",
-				"images/map_view.png",
-				"images/radio_equalizer.png"
+				"images/airflow.png",
+				"images/map_arrow.png",
+				"images/map_background.png",
+				"images/seat.png"
 			],
 			"recurse" : true,
 			"relative" : "/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2"

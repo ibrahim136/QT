@@ -24,6 +24,7 @@ qt_add_qml_module(appIVI_V2
         TopStatusBar.qml
         Theme.qml
         IVI_Home.qml
+        Toast.qml
     RESOURCES
         ${ICONS_FILES}
         ${IMAGES_FILES}

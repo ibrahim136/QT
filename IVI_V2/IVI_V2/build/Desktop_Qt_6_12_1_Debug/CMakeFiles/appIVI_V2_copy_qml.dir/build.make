@@ -73,6 +73,7 @@ CMakeFiles/appIVI_V2_copy_qml: .qt/appIVI_V2_qml.txt
 .qt/appIVI_V2_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/TopStatusBar.qml
 .qt/appIVI_V2_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Theme.qml
 .qt/appIVI_V2_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/IVI_Home.qml
+.qt/appIVI_V2_qml.txt: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Toast.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appIVI_V2 qml sources into build dir"
 	/opt/Qt/Tools/CMake/bin/cmake -DFILES_INFO_PATH=/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.qt/appIVI_V2_qml.cmake -P /opt/Qt/6.12.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

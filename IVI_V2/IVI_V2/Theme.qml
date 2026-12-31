@@ -22,6 +22,19 @@ QtObject {
 
     readonly property color cardTopRecEqLevelColor:"#6EC1FF"
     readonly property color cardRecEqLevelColor:"#1E88E5"
+    readonly property color cardHVACModeTextColor:"#E6EEF8"
+
+
+    readonly property color bottomSelectedBorderColor:"#5AA9FF"
+    readonly property color bottomSelectedColor1:"#1F6FE0"
+    readonly property color bottomSelectedColor2:"#0D3A8C"
+
+    readonly property color toastBorderColor:"#5AA9FF"
+    readonly property color toastBckgroundColor1:"#1F6FE0"
+    readonly property color toastBckgroundColor2:"#0D3A8C"
+
+
+
 
 
 

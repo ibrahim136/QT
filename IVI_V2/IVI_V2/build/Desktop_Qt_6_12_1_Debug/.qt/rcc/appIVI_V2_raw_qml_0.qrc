@@ -4,6 +4,7 @@
     <file alias="TopStatusBar.qml">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/TopStatusBar.qml</file>
     <file alias="Theme.qml">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Theme.qml</file>
     <file alias="IVI_Home.qml">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/IVI_Home.qml</file>
+    <file alias="Toast.qml">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Toast.qml</file>
   </qresource>
 </RCC>
 

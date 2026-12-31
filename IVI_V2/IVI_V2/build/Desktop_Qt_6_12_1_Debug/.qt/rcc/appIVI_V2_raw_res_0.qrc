@@ -47,9 +47,10 @@
     <file alias="icons/wifi_strength_1.svg">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_1.svg</file>
     <file alias="icons/wifi_strength_2.svg">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_2.svg</file>
     <file alias="icons/wifi_strength_3.svg">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/icons/wifi_strength_3.svg</file>
-    <file alias="images/hvac_seat_airflow.png">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/hvac_seat_airflow.png</file>
+    <file alias="images/airflow.png">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/airflow.png</file>
     <file alias="images/map_arrow.png">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_arrow.png</file>
     <file alias="images/map_background.png">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/map_background.png</file>
+    <file alias="images/seat.png">/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/images/seat.png</file>
   </qresource>
 </RCC>
 

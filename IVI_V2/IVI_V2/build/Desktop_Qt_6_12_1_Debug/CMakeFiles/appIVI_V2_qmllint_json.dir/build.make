@@ -71,6 +71,7 @@ CMakeFiles/appIVI_V2_qmllint_json: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_
 CMakeFiles/appIVI_V2_qmllint_json: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/TopStatusBar.qml
 CMakeFiles/appIVI_V2_qmllint_json: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Theme.qml
 CMakeFiles/appIVI_V2_qmllint_json: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/IVI_Home.qml
+CMakeFiles/appIVI_V2_qmllint_json: /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/Toast.qml
 CMakeFiles/appIVI_V2_qmllint_json: .rcc/qmllint/appIVI_V2_json.rsp
 	cd /home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2 && /opt/Qt/6.12.1/gcc_64/bin/qmllint @/home/ibrahim-haggag/Documents/Qt/IVI_V2/IVI_V2/build/Desktop_Qt_6_12_1_Debug/.rcc/qmllint/appIVI_V2_json.rsp
 

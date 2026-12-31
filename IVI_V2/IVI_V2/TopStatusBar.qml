@@ -119,6 +119,21 @@ Rectangle{
 
     }
 
+    Text {
+        id: time
+        text: Qt.formatDateTime(new Date(), "h:mm:ss ap")
+        font.pixelSize: root.height * 0.7
+        font.bold: true
+        anchors.centerIn: parent
+        color:Theme.topStatusBarTextColor
+
+    }
+    Timer {
+        interval: 1000
+        running: true
+        repeat: true
+        onTriggered: time.text = Qt.formatDateTime(new Date(), "h:mm:ss ap")
+    }
 
 
     //right : driver profile

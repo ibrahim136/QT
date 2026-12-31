@@ -857,13 +857,13 @@
 				16,
 				18,
 				19,
-				70,
-				84,
+				71,
 				85,
 				86,
 				87,
 				88,
-				89
+				89,
+				90
 			]
 		},
 		{
@@ -931,14 +931,14 @@
 				66,
 				67,
 				68,
-				69
+				69,
+				70
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				71,
 				72,
 				73,
 				74,
@@ -950,7 +950,8 @@
 				80,
 				81,
 				82,
-				83
+				83,
+				84
 			]
 		}
 	],
@@ -1319,7 +1320,7 @@
 		},
 		{
 			"backtrace" : 91,
-			"path" : "images/hvac_seat_airflow.png",
+			"path" : "images/airflow.png",
 			"sourceGroupIndex" : 2
 		},
 		{
@@ -1330,6 +1331,11 @@
 		{
 			"backtrace" : 91,
 			"path" : "images/map_background.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 91,
+			"path" : "images/seat.png",
 			"sourceGroupIndex" : 2
 		},
 		{

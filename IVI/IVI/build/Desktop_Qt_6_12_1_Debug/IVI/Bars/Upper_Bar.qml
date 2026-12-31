@@ -134,7 +134,7 @@ Rectangle {
         }
         Text{
             text:"Driver"
-            font.pixelSize:upper_bar_r.image2_size*0.7
+            font.pixelSize:upper_bar_r.image2_size*0.5
             anchors.verticalCenter:parent.verticalCenter
         }
 
