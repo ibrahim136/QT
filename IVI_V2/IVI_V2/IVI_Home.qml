@@ -19,6 +19,9 @@ Rectangle{
     property bool temperature_mode_c:true
     property bool _HVAC_mode_Auto:true
     property int currentTab:0
+    function qBound(min, val, max) {
+        return Math.min(Math.max(val, min), max)
+    }
     Timer{
         interval:200
         repeat:true
@@ -460,6 +463,13 @@ Rectangle{
                             gesturePolicy: TapHandler.ReleaseWithinBounds
                             onTapped: {
                                 home.temperature_mode_c = !home.temperature_mode_c
+                                if (home.temperature_mode_c)
+                                {
+                                    home.temperature = home.qBound(16, Math.round(home.temperature), 28)
+                                }
+                                else{
+                                    home.temperature = home.qBound(16, (Math.round(home.qBound(61,home.temperature_f,82))-32)/1.8, 28)
+                                }
                                 home.notify("Temperature mode: " + (home.temperature_mode_c ? "℃" : "℉"))
                             }
                         }
@@ -481,8 +491,8 @@ Rectangle{
                             size: hvacControls.btnSize
                             iconSrc: "icons/minus_off.svg"
                             onClicked: {
-                                home.temperature = Math.max(16, home.temperature - 1)
-                                home.notify("Temperature " + home.temperature + "℃")
+                                home.temperature = home.temperature_mode_c ? Math.max(16, home.temperature - 1) : Math.max((61-32)/1.8, (home.temperature_f-32-1)/1.8)
+                                home.notify("Temperature " + (home.temperature_mode_c? ((home.temperature % 1 === 0 ? home.temperature : home.temperature.toFixed(1)) + "℃"):((home.temperature_f % 1 === 0 ? home.temperature_f : home.temperature_f.toFixed(1)) + "℉")))
                             }
                         }
                         Text{
@@ -507,8 +517,8 @@ Rectangle{
                             size: hvacControls.btnSize
                             iconSrc: "icons/plus_off.svg"
                             onClicked: {
-                                home.temperature = Math.min(29, home.temperature + 1)
-                                home.notify("Temperature " + home.temperature + "℃")
+                                home.temperature = home.temperature_mode_c? Math.min(28, home.temperature + 1): Math.min((82-32)/1.8, (home.temperature_f-32+1)/1.8)
+                                home.notify("Temperature " + (home.temperature_mode_c? ((home.temperature % 1 === 0 ? home.temperature : home.temperature.toFixed(1)) + "℃"):((home.temperature_f % 1 === 0 ? home.temperature_f : home.temperature_f.toFixed(1)) + "℉")))
                             }
                         }
                     }
